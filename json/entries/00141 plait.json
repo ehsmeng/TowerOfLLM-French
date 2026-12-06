@@ -101,9 +101,9 @@
         },
         {
           "text": "Il me plait.",
-          "en": "I like him.",
+          "en": "I like him (I'm attracted to him).",
           "grammar_notes": [],
-          "review": "Said of a person, « Il me plait » usually means being attracted to him, not just liking him; the bare translation 'I like him' hides this nuance. Suggest 'I like him (I find him attractive).'"
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-06)"
         },
         {
           "text": "Ça ne lui plait pas.",
