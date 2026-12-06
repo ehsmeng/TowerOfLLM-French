@@ -58,8 +58,7 @@
         {
           "text": "Il fait beau ce matin.",
           "en": "The weather is nice this morning.",
-          "grammar_notes": [],
-          "review": "This seems to be the first weather expression (impersonal « il fait » + adjective, where il is not 'he' and fait is not 'makes/does'), yet there is no grammar note; consider adding a note on « il fait beau »."
+          "grammar_notes": []
         },
         {
           "text": "Il va faire beau demain.",

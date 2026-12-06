@@ -90,9 +90,9 @@
         },
         {
           "text": "Ça ne peut pas se passer comme ça !",
-          "en": "It can't go on like this!",
+          "en": "We can't let this happen like that!",
           "grammar_notes": [],
-          "review": "« Ça ne peut pas se passer comme ça ! » means 'This can't be allowed to happen / I won't let this go', an indignant refusal; 'It can't go on like this' would be « Ça ne peut pas continuer comme ça ». Suggest 'This isn't going to happen like this!' or 'I won't let this go!'."
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-06)"
         }
       ]
     }
