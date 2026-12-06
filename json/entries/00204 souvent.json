@@ -30,9 +30,9 @@
         },
         {
           "text": "Il ne parle pas souvent.",
-          "en": "He doesn't talk much.",
+          "en": "He doesn't speak often.",
           "grammar_notes": [],
-          "review": "'Il ne parle pas souvent' means 'He doesn't talk often'. 'He doesn't talk much' suggests 'beaucoup' and blurs the meaning of souvent; suggest 'He doesn't speak often.'"
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-06)"
         },
         {
           "text": "Vous êtes souvent ici ?",
@@ -51,9 +51,9 @@
         },
         {
           "text": "Tu dois parler français plus souvent.",
-          "en": "You should speak French more often.",
+          "en": "You need to speak French more often.",
           "grammar_notes": [],
-          "review": "'Tu dois' is 'you must / you need to'; 'should' corresponds to the conditional 'tu devrais' and may confuse learners; suggest 'You need to speak French more often.'"
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-06)"
         },
         {
           "text": "Il n'est pas souvent à l'heure.",
