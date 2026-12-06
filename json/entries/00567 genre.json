@@ -46,9 +46,9 @@
         },
         {
           "text": "C'est le genre de personne qui aime aider.",
-          "en": "She's the kind of person who likes to help.",
+          "en": "He's/She's the kind of person who likes to help.",
           "grammar_notes": [],
-          "review": "'C'est le genre de personne…' doesn't specify the person's sex (personne is grammatically feminine whoever it refers to), so 'She's' is an unjustified guess and may mislead learners; suggest 'He's/She's the kind of person who likes to help.'"
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-06)"
         },
         {
           "text": "Je n'aime pas ce genre de film.",

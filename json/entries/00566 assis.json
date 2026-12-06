@@ -56,9 +56,9 @@
         },
         {
           "text": "Vous êtes bien assis ?",
-          "en": "Are you comfortably seated? (formal)",
+          "en": "Are you comfortably seated? (formal or plural)",
           "grammar_notes": [],
-          "review": "'Vous êtes bien assis ?' can just as well be plural (assis is also the masculine plural), so labelling it only '(formal)' is misleading; suggest 'Are you comfortably seated? (formal or plural)'."
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-06)"
         },
         {
           "text": "Il est assis sous un arbre.",
