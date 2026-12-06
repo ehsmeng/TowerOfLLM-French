@@ -33,10 +33,10 @@
           "grammar_notes": []
         },
         {
-          "text": "Je serai court.",
-          "en": "I'll be brief.",
+          "text": "Ce livre est très court.",
+          "en": "This book is very short.",
           "grammar_notes": [],
-          "review": "« Je serai court » is possible but much less natural than « Je serai bref » or « Je vais faire court »; consider another example of court."
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-06)"
         }
       ]
     },

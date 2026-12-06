@@ -48,10 +48,10 @@
           "grammar_notes": []
         },
         {
-          "text": "Il me demande l'impossible.",
-          "en": "He's asking me for the impossible.",
+          "text": "Il me demande une chose impossible.",
+          "en": "He's asking me for something impossible.",
           "grammar_notes": [],
-          "review": "In « l'impossible », impossible is a noun ('the impossible'), so this sentence does not show the ADJ meaning it is listed under; move it or drop it."
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-06)"
         }
       ]
     },

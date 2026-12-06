@@ -48,10 +48,10 @@
           "grammar_notes": []
         },
         {
-          "text": "Le chien est en liberté dans le jardin.",
-          "en": "The dog is running free in the garden.",
+          "text": "Il est en liberté depuis deux ans.",
+          "en": "He has been free for two years.",
           "grammar_notes": [],
-          "review": "« en liberté » suggests an animal or prisoner that is loose or at large, which is odd for a dog in its own garden; a native speaker would say « Le chien est libre dans le jardin » or pick another context."
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-06)"
         }
       ]
     }
