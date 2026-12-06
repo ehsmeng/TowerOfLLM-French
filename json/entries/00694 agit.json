@@ -63,10 +63,10 @@
           "grammar_notes": []
         },
         {
-          "text": "Elle agit toujours sans penser.",
-          "en": "She always acts without thinking.",
+          "text": "Elle agit toujours seule.",
+          "en": "She always acts alone.",
           "grammar_notes": [],
-          "review": "'Agir sans penser' is unidiomatic; the set phrase is 'agir sans réfléchir'. If 'réfléchir' isn't taught yet, use a different sentence."
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-06)"
         },
         {
           "text": "Il agit toujours trop vite.",

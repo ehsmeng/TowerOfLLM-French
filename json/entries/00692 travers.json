@@ -24,10 +24,10 @@
           "grammar_notes": []
         },
         {
-          "text": "Il y a une route à travers le village.",
-          "en": "There's a road through the village.",
+          "text": "Le chien est passé à travers le jardin.",
+          "en": "The dog went across the garden.",
           "grammar_notes": [],
-          "review": "'À travers' sounds odd for a static road layout; natives would say 'Une route traverse le village'. Consider a sentence with movement instead."
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-06)"
         },
         {
           "text": "Il a fait un voyage à travers le pays.",
@@ -53,9 +53,9 @@
         },
         {
           "text": "Il m'a regardé de travers.",
-          "en": "He gave me a funny look.",
+          "en": "He gave me a dirty look.",
           "grammar_notes": [],
-          "review": "'Regarder quelqu'un de travers' means to look at someone with suspicion or hostility, so 'a funny look' is too mild; 'He gave me a dirty look' or 'He looked at me askance' is closer."
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-06)"
         },
         {
           "text": "La photo est de travers.",

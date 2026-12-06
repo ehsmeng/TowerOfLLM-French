@@ -53,10 +53,10 @@
           "grammar_notes": []
         },
         {
-          "text": "L'équipe a fini le projet à l'heure.",
+          "text": "L'équipe a fini le projet à temps.",
           "en": "The team finished the project on time.",
           "grammar_notes": [],
-          "review": "'À l'heure' is used for arriving or departing on time; for finishing a project, 'dans les temps' or 'à temps' is more natural."
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-06)"
         }
       ]
     }
