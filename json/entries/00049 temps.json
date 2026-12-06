@@ -29,9 +29,9 @@
         },
         {
           "text": "Qui a le temps ?",
-          "en": "Who has the time?",
+          "en": "Who has time?",
           "grammar_notes": [],
-          "review": "'Who has the time?' in English suggests asking what time it is; 'Who has time?' matches the French meaning."
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-06)"
         },
         {
           "text": "Elle n'a pas le temps, mais moi, j'ai le temps.",
@@ -68,10 +68,11 @@
       "morph": "masculine singular",
       "sentences": [
         {
-          "text": "Comment est le temps à Londres ?",
+          "text": "Quel temps fait-il à Londres ?",
           "en": "What's the weather like in London?",
           "grammar_notes": [],
-          "review": "Comment est le temps à Londres ? is understandable but unidiomatic; natives say Quel temps fait-il à Londres ? (could be marked ahead)."
+          "ahead": true,
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-06)"
         }
       ]
     }

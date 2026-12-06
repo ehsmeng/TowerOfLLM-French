@@ -59,10 +59,10 @@
           "grammar_notes": []
         },
         {
-          "text": "Où en es-tu ?",
-          "en": "How far along are you?",
+          "text": "Elle en a une.",
+          "en": "She has one.",
           "grammar_notes": [],
-          "review": "Où en es-tu ? is an idiom ('how far along are you?') in which en does not mean 'some, any, of it'; it does not illustrate this meaning, so consider replacing it."
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-06)"
         }
       ]
     },
