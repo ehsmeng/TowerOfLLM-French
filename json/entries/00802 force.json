@@ -49,11 +49,11 @@
         },
         {
           "text": "À force de travailler, il a réussi.",
-          "en": "By working hard, he succeeded.",
+          "en": "By working so hard, he succeeded.",
           "grammar_notes": [
             "expression.a_force_de"
           ],
-          "review": "'By working hard' loses the 'so much / persistently' nuance that the note itself explains; suggest 'By working so hard, he succeeded.' (the same translation is used in the concept's first example)."
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-06)"
         },
         {
           "text": "À force de parler, il a perdu sa voix.",
