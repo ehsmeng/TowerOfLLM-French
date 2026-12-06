@@ -25,10 +25,10 @@
           "grammar_notes": []
         },
         {
-          "text": "Elle est avec moi ?",
-          "en": "Is she with me?",
+          "text": "Elle est avec moi.",
+          "en": "She's with me.",
           "grammar_notes": [],
-          "review": "'Elle est avec moi ?' ('Is she with me?') only makes sense in an odd context, because the speaker would normally know; consider 'Il est avec moi ?' in a clearer context, or 'Elle est avec lui ?'."
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-06)"
         },
         {
           "text": "Moi, je suis Yanni.",
