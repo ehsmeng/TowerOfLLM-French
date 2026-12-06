@@ -56,9 +56,9 @@
         },
         {
           "text": "Il faut avoir confiance.",
-          "en": "You have to trust.",
+          "en": "You have to have faith.",
           "grammar_notes": [],
-          "review": "'You have to trust.' is incomplete and unidiomatic in English and misses the sense of the French, which here means having faith or being confident. Suggested fix: 'You have to have faith.' or 'You have to be confident.'"
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-06)"
         },
         {
           "text": "Il n'a pas confiance en lui.",
