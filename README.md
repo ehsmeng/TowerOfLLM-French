@@ -1,0 +1,87 @@
+# TowerOfLLM — French
+
+The 1,000 most common French word forms, taught one at a time in frequency
+order, each with short example sentences, English translations, grammar notes
+and an audio file. Every sentence uses only words you have already met (an
+"n+1" course), so you can read and listen from the first page.
+
+> **Status: in progress.** So far this repo holds the word list
+> ([`json/words.json`](json/words.json)): 5,000 ranked forms in learning
+> order. The entries, audio and book follow.
+
+- **Book:** `first 1000 french words.pdf` — the whole course as one printable
+  PDF, with a verb appendix (not yet built).
+- **Audio:** `audio/` — one mp3 per word: the word, then each example
+  sentence in French followed by its English translation (not yet built).
+- **Data:** [`json/`](json) — the same content as structured JSON, for apps,
+  flashcard decks or your own tools.
+
+This repo holds only the finished course. The tools that build it live in the
+hub repo, [TowerOfLLM](https://github.com/ehsmeng/TowerOfLLM).
+
+## How the course works
+
+- **Each inflected form is its own word.** `suis`, `es` and `est` (all forms
+  of *être*, "to be") are separate entries, because that is how you meet them
+  in real text.
+- **Elided forms count as the full word.** `j'`, `c'`, `n'`, `qu'` are learned
+  as `je`, `ce`, `ne`, `que`; `l'` counts toward `le` and `la`.
+- **1990 spelling.** Words follow the rectified spelling of 1990
+  (*rectifications orthographiques*): `connait`, `boite`, `évènement`,
+  `weekend`. Traditional spellings found in the source were counted under the
+  rectified form.
+- **Frequency order, lightly adjusted.** Words come in the order of how often
+  they appear in French text, with small moves (at most 50 places) so that
+  useful sentences are possible early: `il` and `est` come first, and by
+  entry 8 the course can already say *C'est moi.*
+- **Known words only.** A sentence in entry N uses only words 1 to N. The rare
+  exceptions are marked in the data (`"ahead": true`).
+- **Grammar when it first appears.** When a sentence first uses a new grammar
+  point, a short note explains it.
+
+## Files
+
+Every word has a five-digit learning-order number and keeps it everywhere:
+
+```
+first 1000 french words.pdf   the book
+audio/00001 il.mp3            word 1, audio
+json/entries/00001 il.json    word 1, text: meanings, sentences, translations, notes
+audio/00002 est.mp3
+json/entries/00002 est.json
+...
+json/words.json               the word list in learning order (with frequency data)
+json/grammar.json             the grammar notes, each tied to the entry that introduces it
+json/verbs.json               the most common verbs, fully conjugated (the book's appendix)
+```
+
+- The number sorts the files into learning order, so `00001` is the first word
+  to learn and `01000` the last.
+- An mp3 and its JSON always share the same name (`00001 il`).
+- Filenames keep accents (`00044 à.mp3`, `00036 où.mp3`) and are UTF-8, NFC.
+- The JSON field names are documented in the hub's
+  [`docs/format.md`](https://github.com/ehsmeng/TowerOfLLM/blob/main/docs/format.md).
+
+## How it is made
+
+The sentences, translations and notes are written by an LLM (Claude) and
+checked by script against the known-words rule. The audio is synthetic speech
+(Chatterbox Multilingual TTS); every line is transcribed back with Whisper and
+re-recorded until it matches the text. Mistakes can still slip through:
+corrections are welcome as issues on the
+[hub repo](https://github.com/ehsmeng/TowerOfLLM/issues).
+
+## Licence and credits
+
+- **Course content** (the PDF, audio and JSON in this repo) is licensed under
+  [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/);
+  full text in [LICENSE](LICENSE).
+  You may share and adapt it, also commercially, as long as you give credit,
+  e.g. "TowerOfLLM French course, https://github.com/ehsmeng/TowerOfLLM-French,
+  CC BY 4.0".
+- **Word frequencies** are derived from French sentences in the
+  [Tatoeba](https://tatoeba.org) collection, licensed under
+  [CC BY 2.0 FR](https://creativecommons.org/licenses/by/2.0/fr/). Only word
+  counts were used; every course sentence is newly written.
+- The tools that generate the course are MIT-licensed, in
+  [TowerOfLLM](https://github.com/ehsmeng/TowerOfLLM).
