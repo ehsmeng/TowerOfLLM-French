@@ -40,7 +40,7 @@
       ]
     },
     {
-      "gloss": "around, near (time or place)",
+      "gloss": "near, around (a place)",
       "base": "vers",
       "pos": "ADP",
       "sentences": [
@@ -50,7 +50,7 @@
           "grammar_notes": []
         }
       ],
-      "notes": "REVIEW warning: The gloss says 'around, near (time or place)', but the single sentence shows only the place use, and « vers Rome » for location is rather informal; add a time example such as « vers midi » (ahead) or narrow the gloss."
+      "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-06)"
     },
     {
       "gloss": "around, about (a time)",
