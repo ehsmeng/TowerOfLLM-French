@@ -61,10 +61,10 @@
           "grammar_notes": []
         },
         {
-          "text": "Je voudrais une pomme de terre avec ma viande.",
-          "en": "I'd like a potato with my meat.",
+          "text": "Cette pomme de terre est trop petite.",
+          "en": "This potato is too small.",
           "grammar_notes": [],
-          "review": "Asking for a single 'pomme de terre' with your meat is a bit unnatural, since natives would say 'des pommes de terre'; consider 'Je voudrais des pommes de terre avec ma viande' / 'I'd like some potatoes with my meat'."
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-06)"
         }
       ]
     }

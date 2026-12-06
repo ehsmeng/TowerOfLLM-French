@@ -73,10 +73,10 @@
           ]
         },
         {
-          "text": "Il va finir en prison.",
-          "en": "He's going to end up in prison.",
+          "text": "Il va finir par trouver du travail.",
+          "en": "He'll end up finding work.",
           "grammar_notes": [],
-          "review": "'Il va finir en prison' uses 'finir en' + noun, not 'finir par', so it does not illustrate the meaning it is listed under ('finir par: to end up doing'); move it to the first meaning or replace it with a 'finir par' + infinitive sentence."
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-06)"
         },
         {
           "text": "Elle va finir par dire oui.",

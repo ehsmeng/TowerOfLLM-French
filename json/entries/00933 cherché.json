@@ -58,10 +58,10 @@
           "grammar_notes": []
         },
         {
-          "text": "Tu l'as bien cherché !",
-          "en": "You asked for it!",
+          "text": "Je l'ai cherché dans toute la maison.",
+          "en": "I looked for it all over the house.",
           "grammar_notes": [],
-          "review": "'Tu l'as bien cherché !' is an idiom ('You asked for it!') whose meaning is not 'looked for, searched', so it confuses the gloss; either add a separate idiomatic meaning or replace it with a literal sentence."
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-06)"
         }
       ]
     }
