@@ -68,10 +68,10 @@
           "grammar_notes": []
         },
         {
-          "text": "Il faut laisser du temps au temps.",
-          "en": "You have to give it time.",
+          "text": "Il ne veut pas laisser sa fille sortir.",
+          "en": "He doesn't want to let his daughter go out.",
           "grammar_notes": [],
-          "review": "'Laisser du temps au temps' is a fixed idiom meaning 'leave / give time' rather than 'let, allow', so it does not illustrate the meaning it is listed under; move it or replace it with a sentence like 'Laisse-moi partir.'"
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-06)"
         }
       ]
     }

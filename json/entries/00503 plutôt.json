@@ -35,9 +35,9 @@
         },
         {
           "text": "Je pense plutôt qu'il a peur.",
-          "en": "I think he's scared, rather.",
+          "en": "I think it's more that he's scared.",
           "grammar_notes": [],
-          "review": "The English 'I think he's scared, rather.' is awkward and does not clearly convey the corrective sense of plutôt; suggest 'I think it's more that he's scared' or 'Actually, I think he's scared.'"
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-06)"
         },
         {
           "text": "Je vais lire un livre plutôt que de regarder un film.",
