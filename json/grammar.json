@@ -12149,9 +12149,9 @@
           "en": "We're going to the mountains."
         },
         {
-          "text": "Je préfère la mer à la montagne.",
-          "en": "I prefer the seaside to the mountains.",
-          "review": "In 'Je préfère la mer à la montagne', the à comes from préférer X à Y, not from the expression à la montagne 'in/to the mountains', so the example is misleading for this concept; replace it with e.g. 'Kaysa habite à la montagne.'"
+          "text": "Smail habite à la montagne.",
+          "en": "Smail lives in the mountains.",
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-06)"
         },
         {
           "text": "En montagne, il fait froid la nuit.",
