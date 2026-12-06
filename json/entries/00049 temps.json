@@ -10,7 +10,7 @@
       "gloss": "time",
       "base": "temps",
       "pos": "NOUN",
-      "morph": "masculine, singular and plural",
+      "morph": "masculine singular",
       "sentences": [
         {
           "text": "Je n'ai pas le temps.",
@@ -59,7 +59,7 @@
           "grammar_notes": []
         }
       ],
-      "notes": "REVIEW warning: The morph 'masculine, singular and plural' is inconsistent with the weather meaning ('masculine singular'); every sentence here uses the singular, so 'masculine singular' would be clearer."
+      "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-06)"
     },
     {
       "gloss": "weather",
