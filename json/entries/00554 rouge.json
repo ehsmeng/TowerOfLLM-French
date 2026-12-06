@@ -39,9 +39,9 @@
         },
         {
           "text": "La porte de la maison est rouge.",
-          "en": "The front door of the house is red.",
+          "en": "The door of the house is red.",
           "grammar_notes": [],
-          "review": "The translation adds 'front', which isn't in the French; use 'The door of the house is red.'"
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-06)"
         },
         {
           "text": "Mon vélo est rouge.",
