@@ -82,9 +82,9 @@
         },
         {
           "text": "Vous avez déjà été à Londres ?",
-          "en": "Have you ever been to London? (formal)",
+          "en": "Have you ever been to London? (formal or plural)",
           "grammar_notes": [],
-          "review": "Vous here can also be plural ('you all'), not only formal, so labelling it only '(formal)' is slightly misleading; consider '(formal or plural)'."
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-06)"
         }
       ]
     }

@@ -59,9 +59,9 @@
         },
         {
           "text": "Vous avez vu la maison ?",
-          "en": "Have you seen the house? (formal)",
+          "en": "Have you seen the house? (formal or plural)",
           "grammar_notes": [],
-          "review": "Vous can be plural as well as formal; consider '(formal or plural)' instead of just '(formal)'."
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-06)"
         }
       ]
     }
