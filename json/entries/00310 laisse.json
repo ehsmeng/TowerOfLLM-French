@@ -48,10 +48,10 @@
           ]
         },
         {
-          "text": "Il ne me laisse pas le temps de manger.",
-          "en": "He doesn't give me time to eat.",
+          "text": "Mon père ne me laisse pas aller chez mes amis.",
+          "en": "My father doesn't let me go to my friends' place.",
           "grammar_notes": [],
-          "review": "'Il ne me laisse pas le temps de manger' is laisser + noun ('leave me time'), not the laisser + infinitive 'let/allow' construction this meaning is about; it belongs under 'leave', or replace it with a true laisser + infinitive example."
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-06)"
         }
       ]
     },
