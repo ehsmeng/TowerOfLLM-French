@@ -56,9 +56,9 @@
         },
         {
           "text": "Ça ne ressemble à rien !",
-          "en": "That looks like nothing on earth!",
+          "en": "That doesn't look like anything!",
           "grammar_notes": [],
-          "review": "'Ça ne ressemble à rien !' is a put-down meaning the thing is shapeless, a mess or nonsense; 'looks like nothing on earth' suggests something bizarre-looking and will mislead learners. Suggested fix: 'That's a mess!' or 'That's rubbish!'"
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-06)"
         },
         {
           "text": "Ça ressemble à quoi ?",
