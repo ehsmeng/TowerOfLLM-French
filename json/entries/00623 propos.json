@@ -61,10 +61,10 @@
           "grammar_notes": []
         },
         {
-          "text": "Il a écrit un livre à propos de la guerre.",
-          "en": "He wrote a book about the war.",
+          "text": "J'ai une idée à propos de la fête.",
+          "en": "I have an idea about the party.",
           "grammar_notes": [],
-          "review": "'Un livre à propos de la guerre' is clunky; a native speaker would say 'un livre sur la guerre'. Consider a different context for 'à propos de', such as speaking or asking about something."
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-06)"
         }
       ]
     },

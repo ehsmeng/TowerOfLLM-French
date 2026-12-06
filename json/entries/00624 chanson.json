@@ -53,10 +53,10 @@
           "grammar_notes": []
         },
         {
-          "text": "Je ne connais pas les mots de cette chanson.",
-          "en": "I don't know the words to this song.",
+          "text": "Je ne connais pas le nom de cette chanson.",
+          "en": "I don't know the name of this song.",
           "grammar_notes": [],
-          "review": "The words of a song are idiomatically 'les paroles', not 'les mots'; 'les mots de cette chanson' sounds like a translation from English. Consider replacing this sentence, since 'paroles' isn't taught yet."
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-06)"
         },
         {
           "text": "Juba connait cette chanson par cœur.",
