@@ -33,10 +33,10 @@
           "grammar_notes": []
         },
         {
-          "text": "L'école est à deux pas de la maison.",
-          "en": "The school is a stone's throw from the house.",
+          "text": "C'est l'école de mes enfants.",
+          "en": "This is my children's school.",
           "grammar_notes": [],
-          "review": "« à deux pas » uses the noun « pas » (steps), not the negation the learner knows, inside an idiom; this is confusing at this level. Consider « L'école est près de la maison » once « près » is taught, or replace the sentence."
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-06)"
         },
         {
           "text": "C'est une bonne école.",

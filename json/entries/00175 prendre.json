@@ -43,10 +43,10 @@
           "grammar_notes": []
         },
         {
-          "text": "Il faut prendre le temps.",
-          "en": "You have to take the time.",
+          "text": "Il faut prendre son temps.",
+          "en": "You have to take your time.",
           "grammar_notes": [],
-          "review": "« Il faut prendre le temps » sounds unfinished without « de + infinitive »; on its own a native would say « Il faut prendre son temps » (You have to take your time)."
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-06)"
         },
         {
           "text": "Il ne faut pas prendre ça.",
