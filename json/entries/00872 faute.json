@@ -68,10 +68,10 @@
           "grammar_notes": []
         },
         {
-          "text": "Je serai là sans faute.",
-          "en": "I'll be there without fail.",
+          "text": "Il n'y a pas une seule faute dans ta lettre.",
+          "en": "There isn't a single mistake in your letter.",
           "grammar_notes": [],
-          "review": "'Sans faute' ('without fail') is a fixed idiom and does not really show the meaning 'mistake, error'. It would fit better as its own idiom or be replaced by a sentence like 'Il y a trop de fautes dans ta lettre.'"
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-06)"
         }
       ]
     },
