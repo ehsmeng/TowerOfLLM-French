@@ -50,10 +50,10 @@
           "grammar_notes": []
         },
         {
-          "text": "Il est le numéro un du groupe.",
+          "text": "C'est le numéro un du groupe.",
           "en": "He's number one in the group.",
           "grammar_notes": [],
-          "review": "With a determiner after être, natives say « C'est le numéro un du groupe » rather than « Il est le numéro un du groupe »."
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-06)"
         }
       ]
     },

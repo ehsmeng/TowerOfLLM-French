@@ -28,10 +28,10 @@
           "grammar_notes": []
         },
         {
-          "text": "C'est la porte de gauche.",
-          "en": "It's the door on the left.",
+          "text": "Elle s'est cassé le bras gauche.",
+          "en": "She broke her left arm.",
           "grammar_notes": [],
-          "review": "In « la porte de gauche », gauche is a noun after de, not an adjective, so this sentence fits the noun meaning 'the left' better than the adjective meaning 'left (side)'; consider moving it to meaning 1."
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-06)"
         }
       ]
     },
