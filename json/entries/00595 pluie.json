@@ -55,9 +55,9 @@
         },
         {
           "text": "Quelle pluie !",
-          "en": "What rain!",
+          "en": "What a downpour!",
           "grammar_notes": [],
-          "review": "'What rain!' is unnatural English for the exclamation 'Quelle pluie !'. Suggest 'What a downpour!' or 'Such rain!'"
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-06)"
         }
       ]
     }

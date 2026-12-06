@@ -13,11 +13,11 @@
       "sentences": [
         {
           "text": "Je commence dès demain.",
-          "en": "I'm starting tomorrow.",
+          "en": "I'm starting as of tomorrow.",
           "grammar_notes": [
             "preposition.des"
           ],
-          "review": "The translation 'I'm starting tomorrow' drops the nuance of dès that this sentence is meant to show. Suggest 'I'm starting as of tomorrow' or 'I'm starting first thing tomorrow', in line with the concept's 'starting tomorrow'."
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-06)"
         },
         {
           "text": "Tu peux venir dès maintenant.",
