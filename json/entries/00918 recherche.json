@@ -48,10 +48,10 @@
           "grammar_notes": []
         },
         {
-          "text": "Ziri a fait une recherche sur l'histoire de la ville.",
-          "en": "Ziri did some research on the history of the town.",
+          "text": "Ziri fait de la recherche sur l'histoire de la ville.",
+          "en": "Ziri does research on the history of the town.",
           "grammar_notes": [],
-          "review": "'Faire une recherche sur' is less idiomatic for 'doing research on a topic'; natives say 'Ziri a fait des recherches sur l'histoire de la ville.'"
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-06)"
         }
       ]
     },

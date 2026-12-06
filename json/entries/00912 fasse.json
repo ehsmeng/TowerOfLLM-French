@@ -56,9 +56,9 @@
         },
         {
           "text": "Bien qu'il fasse froid, il est sorti.",
-          "en": "Although it's cold, he went out.",
+          "en": "Although it was cold, he went out.",
           "grammar_notes": [],
-          "review": "Here the present subjunctive after 'bien que' refers to the past because the main clause is in the passé composé, so 'Although it's cold, he went out' has a tense clash; translate as 'Although it was cold, he went out.'"
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-06)"
         }
       ]
     }
