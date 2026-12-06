@@ -41,9 +41,9 @@
         },
         {
           "text": "C'est quelqu'un de bien.",
-          "en": "He's a good person.",
+          "en": "He's (or she's) a good person.",
           "grammar_notes": [],
-          "review": "'C'est quelqu'un de bien' is translated 'He's a good person' here but 'She's a good person' in the concept example; consider 'He's/She's a good person' in both places so learners see that the French does not mark gender."
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-06)"
         },
         {
           "text": "Tu as besoin de quelqu'un ?",
