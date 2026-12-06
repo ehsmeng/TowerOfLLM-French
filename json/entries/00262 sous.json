@@ -27,10 +27,10 @@
           "grammar_notes": []
         },
         {
-          "text": "J'ai trouvé ton livre sous la voiture.",
-          "en": "I found your book under the car.",
+          "text": "J'ai trouvé ton argent sous ton livre.",
+          "en": "I found your money under your book.",
           "grammar_notes": [],
-          "review": "Finding a book under the car is an odd scenario, and it is the third 'sous la voiture' in this short set; a more natural place would help, e.g. 'J'ai trouvé ton livre sous ton lit' if 'lit' were available, or 'sous la chaise' / 'sous la table'."
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-06)"
         },
         {
           "text": "Il y a quelque chose sous la porte !",
