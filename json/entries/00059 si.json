@@ -34,10 +34,10 @@
           "grammar_notes": []
         },
         {
-          "text": "Si tu as du temps, je suis à la maison.",
-          "en": "If you have time, I'm at home.",
+          "text": "Si tu as du temps, je suis à toi.",
+          "en": "If you have time, I'm all yours.",
           "grammar_notes": [],
-          "review": "'Si tu as du temps, je suis à la maison' / 'If you have time, I'm at home' is logically odd, because being at home doesn't depend on the listener having time; the intended sense needs an invitation or a future, so consider replacing it with a more coherent conditional."
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-06)"
         },
         {
           "text": "Et si je n'ai pas le temps ?",
@@ -73,9 +73,9 @@
         },
         {
           "text": "Mais si !",
-          "en": "Yes, of course!",
+          "en": "Oh yes it is!",
           "grammar_notes": [],
-          "review": "'Mais si !' is an emphatic contradiction of a negative ('Yes it is! / Oh yes I do!'), not 'of course'; translate it as something like 'Oh yes it is!'"
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-06)"
         }
       ]
     },
@@ -91,9 +91,9 @@
         },
         {
           "text": "Elle est si bien avec James.",
-          "en": "She's so happy with James.",
+          "en": "She feels so comfortable with James.",
           "grammar_notes": [],
-          "review": "'être bien avec quelqu'un' means feeling good or comfortable with someone, so 'She's so happy with James' overstates it; 'She feels so good with James' is closer."
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-06)"
         }
       ]
     },
