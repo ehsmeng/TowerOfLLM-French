@@ -48,10 +48,10 @@
           "grammar_notes": []
         },
         {
-          "text": "Qui savait ?",
-          "en": "Who knew?",
+          "text": "Qui le savait ?",
+          "en": "Who knew about it?",
           "grammar_notes": [],
-          "review": "English 'Who knew?' usually means 'Who would have thought?', but French 'Qui savait ?' is only a literal question; suggest 'Who knew (about it)?'."
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-06)"
         },
         {
           "text": "Si on savait, on ne serait pas ici.",
