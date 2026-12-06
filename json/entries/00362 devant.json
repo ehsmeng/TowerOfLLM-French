@@ -74,10 +74,10 @@
           "grammar_notes": []
         },
         {
-          "text": "Va tout droit devant toi.",
-          "en": "Go straight ahead.",
+          "text": "Elle est devant, dans la voiture.",
+          "en": "She's in front, in the car.",
           "grammar_notes": [],
-          "review": "In « Va tout droit devant toi. » devant takes the object toi, so it is a preposition (ADP), not the adverb this meaning is meant to show; move it to the preposition meaning or replace it with an adverbial use such as « Il est devant. »."
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-06)"
         }
       ]
     }
