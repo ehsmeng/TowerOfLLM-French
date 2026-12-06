@@ -66,10 +66,10 @@
       "morph": "imperative, 2nd person singular",
       "sentences": [
         {
-          "text": "Utilise ta tête !",
-          "en": "Use your head!",
+          "text": "Utilise ce mot dans une phrase !",
+          "en": "Use this word in a sentence!",
           "grammar_notes": [],
-          "review": "'Utilise ta tête !' is a calque of English 'Use your head!'; a native speaker would say 'Réfléchis !' or 'Sers-toi de ta tête !', so consider replacing it with a more natural imperative such as 'Utilise un dictionnaire !'."
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-06)"
         },
         {
           "text": "N'utilise pas mon ordinateur !",
