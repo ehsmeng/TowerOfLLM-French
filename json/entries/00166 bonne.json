@@ -21,9 +21,9 @@
         },
         {
           "text": "C'est une bonne personne.",
-          "en": "He's a good person.",
+          "en": "He's/She's a good person.",
           "grammar_notes": [],
-          "review": "'Une bonne personne' says nothing about gender, but the translation 'He's a good person' adds 'he' with no cue in the French, which may mislead learners about how 'personne' (always feminine) works; consider 'He's/She's a good person' or 'That's a good person'."
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-06)"
         },
         {
           "text": "Elle a une très bonne voiture.",
