@@ -23,10 +23,10 @@
           "grammar_notes": []
         },
         {
-          "text": "Tu peux en avoir deux.",
-          "en": "You can have two.",
+          "text": "Tu peux avoir les deux.",
+          "en": "You can have both.",
           "grammar_notes": [],
-          "review": "This sentence puts an object pronoun (en) before an infinitive one entry before the concept pronoun.object.infinitive is introduced in 102, and it has no note; consider attaching the note here or moving the sentence."
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-06)"
         },
         {
           "text": "Il va avoir beaucoup de temps.",

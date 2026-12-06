@@ -50,10 +50,10 @@
           "grammar_notes": []
         },
         {
-          "text": "Je veux aller avec toi.",
-          "en": "I want to go with you.",
+          "text": "Je veux y aller avec toi.",
+          "en": "I want to go there with you.",
           "grammar_notes": [],
-          "review": "'Je veux aller avec toi' has no destination, which contradicts the y_aller note in the same entry; natural French is 'Je veux y aller avec toi'."
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-06)"
         }
       ]
     },
@@ -69,10 +69,10 @@
           "grammar_notes": []
         },
         {
-          "text": "Tout va bien aller.",
-          "en": "Everything's going to be fine.",
+          "text": "Je sais que ça va aller.",
+          "en": "I know it's going to be okay.",
           "grammar_notes": [],
-          "review": "'Tout va bien aller' sounds Québécois or unidiomatic in standard European French, where 'Ça va aller' or 'Tout va bien se passer' is usual; consider replacing it."
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-06)"
         }
       ]
     }

@@ -13,10 +13,11 @@
       "morph": "contraction of à + les",
       "sentences": [
         {
-          "text": "Je l'ai dit aux deux.",
-          "en": "I told both of them.",
+          "text": "Je l'ai dit aux enfants.",
+          "en": "I told the children.",
           "grammar_notes": [],
-          "review": "'Je l'ai dit aux deux' is colloquial and slightly odd; the standard way is 'Je l'ai dit à tous les deux'. Since this is the only example for aux, a clearer sentence would be better, or 'ahead' sentences if needed."
+          "ahead": true,
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-06)"
         }
       ]
     }
