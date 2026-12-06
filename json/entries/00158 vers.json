@@ -22,10 +22,10 @@
           "grammar_notes": []
         },
         {
-          "text": "Il a fait un pas vers moi.",
-          "en": "He took a step towards me.",
+          "text": "On va vers la maison de mon père.",
+          "en": "We're heading towards my father's house.",
           "grammar_notes": [],
-          "review": "Here « pas » is the noun 'step', a homograph of the taught negation pas, so the sentence uses an untaught word without being marked ahead; replace it, e.g. « Il est venu vers moi. » only if venu is known, otherwise use another known-word sentence."
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-06)"
         },
         {
           "text": "Va vers la voiture.",

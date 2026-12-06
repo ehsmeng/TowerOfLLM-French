@@ -54,10 +54,10 @@
           "grammar_notes": []
         },
         {
-          "text": "Il est chez son père depuis cet été.",
-          "en": "He's been at his father's since this summer.",
+          "text": "Il est chez son père depuis tout ce temps.",
+          "en": "He's been at his father's all this time.",
           "grammar_notes": [],
-          "review": "Here « été » is the noun 'summer', a homograph of the taught participle été, so this sentence actually introduces an untaught word; mark it ahead or replace it, e.g. « Il est chez son père depuis ce jour. »"
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-06)"
         }
       ]
     },

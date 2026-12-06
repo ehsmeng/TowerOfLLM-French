@@ -85,10 +85,10 @@
       "morph": "masculine singular",
       "sentences": [
         {
-          "text": "C'est mal.",
-          "en": "That's wrong.",
+          "text": "Je ne te veux pas de mal.",
+          "en": "I don't wish you any harm.",
           "grammar_notes": [],
-          "review": "In « C'est mal. » and « Tu sais que c'est mal. » mal is a predicate adverb/adjective ('wrong'), not a noun, so these sentences fit poorly under a NOUN meaning glossed 'evil, harm'; consider moving them to a separate 'wrong' (ADV) meaning or adjusting the pos."
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-06)"
         },
         {
           "text": "Tu sais que c'est mal.",
