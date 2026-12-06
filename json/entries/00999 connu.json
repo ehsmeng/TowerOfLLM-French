@@ -31,9 +31,9 @@
         },
         {
           "text": "Il a connu beaucoup de problèmes.",
-          "en": "He went through a lot of problems.",
+          "en": "He had a lot of problems.",
           "grammar_notes": [],
-          "review": "'He went through a lot of problems' is awkward English; 'He had a lot of problems' or 'He went through a lot of difficulties' reads more naturally."
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-06)"
         },
         {
           "text": "Je n'ai jamais connu mon grand-père.",
