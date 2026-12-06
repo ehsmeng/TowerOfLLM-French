@@ -28,10 +28,10 @@
           "grammar_notes": []
         },
         {
-          "text": "J'ai vu un oiseau rouge sur l'arbre.",
+          "text": "J'ai vu un oiseau rouge dans l'arbre.",
           "en": "I saw a red bird in the tree.",
           "grammar_notes": [],
-          "review": "For a bird perched in a tree, French usually says « dans l'arbre » (or « sur une branche »); « sur l'arbre » sounds slightly off. Suggested fix: « J'ai vu un oiseau rouge dans l'arbre. »"
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-06)"
         },
         {
           "text": "Le chat regarde l'oiseau.",
