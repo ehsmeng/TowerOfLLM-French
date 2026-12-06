@@ -44,6 +44,7 @@
       "gloss": "à court de: short of, out of",
       "base": "court",
       "pos": "ADJ",
+      "morph": "invariable, in the expression à court de",
       "sentences": [
         {
           "text": "Je suis à court d'argent.",
@@ -58,7 +59,7 @@
           "grammar_notes": []
         }
       ],
-      "notes": "REVIEW warning: The meaning « à court de » has no morph field, unlike every other meaning; add one (e.g. 'invariable, in the expression à court de')."
+      "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-06)"
     },
     {
       "gloss": "runs",
