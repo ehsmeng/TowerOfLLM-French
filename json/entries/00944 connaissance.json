@@ -25,8 +25,7 @@
         {
           "text": "À ma connaissance, il n'est pas encore arrivé.",
           "en": "As far as I know, he hasn't arrived yet.",
-          "grammar_notes": [],
-          "review": "The concept expression.faire_connaissance explicitly covers 'à ma connaissance', and this sentence shows it first. The note is only attached later, to the 'faire la connaissance' sentence. Consider also attaching expression.faire_connaissance here."
+          "grammar_notes": []
         },
         {
           "text": "Pas à ma connaissance.",
