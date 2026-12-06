@@ -41,9 +41,9 @@
         },
         {
           "text": "Viens diner à la maison !",
-          "en": "Come and have dinner at home!",
+          "en": "Come and have dinner at our place!",
           "grammar_notes": [],
-          "review": "Here « à la maison » means the speaker's home, but 'Come and have dinner at home!' sounds as if the listener should eat at their own home; suggest 'Come and have dinner at our place!'"
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-06)"
         }
       ]
     },
