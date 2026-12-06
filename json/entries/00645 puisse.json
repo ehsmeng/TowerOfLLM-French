@@ -64,10 +64,10 @@
           "grammar_notes": []
         },
         {
-          "text": "Bien qu'il puisse venir, il préfère rester à la maison.",
-          "en": "Although he could come, he prefers to stay at home.",
+          "text": "Je ne suis pas sûr qu'il puisse venir demain.",
+          "en": "I'm not sure he can come tomorrow.",
           "grammar_notes": [],
-          "review": "This sentence introduces 'bien que' + subjunctive (concession, 'although') with no grammar note, and none of the notes in this batch covers it; add a note such as 'conjunction.bien_que' or move the sentence to a later entry."
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-06)"
         }
       ]
     }
