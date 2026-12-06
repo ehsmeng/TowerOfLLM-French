@@ -58,9 +58,7 @@
         {
           "text": "Il doit être à la maison.",
           "en": "He must be at home.",
-          "grammar_notes": [
-            "verb.devoir.probability"
-          ]
+          "grammar_notes": []
         },
         {
           "text": "Ça doit être lui.",

@@ -15,9 +15,7 @@
         {
           "text": "Tu peux m'aider à porter ce sac ?",
           "en": "Can you help me carry this bag?",
-          "grammar_notes": [
-            "verb.porter"
-          ]
+          "grammar_notes": []
         },
         {
           "text": "Laisse-moi porter ça.",

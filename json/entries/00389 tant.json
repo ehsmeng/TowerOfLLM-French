@@ -54,7 +54,7 @@
           "text": "Tant que tu es là, tout va bien.",
           "en": "As long as you're here, everything is fine.",
           "grammar_notes": [
-            "conjunction.tant_que"
+            "expression.tant_que"
           ]
         },
         {
@@ -72,9 +72,7 @@
         {
           "text": "En tant que père, je dois t'aider.",
           "en": "As a father, I have to help you.",
-          "grammar_notes": [
-            "expression.en_tant_que"
-          ]
+          "grammar_notes": []
         },
         {
           "text": "En tant qu'ami, je te dis la vérité.",
@@ -91,9 +89,7 @@
         {
           "text": "Tant mieux !",
           "en": "So much the better!",
-          "grammar_notes": [
-            "expression.tant_mieux"
-          ]
+          "grammar_notes": []
         },
         {
           "text": "Tu es là ? Tant mieux !",
