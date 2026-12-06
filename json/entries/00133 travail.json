@@ -43,10 +43,10 @@
           "grammar_notes": []
         },
         {
-          "text": "Elle ne pense qu'à son travail.",
-          "en": "She only thinks about her work.",
+          "text": "Elle pense toujours à son travail.",
+          "en": "She's always thinking about her work.",
           "grammar_notes": [],
-          "review": "'Elle ne pense qu'à son travail' uses restrictive ne ... que ('only'), which a learner will read as a negation; if this construction has not been introduced earlier, it needs a grammar note here."
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-06)"
         },
         {
           "text": "Il y a trop de travail ici.",
