@@ -48,10 +48,10 @@
           "grammar_notes": []
         },
         {
-          "text": "Est-ce qu'on peut être ici ?",
-          "en": "Are we allowed to be here?",
+          "text": "Est-ce qu'on peut faire ça ici ?",
+          "en": "Are we allowed to do that here?",
           "grammar_notes": [],
-          "review": "'Est-ce qu'on peut être ici ?' sounds odd for 'Are we allowed to be here?'; natives would say 'On a le droit d'être ici ?' or 'On peut rester ici ?'. Consider replacing it with a more natural permission example."
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-06)"
         },
         {
           "text": "Alice peut tout faire.",

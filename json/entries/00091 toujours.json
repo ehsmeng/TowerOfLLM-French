@@ -34,10 +34,10 @@
           "grammar_notes": []
         },
         {
-          "text": "Il a toujours le temps pour toi.",
+          "text": "Il a toujours du temps pour toi.",
           "en": "He always has time for you.",
           "grammar_notes": [],
-          "review": "'Avoir le temps pour quelqu'un' is less idiomatic than 'avoir du temps pour quelqu'un'; suggest 'Il a toujours du temps pour toi.' (The same applies to 'William avait toujours le temps pour moi' in entry 98.)"
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-06)"
         },
         {
           "text": "Ce n'est pas toujours comme ça.",
