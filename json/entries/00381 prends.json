@@ -50,10 +50,10 @@
           "grammar_notes": []
         },
         {
-          "text": "Pour qui te prends-tu ?",
-          "en": "Who do you think you are?",
+          "text": "Tu prends ta voiture demain ?",
+          "en": "Are you taking your car tomorrow?",
           "grammar_notes": [],
-          "review": "« Pour qui te prends-tu ? » is the idiom se prendre pour ('to think one is'), not the plain 'take' meaning, and it carries no note; a learner cannot work out the translation from 'take', so drop it or replace it with a literal 'take' example."
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-06)"
         }
       ]
     },

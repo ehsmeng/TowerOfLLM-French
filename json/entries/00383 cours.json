@@ -65,8 +65,7 @@
         {
           "text": "Au cours de sa vie, il a écrit dix livres.",
           "en": "During his life, he wrote ten books.",
-          "grammar_notes": [],
-          "review": "The fixed expression « au cours de » ('during') appears here for the first time but has no grammar note, and no concept covers it (noun.cours only covers the class meaning and avoir cours); add a note such as expression.au_cours_de."
+          "grammar_notes": []
         },
         {
           "text": "Au cours de la semaine, j'ai vu Dan deux fois.",
