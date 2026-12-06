@@ -31,9 +31,9 @@
         },
         {
           "text": "Tu as l'impression que c'est facile ?",
-          "en": "Do you think it's easy?",
+          "en": "Do you get the feeling it's easy?",
           "grammar_notes": [],
-          "review": "'Do you think it's easy?' loses the expression being taught and its often sceptical tone. Suggest: 'Do you get the feeling it's easy? / Does it seem easy to you?'"
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-06)"
         },
         {
           "text": "Il a fait une bonne impression.",
