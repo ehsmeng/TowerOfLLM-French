@@ -50,16 +50,16 @@
           "grammar_notes": []
         },
         {
-          "text": "Dis-le-moi en face.",
-          "en": "Say it to my face.",
+          "text": "Elle habite en face de chez moi.",
+          "en": "She lives across the street from me.",
           "grammar_notes": [],
-          "review": "Here 'en face' means 'to someone's face, directly', not 'opposite, across from', so the sentence doesn't show the meaning it is listed under; move it to its own meaning or replace it with a spatial example."
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-06)"
         },
         {
-          "text": "Regarde la vérité en face.",
-          "en": "Look the truth in the face.",
+          "text": "Il y a une école en face de la gare.",
+          "en": "There's a school opposite the station.",
           "grammar_notes": [],
-          "review": "'Regarder la vérité en face' uses the figurative 'squarely, in the face' sense, not 'opposite, across from'; move it to a separate meaning or replace it with a spatial example."
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-06)"
         }
       ]
     },
