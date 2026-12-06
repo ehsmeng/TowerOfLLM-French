@@ -45,10 +45,10 @@
           "grammar_notes": []
         },
         {
-          "text": "Il y a un monde fou ici.",
-          "en": "There's a huge crowd here.",
+          "text": "Mon frère est un peu fou.",
+          "en": "My brother is a bit crazy.",
           "grammar_notes": [],
-          "review": "In « un monde fou », fou is an intensifier meaning 'huge, tremendous' (and monde means 'crowd'), not 'crazy, mad', so the sentence doesn't show the listed meaning. Move it to a separate 'huge, tremendous' meaning or replace it with a sentence where fou means crazy."
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-06)"
         }
       ]
     },
