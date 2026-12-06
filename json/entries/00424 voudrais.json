@@ -75,8 +75,7 @@
         {
           "text": "Je voudrais vivre à Rome.",
           "en": "I'd like to live in Rome.",
-          "grammar_notes": [],
-          "review": "The split between 'polite request' and 'would want/would like to' is fuzzy: 'Je voudrais vivre à Rome' and 'Je voudrais acheter une nouvelle voiture' are the same use as 'Je voudrais voir ce film' in meaning 0, which is a wish, not a request; regroup so the two meanings are clearly distinct."
+          "grammar_notes": []
         },
         {
           "text": "Je voudrais acheter une nouvelle voiture.",

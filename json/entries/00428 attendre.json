@@ -36,9 +36,9 @@
         },
         {
           "text": "Je ne peux pas attendre.",
-          "en": "I can't wait.",
+          "en": "I'm not able to wait.",
           "grammar_notes": [],
-          "review": "English 'I can't wait' usually means eager anticipation, but 'Je ne peux pas attendre' only means being unable to wait; learners may misuse it, so translate as 'I can't wait (any longer)' or add a note."
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-06)"
         },
         {
           "text": "Je n'aime pas attendre.",

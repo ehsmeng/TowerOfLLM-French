@@ -39,9 +39,9 @@
         },
         {
           "text": "Le voyage en train était très beau.",
-          "en": "The train journey was very beautiful.",
+          "en": "The train journey was really lovely.",
           "grammar_notes": [],
-          "review": "'The train journey was very beautiful' is unnatural English; 'The train journey was really lovely/scenic' conveys 'très beau' better."
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-06)"
         },
         {
           "text": "Nous allons faire un voyage à Tokyo.",
