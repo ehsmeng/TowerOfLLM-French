@@ -50,10 +50,10 @@
           "grammar_notes": []
         },
         {
-          "text": "Il travaille pour la sécurité de l'hôtel.",
-          "en": "He works for the hotel's security.",
+          "text": "Il travaille à la sécurité de l'hôtel.",
+          "en": "He works in hotel security.",
           "grammar_notes": [],
-          "review": "« Il travaille pour la sécurité de l'hôtel » is ambiguous and slightly unnatural. It sounds like he works on behalf of the hotel's safety rather than in its security department; « Il travaille à la sécurité de l'hôtel » (\"He works in hotel security\") is the idiomatic phrasing."
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-06)"
         }
       ]
     }
