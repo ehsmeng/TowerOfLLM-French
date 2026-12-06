@@ -3,12 +3,12 @@
   "language": "fr",
   "order": 490,
   "form": "connait",
-  "base": "connaître",
+  "base": "connaitre",
   "translation": "(he / she) knows",
   "meanings": [
     {
       "gloss": "(he / she / it) knows, is familiar with",
-      "base": "connaître",
+      "base": "connaitre",
       "pos": "VERB",
       "morph": "present, 3rd person singular",
       "sentences": [
