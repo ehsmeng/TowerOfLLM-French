@@ -53,10 +53,10 @@
           "grammar_notes": []
         },
         {
-          "text": "Je ne veux pas être dans ta situation.",
+          "text": "Je ne voudrais pas être dans ta situation.",
           "en": "I wouldn't want to be in your situation.",
           "grammar_notes": [],
-          "review": "The translation 'I wouldn't want to be…' is conditional, but 'Je ne veux pas' is present, so a learner could misread the form; translate as 'I don't want to be in your situation' (or change the French to 'Je ne voudrais pas…')."
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-06)"
         }
       ]
     }
