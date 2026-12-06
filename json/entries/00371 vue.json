@@ -78,8 +78,7 @@
         {
           "text": "Je l'ai vue hier.",
           "en": "I saw her yesterday.",
-          "grammar_notes": [],
-          "review": "This appears to be the first feminine past participle in the course, so 'Je l'ai vue' is the first clear case of agreement with a preceding direct object (l' = la). It has no grammar note; consider adding one (e.g. 'participle.agreement_avoir') explaining why it is 'vue' and not 'vu'."
+          "grammar_notes": []
         },
         {
           "text": "Tu l'as vue ?",

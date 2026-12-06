@@ -26,8 +26,7 @@
           "en": "I ate almost nothing.",
           "grammar_notes": [
             "adverb.presque"
-          ],
-          "review": "The 'adverb.presque' note is attached to the third sentence, but presque is first shown in sentence 0 ('Il est presque dix heures.'), which is also the note's first example. Move the note to sentence 0."
+          ]
         },
         {
           "text": "Il n'y a presque personne.",
