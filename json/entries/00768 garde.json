@@ -54,9 +54,9 @@
       "sentences": [
         {
           "text": "Prends garde à toi !",
-          "en": "Watch out for yourself!",
+          "en": "Watch yourself!",
           "grammar_notes": [],
-          "review": "« Prends garde à toi ! » is usually a warning or veiled threat ('Watch out!' / 'You'd better watch out!'), and 'Watch out for yourself!' is unnatural English that misses this nuance. Suggest 'Watch out!' or 'Be careful!' with a note on the threatening tone."
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-06)"
         },
         {
           "text": "Il est de garde ce soir.",

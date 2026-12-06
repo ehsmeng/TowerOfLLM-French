@@ -50,10 +50,10 @@
           "grammar_notes": []
         },
         {
-          "text": "Qu'est-ce que tu aimes le plus, l'hiver ou l'été ?",
-          "en": "Which do you like more, winter or summer?",
+          "text": "Qu'est-ce que tu aimes le plus en hiver ?",
+          "en": "What do you like most in winter?",
           "grammar_notes": [],
-          "review": "This uses « été » meaning 'summer', but learners have only met « été » as the participle 'been'. The form passes the vocabulary check, but the meaning is new and unglossed. Consider marking the sentence as ahead or replacing it."
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-06)"
         },
         {
           "text": "L'hiver arrive.",
