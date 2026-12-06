@@ -46,9 +46,9 @@
         },
         {
           "text": "Ce n'est pas le moment de discuter.",
-          "en": "This isn't the time to argue.",
+          "en": "This isn't the time to talk.",
           "grammar_notes": [],
-          "review": "The translation 'to argue' is a sense not covered by the gloss 'to discuss, to talk'; use 'This isn't the time to talk' or add the 'argue' sense to the gloss."
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-06)"
         },
         {
           "text": "Je voudrais discuter de votre travail avec vous.",

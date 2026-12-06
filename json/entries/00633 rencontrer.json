@@ -36,9 +36,9 @@
         },
         {
           "text": "Je vais rencontrer Kate ce soir.",
-          "en": "I'm meeting Kate tonight.",
+          "en": "I'm going to meet Kate tonight (for the first time).",
           "grammar_notes": [],
-          "review": "'Rencontrer Kate' implies meeting her for the first time or a formal meeting, but 'I'm meeting Kate tonight' reads as meeting up with a friend (which would be 'voir' or 'retrouver'); clarify the translation, e.g. 'I'm meeting Kate (for the first time) tonight'. The same caution applies to 'On peut se rencontrer demain ?', where friends would more naturally say 'se voir'."
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-06)"
         },
         {
           "text": "Tu dois rencontrer ma sœur.",

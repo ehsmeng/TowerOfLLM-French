@@ -30,10 +30,10 @@
           "grammar_notes": []
         },
         {
-          "text": "Je vais en Algérie cet été.",
-          "en": "I'm going to Algeria this summer.",
+          "text": "Je vais en Algérie cette année.",
+          "en": "I'm going to Algeria this year.",
           "grammar_notes": [],
-          "review": "'été' here is the noun 'summer', a different word from the taught past participle 'été', so it is effectively untaught vocabulary in a sentence not marked ahead; consider 'Je vais en Algérie demain' or marking it ahead."
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-06)"
         },
         {
           "text": "On parle aussi kabyle en Algérie.",
@@ -42,9 +42,9 @@
         },
         {
           "text": "Tu connais l'Algérie ?",
-          "en": "Do you know Algeria?",
+          "en": "Have you been to Algeria?",
           "grammar_notes": [],
-          "review": "'Do you know Algeria?' is unnatural English and misses the sense of 'Tu connais l'Algérie ?'; suggest 'Have you been to Algeria?' or 'Are you familiar with Algeria?'."
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-06)"
         },
         {
           "text": "Il fait très chaud en Algérie.",

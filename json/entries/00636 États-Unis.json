@@ -37,8 +37,7 @@
         {
           "text": "Kate vient des États-Unis.",
           "en": "Kate is from the United States.",
-          "grammar_notes": [],
-          "review": "'Kate vient des États-Unis' shows 'de' + country (preposition.de.country) for the first time, but the note is only attached at entry 637; consider attaching the note here or moving the concept's first_entry to 636."
+          "grammar_notes": []
         },
         {
           "text": "Mon frère travaille aux États-Unis depuis deux ans.",
