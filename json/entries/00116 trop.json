@@ -14,8 +14,7 @@
         {
           "text": "C'est trop.",
           "en": "It's too much.",
-          "grammar_notes": [],
-          "review": "The quantity.trop concept is first shown in 'C'est trop.' (sentence 0), but the grammar note is attached to sentence 1; move the note to the first sentence."
+          "grammar_notes": []
         },
         {
           "text": "Il y a trop de monde.",

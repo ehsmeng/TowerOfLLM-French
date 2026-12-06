@@ -69,9 +69,9 @@
         },
         {
           "text": "Elle est avec un autre.",
-          "en": "She's with someone else.",
+          "en": "She's with another man.",
           "grammar_notes": [],
-          "review": "'Un autre' (masculine) here specifically means 'another man / another guy', which 'someone else' does not convey; consider 'She's with another man.'"
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-06)"
         }
       ]
     }
