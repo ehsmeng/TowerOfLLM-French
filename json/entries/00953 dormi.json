@@ -24,9 +24,9 @@
         },
         {
           "text": "Je n'ai pas dormi de la nuit.",
-          "en": "I didn't sleep all night.",
+          "en": "I didn't sleep a wink all night.",
           "grammar_notes": [],
-          "review": "'Je n'ai pas dormi de la nuit' means 'I didn't sleep at all last night'. The English 'I didn't sleep all night' can be read as 'I slept only part of the night'; suggest 'I didn't sleep a wink all night'."
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-06)"
         },
         {
           "text": "Il a dormi pendant tout le film.",
