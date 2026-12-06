@@ -15,8 +15,7 @@
         {
           "text": "Tu dois arrêter de boire.",
           "en": "You have to stop drinking.",
-          "grammar_notes": [],
-          "review": "This sentence is the first to show the construction 'arrêter de + infinitive' ('stop doing'), and it has no grammar note. The 'de' here is not obvious to English speakers. Consider adding a note such as 'verb.arreter_de', unless one already exists."
+          "grammar_notes": []
         },
         {
           "text": "Je ne peux pas arrêter de regarder ce film.",
