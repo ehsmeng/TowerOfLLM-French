@@ -45,10 +45,10 @@
           "grammar_notes": []
         },
         {
-          "text": "Elle serait là, mais elle travaille.",
-          "en": "She would be here, but she's working.",
+          "text": "Sans son travail, elle serait là.",
+          "en": "If it weren't for her work, she would be here.",
           "grammar_notes": [],
-          "review": "« Elle serait là, mais elle travaille » sounds incomplete without an implied condition, so it is slightly odd on its own. Suggested fix: « Elle serait bien là, mais elle travaille » or replace it with a clearer sentence."
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-06)"
         },
         {
           "text": "Ce ne serait pas juste.",
