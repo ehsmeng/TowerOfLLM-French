@@ -49,9 +49,9 @@
         },
         {
           "text": "J'ai besoin de boire.",
-          "en": "I need a drink.",
+          "en": "I need to drink something.",
           "grammar_notes": [],
-          "review": "In English, 'I need a drink' usually suggests alcohol, but 'J'ai besoin de boire' just means needing to drink something (e.g. from thirst); suggest 'I need to drink something.'"
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-06)"
         },
         {
           "text": "Le chien a besoin de boire.",
