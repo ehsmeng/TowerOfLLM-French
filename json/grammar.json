@@ -12467,9 +12467,9 @@
           "en": "There are a thousand people here."
         },
         {
-          "text": "Il y avait deux mille personnes.",
+          "text": "Il y avait deux-mille personnes.",
           "en": "There were two thousand people.",
-          "review": "This example should read 'Il y avait deux-mille personnes.' to follow the house style of hyphenated numbers."
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-06)"
         },
         {
           "text": "Je te l'ai dit mille fois !",

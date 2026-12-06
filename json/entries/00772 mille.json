@@ -34,10 +34,10 @@
           "grammar_notes": []
         },
         {
-          "text": "Il y avait deux mille personnes.",
+          "text": "Il y avait deux-mille personnes.",
           "en": "There were two thousand people.",
           "grammar_notes": [],
-          "review": "House style hyphenates all numbers, so 'deux mille' should be 'deux-mille': 'Il y avait deux-mille personnes.'"
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-06)"
         },
         {
           "text": "Ce village a mille ans.",
@@ -45,10 +45,10 @@
           "grammar_notes": []
         },
         {
-          "text": "Cette ville a trois mille ans.",
+          "text": "Cette ville a trois-mille ans.",
           "en": "This city is three thousand years old.",
           "grammar_notes": [],
-          "review": "House style hyphenates all numbers, so 'trois mille' should be 'trois-mille': 'Cette ville a trois-mille ans.'"
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-06)"
         }
       ]
     }
