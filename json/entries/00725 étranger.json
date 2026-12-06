@@ -36,21 +36,15 @@
           "grammar_notes": []
         },
         {
-          "text": "Ne parle jamais à un étranger.",
-          "en": "Never talk to a stranger.",
-          "grammar_notes": [],
-          "review": "In French 'étranger' mainly means 'foreigner'; the everyday word for an unknown person is 'inconnu' ('Ne parle jamais à un inconnu'), so translating 'un étranger' as 'a stranger' misleads learners. Either translate as 'a foreigner' or add a note on the nuance."
-        },
-        {
           "text": "Pour eux, je serai toujours un étranger.",
           "en": "To them, I'll always be an outsider.",
           "grammar_notes": []
         },
         {
           "text": "Un étranger m'a demandé le chemin de la gare.",
-          "en": "A stranger asked me the way to the station.",
+          "en": "A foreigner asked me the way to the station.",
           "grammar_notes": [],
-          "review": "A French speaker would understand 'Un étranger' here as 'a foreigner', not 'a stranger' (that would be 'un inconnu'); change the translation to 'A foreigner asked me…'."
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-06)"
         }
       ]
     },

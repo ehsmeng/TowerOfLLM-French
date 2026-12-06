@@ -38,10 +38,10 @@
           "grammar_notes": []
         },
         {
-          "text": "Il a écrit un nombre sur la porte.",
-          "en": "He wrote a number on the door.",
+          "text": "Il a écrit un nombre dans son livre.",
+          "en": "He wrote a number in his book.",
           "grammar_notes": [],
-          "review": "A number written on a door (house or room number) is normally 'un numéro', not 'un nombre', so this sentence reads oddly; prefer a context like 'Il a écrit un nombre sur la table' or 'sur un papier'."
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-06)"
         },
         {
           "text": "Cent est un grand nombre.",

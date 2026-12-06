@@ -66,10 +66,10 @@
           "grammar_notes": []
         },
         {
-          "text": "Adam a écrit un journal pendant son voyage.",
-          "en": "Adam kept a diary during his trip.",
+          "text": "Adam a écrit dans son journal pendant son voyage.",
+          "en": "Adam wrote in his diary during his trip.",
           "grammar_notes": [],
-          "review": "The usual collocation for 'kept a diary' is 'tenir un journal' ('Adam a tenu un journal pendant son voyage'); 'a écrit un journal' is understandable but less idiomatic."
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-06)"
         }
       ]
     },
