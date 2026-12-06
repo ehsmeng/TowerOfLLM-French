@@ -15,9 +15,7 @@
         {
           "text": "Il est dans sa maison.",
           "en": "He's in his house.",
-          "grammar_notes": [
-            "determiner.possessive.agreement"
-          ]
+          "grammar_notes": []
         },
         {
           "text": "Elle est dans sa maison.",

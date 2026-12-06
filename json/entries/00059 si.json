@@ -15,7 +15,7 @@
           "text": "Et si c'est lui ?",
           "en": "What if it's him?",
           "grammar_notes": [
-            "conjunction.si"
+            "word.si"
           ]
         },
         {
@@ -54,9 +54,7 @@
         {
           "text": "Tu n'es pas de Paris ? — Si !",
           "en": "You're not from Paris? — Yes, I am!",
-          "grammar_notes": [
-            "response.si"
-          ]
+          "grammar_notes": []
         },
         {
           "text": "Ce n'est pas à toi ? — Si, c'est à moi.",

@@ -28,19 +28,18 @@
       "morph": "3rd person plural, direct object",
       "sentences": [
         {
-          "text": "Je les suis.",
-          "en": "I'm following them.",
-          "grammar_notes": []
+          "text": "Je les aime.",
+          "en": "I love them.",
+          "grammar_notes": [],
+          "ahead": true,
+          "notes": "written by claude-opus-5-5 (finalize: suivre meaning removed, 2026-12-06)"
         },
         {
-          "text": "Je ne les suis pas.",
-          "en": "I'm not following them.",
-          "grammar_notes": []
-        },
-        {
-          "text": "Maria est avec Marc ; je les suis.",
-          "en": "Maria is with Marc; I'm following them.",
-          "grammar_notes": []
+          "text": "Je ne les vois pas.",
+          "en": "I don't see them.",
+          "grammar_notes": [],
+          "ahead": true,
+          "notes": "written by claude-opus-5-5 (finalize: suivre meaning removed, 2026-12-06)"
         }
       ],
       "notes": "REVIEW warning: The pronoun meaning has base 'les' while the entry base is 'le'. The lemma should be 'le' for consistency."

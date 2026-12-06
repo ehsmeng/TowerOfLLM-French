@@ -20,7 +20,9 @@
         {
           "text": "Tu es avec lui ?",
           "en": "Are you with him?",
-          "grammar_notes": []
+          "grammar_notes": [
+            "address.tu"
+          ]
         },
         {
           "text": "Tu n'es pas avec moi ?",

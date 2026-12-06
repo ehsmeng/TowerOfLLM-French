@@ -15,9 +15,7 @@
         {
           "text": "Cette maison est à moi.",
           "en": "This house is mine.",
-          "grammar_notes": [
-            "determiner.demonstrative.cette"
-          ]
+          "grammar_notes": []
         },
         {
           "text": "Où est cette maison ?",

@@ -29,29 +29,18 @@
       "morph": "3rd person singular feminine, direct object",
       "sentences": [
         {
-          "text": "Je la suis.",
-          "en": "I'm following her.",
-          "grammar_notes": []
+          "text": "Je la connais.",
+          "en": "I know her.",
+          "grammar_notes": [],
+          "ahead": true,
+          "notes": "written by claude-opus-5-5 (finalize: suivre meaning removed, 2026-12-06)"
         },
         {
-          "text": "Je ne la suis pas.",
-          "en": "I'm not following her.",
-          "grammar_notes": []
-        },
-        {
-          "text": "Sandra ? Je la suis.",
-          "en": "Sandra? I'm following her.",
-          "grammar_notes": []
-        },
-        {
-          "text": "Christine est avec lui ; je la suis.",
-          "en": "Christine is with him; I'm following her.",
-          "grammar_notes": []
-        },
-        {
-          "text": "Elle ? Je ne la suis pas.",
-          "en": "Her? I'm not following her.",
-          "grammar_notes": []
+          "text": "Il ne la voit pas.",
+          "en": "He doesn't see her.",
+          "grammar_notes": [],
+          "ahead": true,
+          "notes": "written by claude-opus-5-5 (finalize: suivre meaning removed, 2026-12-06)"
         }
       ],
       "notes": "REVIEW warning: The pronoun meaning has base 'la' while the entry base and the determiner meaning use 'le'. The pronoun's lemma is normally 'le' too, so use 'le' for consistency."

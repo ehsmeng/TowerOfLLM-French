@@ -15,7 +15,7 @@
           "text": "C'est tout.",
           "en": "That's all.",
           "grammar_notes": [
-            "pronoun.tout"
+            "word.tout"
           ]
         },
         {
@@ -74,9 +74,7 @@
         {
           "text": "Tout le monde est ici.",
           "en": "Everyone is here.",
-          "grammar_notes": [
-            "determiner.tout"
-          ]
+          "grammar_notes": []
         },
         {
           "text": "C'est pour tout le monde.",

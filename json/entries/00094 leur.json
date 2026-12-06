@@ -16,7 +16,7 @@
           "text": "C'est leur maison.",
           "en": "It's their house.",
           "grammar_notes": [
-            "determiner.possessive.leur"
+            "word.leur"
           ]
         },
         {
@@ -55,9 +55,7 @@
         {
           "text": "Je leur ai tout dit.",
           "en": "I told them everything.",
-          "grammar_notes": [
-            "pronoun.object.indirect.leur"
-          ]
+          "grammar_notes": []
         },
         {
           "text": "Elle ne leur a rien dit.",

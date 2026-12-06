@@ -13,36 +13,18 @@
       "morph": "2nd person singular, subject",
       "sentences": [
         {
-          "text": "Tu le suis ?",
-          "en": "Are you following him?",
-          "grammar_notes": [
-            "address.tu"
-          ]
+          "text": "Tu es avec moi ?",
+          "en": "Are you with me?",
+          "grammar_notes": [],
+          "ahead": true,
+          "notes": "written by claude-opus-5-5 (finalize: suivre meaning removed, 2026-12-06)"
         },
         {
-          "text": "Tu ne la suis pas ?",
-          "en": "Aren't you following her?",
-          "grammar_notes": []
-        },
-        {
-          "text": "Tu les suis ?",
-          "en": "Are you following them?",
-          "grammar_notes": []
-        },
-        {
-          "text": "Bruno et Marc ? Tu les suis ?",
-          "en": "Bruno and Marc? Are you following them?",
-          "grammar_notes": []
-        },
-        {
-          "text": "Moi, je le suis, et tu la suis.",
-          "en": "I'm following him, and you're following her.",
-          "grammar_notes": []
-        },
-        {
-          "text": "Tu ne le suis pas.",
-          "en": "You're not following him.",
-          "grammar_notes": []
+          "text": "Tu n'es pas avec elle ?",
+          "en": "Aren't you with her?",
+          "grammar_notes": [],
+          "ahead": true,
+          "notes": "written by claude-opus-5-5 (finalize: suivre meaning removed, 2026-12-06)"
         }
       ]
     }

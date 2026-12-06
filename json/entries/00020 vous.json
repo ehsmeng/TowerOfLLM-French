@@ -70,15 +70,18 @@
       "morph": "2nd person plural or formal, object",
       "sentences": [
         {
-          "text": "Je vous suis.",
-          "en": "I'm following you. (formal)",
-          "grammar_notes": []
+          "text": "Je vous vois.",
+          "en": "I see you.",
+          "grammar_notes": [],
+          "ahead": true,
+          "notes": "written by claude-opus-5-5 (finalize: suivre meaning removed, 2026-12-06)"
         },
         {
-          "text": "Je ne vous suis pas.",
-          "en": "I don't follow you. (formal)",
+          "text": "Je ne vous connais pas.",
+          "en": "I don't know you.",
           "grammar_notes": [],
-          "review": "'I don't follow you' suggests the figurative sense 'I don't understand you', which doesn't match the literal 'I'm following you' just above. Use 'I'm not following you. (formal)' to keep them consistent, or explain the idiom."
+          "ahead": true,
+          "notes": "written by claude-opus-5-5 (finalize: suivre meaning removed, 2026-12-06)"
         }
       ]
     }

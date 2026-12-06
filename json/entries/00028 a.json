@@ -22,7 +22,9 @@
         {
           "text": "Elle l'a.",
           "en": "She has it.",
-          "grammar_notes": []
+          "grammar_notes": [
+            "pronoun.object.direct"
+          ]
         },
         {
           "text": "Il ne l'a pas.",

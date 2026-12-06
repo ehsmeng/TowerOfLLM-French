@@ -15,9 +15,7 @@
         {
           "text": "Quand est-ce que tu es à Paris ?",
           "en": "When are you in Paris?",
-          "grammar_notes": [
-            "question.quand"
-          ]
+          "grammar_notes": []
         },
         {
           "text": "Quand ?",
