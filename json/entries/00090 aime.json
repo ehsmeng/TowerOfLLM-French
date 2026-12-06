@@ -79,15 +79,15 @@
         },
         {
           "text": "On aime beaucoup Paris.",
-          "en": "We really love Paris.",
+          "en": "We really like Paris.",
           "grammar_notes": [],
-          "review": "« aimer beaucoup » with a thing means 'like a lot', not 'love', and this contradicts « J'aime beaucoup votre maison » = 'I really like your house'; translate as 'We really like Paris.'"
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-06)"
         },
         {
           "text": "Je l'aime bien.",
-          "en": "I like him.",
+          "en": "I quite like it.",
           "grammar_notes": [],
-          "review": "« Je l'aime bien » is about liking a person, but it is listed under the meaning glossed 'like, enjoy (things, activities)'. Broaden the gloss (e.g. 'like (people, things, activities)') or note that l' can also mean 'it'."
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-06)"
         },
         {
           "text": "Qu'est-ce qu'il aime ?",
@@ -95,10 +95,10 @@
           "grammar_notes": []
         },
         {
-          "text": "J'aime l'été.",
-          "en": "I like summer.",
+          "text": "J'aime ma maison.",
+          "en": "I like my house.",
           "grammar_notes": [],
-          "review": "« l'été » (summer) is an untaught noun that only looks like the known participle « été ». Mark the sentence ahead or replace it, e.g. « J'aime Paris. »"
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-06)"
         }
       ]
     }

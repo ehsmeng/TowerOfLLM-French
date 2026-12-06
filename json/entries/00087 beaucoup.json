@@ -66,10 +66,10 @@
           "grammar_notes": []
         },
         {
-          "text": "Il y a beaucoup de monde à Paris l'été.",
-          "en": "There are lots of people in Paris in summer.",
+          "text": "Il y a beaucoup de monde à Paris.",
+          "en": "There are a lot of people in Paris.",
           "grammar_notes": [],
-          "review": "Here « été » is the noun 'summer', which has not been taught; only its homograph, the past participle of être, has. The vocabulary check passes it anyway. Mark the sentence ahead or drop « l'été »."
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-06)"
         },
         {
           "text": "Vous avez beaucoup de temps ?",
