@@ -39,9 +39,9 @@
         },
         {
           "text": "Elles n'en ont plus.",
-          "en": "They don't have any more.",
+          "en": "They don't have any left.",
           "grammar_notes": [],
-          "review": "\"They don't have any more\" can be misread as a comparative (\"they don't have more\"). \"They don't have any left\" captures n'en ... plus better."
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-06)"
         },
         {
           "text": "Ont-ils une maison ici ?",

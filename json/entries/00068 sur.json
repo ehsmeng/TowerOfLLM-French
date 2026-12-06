@@ -22,10 +22,10 @@
           "grammar_notes": []
         },
         {
-          "text": "Il y a une chose sur toi.",
-          "en": "There's something on you.",
+          "text": "Qu'est-ce que tu as sur toi ?",
+          "en": "What do you have on you?",
           "grammar_notes": [],
-          "review": "\"Il y a une chose sur toi\" sounds odd; a native speaker would say \"Il y a quelque chose sur toi\". Consider replacing the sentence, since quelque isn't taught yet."
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-06)"
         },
         {
           "text": "Elle l'a sur elle.",
