@@ -76,10 +76,10 @@
           "grammar_notes": []
         },
         {
-          "text": "Il est assez grand.",
-          "en": "He's quite tall.",
+          "text": "C'est un homme assez grand.",
+          "en": "He's a fairly tall man.",
           "grammar_notes": [],
-          "review": "Out of context, « Il est assez grand. » most readily means 'He's big/tall enough', the 'enough' sense, especially right after « assez grand pour… » in the previous meaning. It doesn't clearly show 'quite'; consider an unambiguous sentence such as « Il est assez souvent ici. »"
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-06)"
         },
         {
           "text": "Je vais assez souvent à Paris.",

@@ -73,10 +73,10 @@
           "grammar_notes": []
         },
         {
-          "text": "Qu'est-ce qui arrive ?",
-          "en": "What's happening?",
+          "text": "Ça arrive souvent.",
+          "en": "That happens often.",
           "grammar_notes": [],
-          "review": "« Qu'est-ce qui arrive ? » is understandable but much less idiomatic than « Qu'est-ce qui se passe ? » for 'What's happening?'. Consider replacing it with a more natural sentence such as « Ça arrive souvent. »"
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-06)"
         }
       ]
     },
