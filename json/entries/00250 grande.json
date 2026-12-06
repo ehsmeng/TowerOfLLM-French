@@ -29,9 +29,9 @@
         },
         {
           "text": "Ta fille est grande maintenant.",
-          "en": "Your daughter is big now.",
+          "en": "Your daughter is all grown up now.",
           "grammar_notes": [],
-          "review": "'Your daughter is big now.' misses the usual nuance of 'grown up'; suggest 'Your daughter is all grown up now.'"
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-06)"
         },
         {
           "text": "Ma mère n'est pas très grande.",

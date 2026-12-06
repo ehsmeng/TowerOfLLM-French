@@ -31,9 +31,9 @@
         },
         {
           "text": "Eux, ils ont raison.",
-          "en": "They're right.",
+          "en": "They're the ones who are right.",
           "grammar_notes": [],
-          "review": "The translation 'They're right.' drops the emphasis that 'Eux,' adds, which is the point of the sentence; suggest 'THEY're right.' or 'Them, they're right.'"
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-06)"
         },
         {
           "text": "C'est pour eux.",

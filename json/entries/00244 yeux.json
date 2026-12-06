@@ -46,9 +46,9 @@
         },
         {
           "text": "Dis-le-moi les yeux dans les yeux.",
-          "en": "Tell me looking me in the eye.",
+          "en": "Look me in the eye and tell me.",
           "grammar_notes": [],
-          "review": "The English 'Tell me looking me in the eye.' is awkward and unclear; suggest 'Look me in the eye and tell me.' or 'Tell me to my face.'"
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-06)"
         },
         {
           "text": "Mes yeux ne sont plus ce qu'ils étaient.",
