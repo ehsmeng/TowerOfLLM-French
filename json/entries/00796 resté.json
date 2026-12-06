@@ -34,9 +34,9 @@
         },
         {
           "text": "Je suis resté seul.",
-          "en": "I was left alone.",
+          "en": "I was left on my own.",
           "grammar_notes": [],
-          "review": "\"I was left alone\" is misleading, because in English it usually means \"nobody bothered me\"; the French means the subject stayed or remained on his own. Suggest \"I stayed on my own\" or \"I was left on my own.\""
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-06)"
         },
         {
           "text": "Il n'est resté que deux minutes.",
