@@ -83,9 +83,9 @@
         },
         {
           "text": "Il ne s'est pas rendu compte du problème.",
-          "en": "He didn't realize the problem.",
+          "en": "He didn't notice the problem.",
           "grammar_notes": [],
-          "review": "The English 'He didn't realize the problem' is unidiomatic; use 'He didn't realize there was a problem' or 'He wasn't aware of the problem'."
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-06)"
         },
         {
           "text": "Elle s'est rendu compte qu'il était tard.",
