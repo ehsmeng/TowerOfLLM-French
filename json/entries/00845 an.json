@@ -15,8 +15,7 @@
         {
           "text": "Mon fils a un an.",
           "en": "My son is one year old.",
-          "grammar_notes": [],
-          "review": "This is the first entry for 'an' and 'année' is already known, yet no note explains the an/année distinction (an with numbers and in par an, l'an dernier; année for duration and description); consider adding one, as it parallels the soir/soirée and jour/journée notes."
+          "grammar_notes": []
         },
         {
           "text": "Je l'ai vu il y a un an.",
