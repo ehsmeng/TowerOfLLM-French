@@ -78,10 +78,10 @@
           "grammar_notes": []
         },
         {
-          "text": "Tu pourrais faire attention !",
-          "en": "You could be more careful!",
+          "text": "Tu pourrais faire attention, s'il te plait ?",
+          "en": "Could you be careful, please?",
           "grammar_notes": [],
-          "review": "« Tu pourrais faire attention ! » is a reproach (an annoyed rebuke), not a polite request, so it sits oddly under 'could you...? (polite request)'; either move it or say in the translation that it is a reproach, e.g. 'You could be more careful! (annoyed)'."
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-06)"
         }
       ]
     }
