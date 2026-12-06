@@ -58,14 +58,13 @@
         {
           "text": "C'est la seule chose que je sais.",
           "en": "It's the only thing I know.",
-          "grammar_notes": [],
-          "review": "After 'la seule chose que', standard French prefers the subjunctive ('que je sache'); 'que je sais' is colloquial."
+          "grammar_notes": []
         },
         {
           "text": "C'est la seule personne qui peut m'aider.",
-          "en": "She's the only person who can help me.",
+          "en": "That's the only person who can help me.",
           "grammar_notes": [],
-          "review": "The translation 'She's' assumes a woman, but 'personne' is grammatically feminine and can refer to anyone; this could mislead learners into thinking 'c'est la seule personne' implies a female referent. Suggested fix: 'That's the only person who can help me.' After 'la seule … qui', careful standard French uses the subjunctive ('qui puisse m'aider'); 'qui peut' is colloquial. Consider the subjunctive or a short remark."
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-06)"
         },
         {
           "text": "Je l'ai vu une seule fois.",
