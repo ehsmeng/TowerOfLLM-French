@@ -46,9 +46,9 @@
         },
         {
           "text": "J'ai un poids sur le cœur.",
-          "en": "I have a weight on my heart.",
+          "en": "Something is weighing on my heart.",
           "grammar_notes": [],
-          "review": "'I have a weight on my heart' is a literal rendering that misses the idiom's meaning; suggest 'Something is weighing on me.' or 'I have something on my mind.'"
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-06)"
         },
         {
           "text": "Son opinion a beaucoup de poids.",
