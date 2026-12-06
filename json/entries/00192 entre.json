@@ -103,10 +103,10 @@
           "grammar_notes": []
         },
         {
-          "text": "Entre dans la voiture.",
-          "en": "Get in the car.",
+          "text": "Entre dans la maison avec moi.",
+          "en": "Come into the house with me.",
           "grammar_notes": [],
-          "review": "For getting into a car, French normally says 'monter dans la voiture'; 'Entre dans la voiture' sounds unidiomatic. Suggest a different example, e.g. 'Entre dans la maison.'"
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-06)"
         }
       ]
     }
