@@ -13,10 +13,10 @@
       "morph": "masculine singular",
       "sentences": [
         {
-          "text": "C'est un bon point.",
-          "en": "That's a good point.",
+          "text": "Il reste un point.",
+          "en": "There's one point left.",
           "grammar_notes": [],
-          "review": "In French, « un bon point » mainly means a plus or a merit point (as in school), so « C'est un bon point » for 'That's a good point' in a discussion is an anglicism; natives would say « C'est juste » or « Bonne remarque ». Consider replacing it or translating it as 'That's a plus.'"
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-06)"
         },
         {
           "text": "Sur ce point, tu as raison.",
