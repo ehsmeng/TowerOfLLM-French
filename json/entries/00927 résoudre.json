@@ -53,10 +53,10 @@
           "grammar_notes": []
         },
         {
-          "text": "Nous devons trouver un moyen de résoudre la situation.",
-          "en": "We have to find a way to resolve the situation.",
+          "text": "Nous devons trouver un moyen de résoudre nos problèmes.",
+          "en": "We have to find a way to solve our problems.",
           "grammar_notes": [],
-          "review": "« résoudre la situation » is a slightly awkward collocation; one normally resolves a problem and settles or gets out of a situation. Suggest « un moyen de résoudre ce problème » or another object."
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-06)"
         }
       ]
     }

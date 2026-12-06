@@ -54,9 +54,9 @@
         },
         {
           "text": "On dirait ton père !",
-          "en": "You look just like your father!",
+          "en": "You sound just like your father!",
           "grammar_notes": [],
-          "review": "« On dirait ton père ! » is typically said about someone's words or behaviour ('You sound just like your father!'), not only about looks. The translation 'You look just like your father!' gives learners only the visual reading; suggest 'You sound just like your father!' or mention both."
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-06)"
         },
         {
           "text": "On dirait qu'il n'y a personne.",

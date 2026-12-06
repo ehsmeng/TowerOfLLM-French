@@ -33,10 +33,10 @@
           "grammar_notes": []
         },
         {
-          "text": "Qu'est-ce que je ferai sans toi ?",
-          "en": "What will I do without you?",
+          "text": "Je ferai tout pour toi.",
+          "en": "I'll do anything for you.",
           "grammar_notes": [],
-          "review": "Natives almost always say this with the conditional (« Qu'est-ce que je ferais sans toi ? »); the future only fits if the other person is actually leaving, so it is a poor model sentence for 'ferai'. Consider replacing it with a different sentence."
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-06)"
         },
         {
           "text": "Je ferai attention.",
