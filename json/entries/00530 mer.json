@@ -18,10 +18,10 @@
           "grammar_notes": []
         },
         {
-          "text": "On va à la mer cet été ?",
-          "en": "Shall we go to the seaside this summer?",
+          "text": "On va à la mer demain ?",
+          "en": "Shall we go to the seaside tomorrow?",
           "grammar_notes": [],
-          "review": "« cet été » uses été in the sense 'summer'. Only the past participle of être has been taught, so this noun is new to learners but the sentence is not marked ahead. Either mark the sentence ahead or replace it, e.g. « On va à la mer demain ? »."
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-06)"
         },
         {
           "text": "La maison est près de la mer.",
