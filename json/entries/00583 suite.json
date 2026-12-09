@@ -86,8 +86,8 @@
           "grammar_notes": []
         },
         {
-          "text": "Par la suite, elle a appris le kabyle.",
-          "en": "Later on, she learned Kabyle.",
+          "text": "Par la suite, elle a appris l'anglais.",
+          "en": "Later on, she learned English.",
           "grammar_notes": [],
           "notes": "added by claude-opus-5-5 (tools/repair.py, 2026-12-06)"
         },
