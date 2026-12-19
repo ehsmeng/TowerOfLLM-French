@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "language": "fr",
+ "order": 330,
+ "audio": "00330 connais.mp3",
+ "audio_sha256": "53033a5f4782f1df8b50902d2f239fe7864aece658036074fa917e51a70dc99c",
+ "duration": 41.789,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.544},
+  {"kind": "target", "sentence": 0, "start": 2.275, "end": 3.138},
+  {"kind": "en", "sentence": 0, "start": 3.757, "end": 4.603},
+  {"kind": "target", "sentence": 1, "start": 5.664, "end": 6.527},
+  {"kind": "en", "sentence": 1, "start": 7.259, "end": 7.987},
+  {"kind": "target", "sentence": 2, "start": 9.113, "end": 10.73},
+  {"kind": "en", "sentence": 2, "start": 11.345, "end": 12.402},
+  {"kind": "target", "sentence": 3, "start": 13.523, "end": 14.665},
+  {"kind": "en", "sentence": 3, "start": 15.297, "end": 16.159},
+  {"kind": "target", "sentence": 4, "start": 17.288, "end": 18.416},
+  {"kind": "en", "sentence": 4, "start": 19.069, "end": 19.996},
+  {"kind": "target", "sentence": 5, "start": 21.209, "end": 22.678},
+  {"kind": "en", "sentence": 5, "start": 23.263, "end": 24.654},
+  {"kind": "target", "sentence": 6, "start": 25.717, "end": 27.052},
+  {"kind": "en", "sentence": 6, "start": 27.769, "end": 28.676},
+  {"kind": "target", "sentence": 7, "start": 29.742, "end": 30.527},
+  {"kind": "en", "sentence": 7, "start": 31.084, "end": 31.883},
+  {"kind": "target", "sentence": 8, "start": 32.981, "end": 34.111},
+  {"kind": "en", "sentence": 8, "start": 34.692, "end": 35.59},
+  {"kind": "target", "sentence": 9, "start": 36.641, "end": 38.468},
+  {"kind": "en", "sentence": 9, "start": 39.118, "end": 40.763}
+ ]
+}

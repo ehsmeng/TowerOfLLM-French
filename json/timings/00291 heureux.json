@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "language": "fr",
+ "order": 291,
+ "audio": "00291 heureux.mp3",
+ "audio_sha256": "065d5d52c73c6735ef214c802ee6ad468c2a25c9eb19129833079c5034d1feb7",
+ "duration": 40.257,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.465},
+  {"kind": "target", "sentence": 0, "start": 2.32, "end": 3.144},
+  {"kind": "en", "sentence": 0, "start": 3.972, "end": 4.673},
+  {"kind": "target", "sentence": 1, "start": 5.678, "end": 6.778},
+  {"kind": "en", "sentence": 1, "start": 7.626, "end": 8.425},
+  {"kind": "target", "sentence": 2, "start": 9.559, "end": 10.427},
+  {"kind": "en", "sentence": 2, "start": 11.199, "end": 11.924},
+  {"kind": "target", "sentence": 3, "start": 12.984, "end": 14.216},
+  {"kind": "en", "sentence": 3, "start": 14.755, "end": 15.522},
+  {"kind": "target", "sentence": 4, "start": 16.726, "end": 18.082},
+  {"kind": "en", "sentence": 4, "start": 18.682, "end": 19.737},
+  {"kind": "target", "sentence": 5, "start": 20.867, "end": 22.331},
+  {"kind": "en", "sentence": 5, "start": 23.014, "end": 23.954},
+  {"kind": "target", "sentence": 6, "start": 25.064, "end": 26.47},
+  {"kind": "en", "sentence": 6, "start": 27.081, "end": 27.777},
+  {"kind": "target", "sentence": 7, "start": 28.86, "end": 29.759},
+  {"kind": "en", "sentence": 7, "start": 30.542, "end": 31.212},
+  {"kind": "target", "sentence": 8, "start": 32.319, "end": 33.558},
+  {"kind": "en", "sentence": 8, "start": 34.286, "end": 35.316},
+  {"kind": "target", "sentence": 9, "start": 36.404, "end": 37.539},
+  {"kind": "en", "sentence": 9, "start": 38.228, "end": 39.282}
+ ]
+}

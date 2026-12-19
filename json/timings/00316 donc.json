@@ -1,0 +1,30 @@
+{
+ "schema_version": 1,
+ "language": "fr",
+ "order": 316,
+ "audio": "00316 donc.mp3",
+ "audio_sha256": "57c33d22fdcf2cdbfb0bd3471446cb7881a71cddbf28d2548d20db10703a3204",
+ "duration": 45.484,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.542},
+  {"kind": "target", "sentence": 0, "start": 2.129, "end": 4.011},
+  {"kind": "en", "sentence": 0, "start": 4.744, "end": 6.021},
+  {"kind": "target", "sentence": 1, "start": 7.198, "end": 9.75},
+  {"kind": "en", "sentence": 1, "start": 10.289, "end": 11.773},
+  {"kind": "target", "sentence": 2, "start": 12.893, "end": 14.647},
+  {"kind": "en", "sentence": 2, "start": 15.32, "end": 16.821},
+  {"kind": "target", "sentence": 3, "start": 17.853, "end": 20.23},
+  {"kind": "en", "sentence": 3, "start": 20.92, "end": 22.935},
+  {"kind": "target", "sentence": 4, "start": 24.049, "end": 25.531},
+  {"kind": "en", "sentence": 4, "start": 26.36, "end": 27.633},
+  {"kind": "target", "sentence": 5, "start": 28.781, "end": 30.562},
+  {"kind": "en", "sentence": 5, "start": 31.337, "end": 32.243},
+  {"kind": "target", "sentence": 6, "start": 33.279, "end": 34.391},
+  {"kind": "en", "sentence": 6, "start": 35.186, "end": 36.288},
+  {"kind": "target", "sentence": 7, "start": 37.298, "end": 38.668},
+  {"kind": "en", "sentence": 7, "start": 39.353, "end": 40.461},
+  {"kind": "target", "sentence": 8, "start": 41.573, "end": 42.953},
+  {"kind": "en", "sentence": 8, "start": 43.582, "end": 44.458}
+ ]
+}

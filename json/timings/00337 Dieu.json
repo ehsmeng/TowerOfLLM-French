@@ -1,0 +1,30 @@
+{
+ "schema_version": 1,
+ "language": "fr",
+ "order": 337,
+ "audio": "00337 Dieu.mp3",
+ "audio_sha256": "cffc93808a0a9af021311a05da68360236bcd1c23d3795fa16e907e14373dac5",
+ "duration": 40.178,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.605},
+  {"kind": "target", "sentence": 0, "start": 2.267, "end": 3.022},
+  {"kind": "en", "sentence": 0, "start": 3.578, "end": 4.462},
+  {"kind": "target", "sentence": 1, "start": 5.577, "end": 6.428},
+  {"kind": "en", "sentence": 1, "start": 7.149, "end": 8.064},
+  {"kind": "target", "sentence": 2, "start": 9.133, "end": 10.378},
+  {"kind": "en", "sentence": 2, "start": 10.989, "end": 12.231},
+  {"kind": "target", "sentence": 3, "start": 13.273, "end": 14.318},
+  {"kind": "en", "sentence": 3, "start": 15.001, "end": 15.951},
+  {"kind": "target", "sentence": 4, "start": 17.048, "end": 18.362},
+  {"kind": "en", "sentence": 4, "start": 19.012, "end": 19.853},
+  {"kind": "target", "sentence": 5, "start": 20.921, "end": 22.622},
+  {"kind": "en", "sentence": 5, "start": 23.331, "end": 24.63},
+  {"kind": "target", "sentence": 6, "start": 25.715, "end": 27.3},
+  {"kind": "en", "sentence": 6, "start": 28.046, "end": 29.254},
+  {"kind": "target", "sentence": 7, "start": 30.363, "end": 31.83},
+  {"kind": "en", "sentence": 7, "start": 32.579, "end": 34.408},
+  {"kind": "target", "sentence": 8, "start": 35.467, "end": 37.146},
+  {"kind": "en", "sentence": 8, "start": 37.778, "end": 39.212}
+ ]
+}
