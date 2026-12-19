@@ -1,0 +1,28 @@
+{
+ "schema_version": 1,
+ "language": "fr",
+ "order": 436,
+ "audio": "00436 soyez.mp3",
+ "audio_sha256": "784ae15470d6467c4f3bcfa4a39fdda8e3eb4ea785a9bbff641815c918f2b1b5",
+ "duration": 36.184,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.5},
+  {"kind": "target", "sentence": 0, "start": 2.277, "end": 3.208},
+  {"kind": "en", "sentence": 0, "start": 4.039, "end": 4.84},
+  {"kind": "target", "sentence": 1, "start": 6.015, "end": 7.652},
+  {"kind": "en", "sentence": 1, "start": 8.604, "end": 9.317},
+  {"kind": "target", "sentence": 2, "start": 10.47, "end": 12.054},
+  {"kind": "en", "sentence": 2, "start": 12.59, "end": 13.233},
+  {"kind": "target", "sentence": 3, "start": 14.242, "end": 15.686},
+  {"kind": "en", "sentence": 3, "start": 16.335, "end": 17.234},
+  {"kind": "target", "sentence": 4, "start": 18.334, "end": 19.687},
+  {"kind": "en", "sentence": 4, "start": 20.478, "end": 21.526},
+  {"kind": "target", "sentence": 5, "start": 22.612, "end": 23.984},
+  {"kind": "en", "sentence": 5, "start": 24.722, "end": 25.705},
+  {"kind": "target", "sentence": 6, "start": 26.882, "end": 28.796},
+  {"kind": "en", "sentence": 6, "start": 29.339, "end": 30.365},
+  {"kind": "target", "sentence": 7, "start": 31.465, "end": 33.298},
+  {"kind": "en", "sentence": 7, "start": 34.027, "end": 35.148}
+ ]
+}

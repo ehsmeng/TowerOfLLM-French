@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "language": "fr",
+ "order": 440,
+ "audio": "00440 pain.mp3",
+ "audio_sha256": "8e68e5e8d95176bca4e0bc0449f88082db2e1b8c212d2a92e748a605b1db4f6c",
+ "duration": 44.74,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.432},
+  {"kind": "target", "sentence": 0, "start": 2.052, "end": 2.845},
+  {"kind": "en", "sentence": 0, "start": 3.57, "end": 4.347},
+  {"kind": "target", "sentence": 1, "start": 5.423, "end": 6.393},
+  {"kind": "en", "sentence": 1, "start": 7.075, "end": 7.898},
+  {"kind": "target", "sentence": 2, "start": 8.93, "end": 10.12},
+  {"kind": "en", "sentence": 2, "start": 10.877, "end": 11.896},
+  {"kind": "target", "sentence": 3, "start": 12.997, "end": 14.007},
+  {"kind": "en", "sentence": 3, "start": 14.774, "end": 15.884},
+  {"kind": "target", "sentence": 4, "start": 16.872, "end": 18.17},
+  {"kind": "en", "sentence": 4, "start": 18.817, "end": 19.82},
+  {"kind": "target", "sentence": 5, "start": 20.912, "end": 22.222},
+  {"kind": "en", "sentence": 5, "start": 23.058, "end": 24.048},
+  {"kind": "target", "sentence": 6, "start": 25.078, "end": 26.584},
+  {"kind": "en", "sentence": 6, "start": 27.274, "end": 28.733},
+  {"kind": "target", "sentence": 7, "start": 29.789, "end": 31.778},
+  {"kind": "en", "sentence": 7, "start": 32.698, "end": 33.808},
+  {"kind": "target", "sentence": 8, "start": 34.853, "end": 36.471},
+  {"kind": "en", "sentence": 8, "start": 37.155, "end": 38.435},
+  {"kind": "target", "sentence": 9, "start": 39.497, "end": 41.709},
+  {"kind": "en", "sentence": 9, "start": 42.399, "end": 43.82}
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "schema_version": 1,
+ "language": "fr",
+ "order": 450,
+ "audio": "00450 colère.mp3",
+ "audio_sha256": "2ec1ff9e11a90a2aafdfc4bd56bdf83f545eab01f8cac10ab31e38ac54eaabf7",
+ "duration": 40.883,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.613},
+  {"kind": "target", "sentence": 0, "start": 2.369, "end": 3.382},
+  {"kind": "en", "sentence": 0, "start": 4.125, "end": 4.799},
+  {"kind": "target", "sentence": 1, "start": 5.846, "end": 7.47},
+  {"kind": "en", "sentence": 1, "start": 8.198, "end": 9.297},
+  {"kind": "target", "sentence": 2, "start": 10.493, "end": 12.101},
+  {"kind": "en", "sentence": 2, "start": 12.803, "end": 13.697},
+  {"kind": "target", "sentence": 3, "start": 14.858, "end": 16.078},
+  {"kind": "en", "sentence": 3, "start": 16.84, "end": 17.856},
+  {"kind": "target", "sentence": 4, "start": 18.884, "end": 20.581},
+  {"kind": "en", "sentence": 4, "start": 21.328, "end": 22.63},
+  {"kind": "target", "sentence": 5, "start": 23.638, "end": 25.087},
+  {"kind": "en", "sentence": 5, "start": 25.809, "end": 26.764},
+  {"kind": "target", "sentence": 6, "start": 27.957, "end": 30.014},
+  {"kind": "en", "sentence": 6, "start": 30.726, "end": 31.601},
+  {"kind": "target", "sentence": 7, "start": 32.757, "end": 34.209},
+  {"kind": "en", "sentence": 7, "start": 34.965, "end": 35.685},
+  {"kind": "target", "sentence": 8, "start": 36.772, "end": 38.115},
+  {"kind": "en", "sentence": 8, "start": 38.77, "end": 39.773}
+ ]
+}

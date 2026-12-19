@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "language": "fr",
+ "order": 408,
+ "audio": "00408 malade.mp3",
+ "audio_sha256": "98915cde51528b66c463d2055a3a1b39f0038351bc6cabe5a5c13d26fb6d2f2d",
+ "duration": 47.943,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.767},
+  {"kind": "target", "sentence": 0, "start": 2.529, "end": 3.376},
+  {"kind": "en", "sentence": 0, "start": 4.093, "end": 4.659},
+  {"kind": "target", "sentence": 1, "start": 5.693, "end": 7.331},
+  {"kind": "en", "sentence": 1, "start": 7.926, "end": 9.212},
+  {"kind": "target", "sentence": 2, "start": 10.323, "end": 11.734},
+  {"kind": "en", "sentence": 2, "start": 12.458, "end": 13.589},
+  {"kind": "target", "sentence": 3, "start": 14.737, "end": 15.788},
+  {"kind": "en", "sentence": 3, "start": 16.539, "end": 17.216},
+  {"kind": "target", "sentence": 4, "start": 18.319, "end": 20.611},
+  {"kind": "en", "sentence": 4, "start": 21.335, "end": 22.838},
+  {"kind": "target", "sentence": 5, "start": 23.889, "end": 25.313},
+  {"kind": "en", "sentence": 5, "start": 26.026, "end": 26.811},
+  {"kind": "target", "sentence": 6, "start": 27.909, "end": 29.344},
+  {"kind": "en", "sentence": 6, "start": 30.007, "end": 30.72},
+  {"kind": "target", "sentence": 7, "start": 31.881, "end": 34.898},
+  {"kind": "en", "sentence": 7, "start": 35.449, "end": 37.602},
+  {"kind": "target", "sentence": 8, "start": 38.797, "end": 40.438},
+  {"kind": "en", "sentence": 8, "start": 41.171, "end": 42.451},
+  {"kind": "target", "sentence": 9, "start": 43.527, "end": 44.944},
+  {"kind": "en", "sentence": 9, "start": 45.733, "end": 46.895}
+ ]
+}

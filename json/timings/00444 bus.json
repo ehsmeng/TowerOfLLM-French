@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "language": "fr",
+ "order": 444,
+ "audio": "00444 bus.mp3",
+ "audio_sha256": "13f74a99d64925dbde8d05c358f234233d7dd22f506625114db471ec888a607e",
+ "duration": 48.06,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.572},
+  {"kind": "target", "sentence": 0, "start": 2.165, "end": 3.734},
+  {"kind": "en", "sentence": 0, "start": 4.337, "end": 5.42},
+  {"kind": "target", "sentence": 1, "start": 6.456, "end": 8.128},
+  {"kind": "en", "sentence": 1, "start": 8.744, "end": 9.471},
+  {"kind": "target", "sentence": 2, "start": 10.521, "end": 12.172},
+  {"kind": "en", "sentence": 2, "start": 12.839, "end": 13.981},
+  {"kind": "target", "sentence": 3, "start": 15.11, "end": 16.802},
+  {"kind": "en", "sentence": 3, "start": 17.39, "end": 18.365},
+  {"kind": "target", "sentence": 4, "start": 19.51, "end": 20.839},
+  {"kind": "en", "sentence": 4, "start": 21.548, "end": 22.594},
+  {"kind": "target", "sentence": 5, "start": 23.775, "end": 25.93},
+  {"kind": "en", "sentence": 5, "start": 26.468, "end": 27.943},
+  {"kind": "target", "sentence": 6, "start": 28.942, "end": 30.733},
+  {"kind": "en", "sentence": 6, "start": 31.416, "end": 32.834},
+  {"kind": "target", "sentence": 7, "start": 33.851, "end": 36.093},
+  {"kind": "en", "sentence": 7, "start": 36.821, "end": 38.514},
+  {"kind": "target", "sentence": 8, "start": 39.571, "end": 40.582},
+  {"kind": "en", "sentence": 8, "start": 41.301, "end": 42.086},
+  {"kind": "target", "sentence": 9, "start": 43.101, "end": 45.147},
+  {"kind": "en", "sentence": 9, "start": 45.739, "end": 47.084}
+ ]
+}

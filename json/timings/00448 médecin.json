@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "language": "fr",
+ "order": 448,
+ "audio": "00448 médecin.mp3",
+ "audio_sha256": "dfe8fa74b58b98cc2c95302249b49dc61108e1a60d65ae727a398e8b924c926d",
+ "duration": 42.253,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.723},
+  {"kind": "target", "sentence": 0, "start": 2.45, "end": 3.329},
+  {"kind": "en", "sentence": 0, "start": 4.015, "end": 4.731},
+  {"kind": "target", "sentence": 1, "start": 5.745, "end": 7.309},
+  {"kind": "en", "sentence": 1, "start": 8.065, "end": 9.301},
+  {"kind": "target", "sentence": 2, "start": 10.335, "end": 11.092},
+  {"kind": "en", "sentence": 2, "start": 11.825, "end": 12.652},
+  {"kind": "target", "sentence": 3, "start": 13.67, "end": 14.773},
+  {"kind": "en", "sentence": 3, "start": 15.557, "end": 16.422},
+  {"kind": "target", "sentence": 4, "start": 17.481, "end": 18.696},
+  {"kind": "en", "sentence": 4, "start": 19.42, "end": 20.482},
+  {"kind": "target", "sentence": 5, "start": 21.52, "end": 23.018},
+  {"kind": "en", "sentence": 5, "start": 23.779, "end": 24.831},
+  {"kind": "target", "sentence": 6, "start": 25.863, "end": 26.934},
+  {"kind": "en", "sentence": 6, "start": 27.672, "end": 28.353},
+  {"kind": "target", "sentence": 7, "start": 29.445, "end": 30.904},
+  {"kind": "en", "sentence": 7, "start": 31.596, "end": 32.893},
+  {"kind": "target", "sentence": 8, "start": 33.936, "end": 34.993},
+  {"kind": "en", "sentence": 8, "start": 35.741, "end": 36.559},
+  {"kind": "target", "sentence": 9, "start": 37.593, "end": 39.142},
+  {"kind": "en", "sentence": 9, "start": 39.897, "end": 41.267}
+ ]
+}
