@@ -1,0 +1,30 @@
+{
+ "schema_version": 1,
+ "language": "fr",
+ "order": 95,
+ "audio": "00095 deux.mp3",
+ "audio_sha256": "6bd8ffba6e7e996697e7a99694f12d08286558c485d2594b00bcb78ceb0ba94a",
+ "duration": 36.512,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.397},
+  {"kind": "target", "sentence": 0, "start": 2.185, "end": 3.166},
+  {"kind": "en", "sentence": 0, "start": 3.874, "end": 4.873},
+  {"kind": "target", "sentence": 1, "start": 6.017, "end": 6.895},
+  {"kind": "en", "sentence": 1, "start": 7.588, "end": 8.464},
+  {"kind": "target", "sentence": 2, "start": 9.568, "end": 10.302},
+  {"kind": "en", "sentence": 2, "start": 10.989, "end": 11.628},
+  {"kind": "target", "sentence": 3, "start": 12.684, "end": 14.596},
+  {"kind": "en", "sentence": 3, "start": 15.343, "end": 16.35},
+  {"kind": "target", "sentence": 4, "start": 17.478, "end": 18.53},
+  {"kind": "en", "sentence": 4, "start": 19.252, "end": 20.139},
+  {"kind": "target", "sentence": 5, "start": 21.26, "end": 22.857},
+  {"kind": "en", "sentence": 5, "start": 23.585, "end": 24.407},
+  {"kind": "target", "sentence": 6, "start": 25.499, "end": 26.206},
+  {"kind": "en", "sentence": 6, "start": 26.939, "end": 27.651},
+  {"kind": "target", "sentence": 7, "start": 28.727, "end": 30.087},
+  {"kind": "en", "sentence": 7, "start": 30.799, "end": 31.66},
+  {"kind": "target", "sentence": 8, "start": 32.703, "end": 33.905},
+  {"kind": "en", "sentence": 8, "start": 34.643, "end": 35.497}
+ ]
+}

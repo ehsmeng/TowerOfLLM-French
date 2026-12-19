@@ -1,0 +1,14 @@
+{
+ "schema_version": 1,
+ "language": "fr",
+ "order": 104,
+ "audio": "00104 aux.mp3",
+ "audio_sha256": "670237d91d834dd5a2c2844288f243a4b3329f30c4d0663c2fdb3dad48e63b2f",
+ "duration": 5.659,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.494},
+  {"kind": "target", "sentence": 0, "start": 2.096, "end": 3.264},
+  {"kind": "en", "sentence": 0, "start": 3.887, "end": 4.697}
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "schema_version": 1,
+ "language": "fr",
+ "order": 101,
+ "audio": "00101 avoir.mp3",
+ "audio_sha256": "42ed523113b0560064462c32236f3f9b4fdd874302f93b583cdb18f64e3b4d45",
+ "duration": 25.695,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.788},
+  {"kind": "target", "sentence": 0, "start": 2.412, "end": 4.109},
+  {"kind": "en", "sentence": 0, "start": 4.807, "end": 6.412},
+  {"kind": "target", "sentence": 1, "start": 7.592, "end": 9.061},
+  {"kind": "en", "sentence": 1, "start": 9.815, "end": 10.707},
+  {"kind": "target", "sentence": 2, "start": 11.779, "end": 12.816},
+  {"kind": "en", "sentence": 2, "start": 13.54, "end": 14.509},
+  {"kind": "target", "sentence": 3, "start": 15.645, "end": 17.114},
+  {"kind": "en", "sentence": 3, "start": 17.924, "end": 19.238},
+  {"kind": "target", "sentence": 4, "start": 20.286, "end": 22.424},
+  {"kind": "en", "sentence": 4, "start": 23.065, "end": 24.627}
+ ]
+}
