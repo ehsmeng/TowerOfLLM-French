@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "language": "fr",
+ "order": 165,
+ "audio": "00165 trois.mp3",
+ "audio_sha256": "eed65f985dcade8226f527bdbe4fdf10e016680400dbf0dfad054dfffa4882b8",
+ "duration": 46.799,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.386},
+  {"kind": "target", "sentence": 0, "start": 2.134, "end": 3.2},
+  {"kind": "en", "sentence": 0, "start": 3.866, "end": 4.973},
+  {"kind": "target", "sentence": 1, "start": 6.033, "end": 7.047},
+  {"kind": "en", "sentence": 1, "start": 7.73, "end": 8.703},
+  {"kind": "target", "sentence": 2, "start": 9.819, "end": 11.484},
+  {"kind": "en", "sentence": 2, "start": 12.17, "end": 13.7},
+  {"kind": "target", "sentence": 3, "start": 14.71, "end": 16.178},
+  {"kind": "en", "sentence": 3, "start": 16.844, "end": 18.13},
+  {"kind": "target", "sentence": 4, "start": 19.16, "end": 20.652},
+  {"kind": "en", "sentence": 4, "start": 21.328, "end": 22.513},
+  {"kind": "target", "sentence": 5, "start": 23.536, "end": 25.249},
+  {"kind": "en", "sentence": 5, "start": 25.887, "end": 26.891},
+  {"kind": "target", "sentence": 6, "start": 27.994, "end": 29.999},
+  {"kind": "en", "sentence": 6, "start": 30.705, "end": 32.495},
+  {"kind": "target", "sentence": 7, "start": 33.566, "end": 35.23},
+  {"kind": "en", "sentence": 7, "start": 35.881, "end": 37.157},
+  {"kind": "target", "sentence": 8, "start": 38.291, "end": 40.014},
+  {"kind": "en", "sentence": 8, "start": 40.637, "end": 41.937},
+  {"kind": "target", "sentence": 9, "start": 42.96, "end": 44.055},
+  {"kind": "en", "sentence": 9, "start": 44.761, "end": 45.894}
+ ]
+}

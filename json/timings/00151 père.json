@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "language": "fr",
+ "order": 151,
+ "audio": "00151 père.mp3",
+ "audio_sha256": "b8e32f95e80c51d899acb2da68e4270e9d28fcd8e84c1454737c07de92a9aea9",
+ "duration": 42.741,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.508},
+  {"kind": "target", "sentence": 0, "start": 2.161, "end": 2.984},
+  {"kind": "en", "sentence": 0, "start": 3.596, "end": 4.537},
+  {"kind": "target", "sentence": 1, "start": 5.583, "end": 6.602},
+  {"kind": "en", "sentence": 1, "start": 7.154, "end": 7.916},
+  {"kind": "target", "sentence": 2, "start": 8.93, "end": 10.332},
+  {"kind": "en", "sentence": 2, "start": 10.887, "end": 12.23},
+  {"kind": "target", "sentence": 3, "start": 13.416, "end": 14.913},
+  {"kind": "en", "sentence": 3, "start": 15.595, "end": 16.354},
+  {"kind": "target", "sentence": 4, "start": 17.444, "end": 18.272},
+  {"kind": "en", "sentence": 4, "start": 18.853, "end": 19.835},
+  {"kind": "target", "sentence": 5, "start": 20.941, "end": 22.378},
+  {"kind": "en", "sentence": 5, "start": 23.013, "end": 24.268},
+  {"kind": "target", "sentence": 6, "start": 25.317, "end": 26.867},
+  {"kind": "en", "sentence": 6, "start": 27.558, "end": 28.921},
+  {"kind": "target", "sentence": 7, "start": 30.053, "end": 31.852},
+  {"kind": "en", "sentence": 7, "start": 32.46, "end": 33.903},
+  {"kind": "target", "sentence": 8, "start": 34.995, "end": 36.311},
+  {"kind": "en", "sentence": 8, "start": 36.947, "end": 37.765},
+  {"kind": "target", "sentence": 9, "start": 38.887, "end": 40.084},
+  {"kind": "en", "sentence": 9, "start": 40.749, "end": 41.813}
+ ]
+}
