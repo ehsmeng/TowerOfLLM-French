@@ -1,0 +1,30 @@
+{
+ "schema_version": 1,
+ "language": "fr",
+ "order": 369,
+ "audio": "00369 soleil.mp3",
+ "audio_sha256": "a6a502ae41c6af6ef7e6ac366ed57ed98ee091724d51e3d12155e1861db1ac0a",
+ "duration": 44.287,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.726},
+  {"kind": "target", "sentence": 0, "start": 2.562, "end": 4.119},
+  {"kind": "en", "sentence": 0, "start": 4.799, "end": 5.801},
+  {"kind": "target", "sentence": 1, "start": 6.874, "end": 7.981},
+  {"kind": "en", "sentence": 1, "start": 8.715, "end": 9.687},
+  {"kind": "target", "sentence": 2, "start": 10.79, "end": 12.738},
+  {"kind": "en", "sentence": 2, "start": 13.531, "end": 14.736},
+  {"kind": "target", "sentence": 3, "start": 15.762, "end": 17.329},
+  {"kind": "en", "sentence": 3, "start": 17.989, "end": 19.315},
+  {"kind": "target", "sentence": 4, "start": 20.402, "end": 21.57},
+  {"kind": "en", "sentence": 4, "start": 22.317, "end": 23.144},
+  {"kind": "target", "sentence": 5, "start": 24.273, "end": 25.851},
+  {"kind": "en", "sentence": 5, "start": 26.597, "end": 27.603},
+  {"kind": "target", "sentence": 6, "start": 28.68, "end": 30.564},
+  {"kind": "en", "sentence": 6, "start": 31.281, "end": 32.406},
+  {"kind": "target", "sentence": 7, "start": 33.523, "end": 35.546},
+  {"kind": "en", "sentence": 7, "start": 36.308, "end": 38.201},
+  {"kind": "target", "sentence": 8, "start": 39.304, "end": 41.066},
+  {"kind": "en", "sentence": 8, "start": 41.779, "end": 43.277}
+ ]
+}

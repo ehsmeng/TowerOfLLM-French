@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "language": "fr",
+ "order": 401,
+ "audio": "00401 cinq.mp3",
+ "audio_sha256": "c5f90c74d2d0f5654304994eb4b89936b4b13ef3b2f4edd16471465970599c57",
+ "duration": 47.915,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.809},
+  {"kind": "target", "sentence": 0, "start": 2.429, "end": 3.459},
+  {"kind": "en", "sentence": 0, "start": 4.123, "end": 5.294},
+  {"kind": "target", "sentence": 1, "start": 6.336, "end": 7.326},
+  {"kind": "en", "sentence": 1, "start": 8.149, "end": 8.85},
+  {"kind": "target", "sentence": 2, "start": 10.038, "end": 10.902},
+  {"kind": "en", "sentence": 2, "start": 11.623, "end": 12.475},
+  {"kind": "target", "sentence": 3, "start": 13.602, "end": 14.675},
+  {"kind": "en", "sentence": 3, "start": 15.325, "end": 16.332},
+  {"kind": "target", "sentence": 4, "start": 17.466, "end": 19.321},
+  {"kind": "en", "sentence": 4, "start": 20.038, "end": 21.688},
+  {"kind": "target", "sentence": 5, "start": 22.707, "end": 24.728},
+  {"kind": "en", "sentence": 5, "start": 25.402, "end": 26.789},
+  {"kind": "target", "sentence": 6, "start": 27.898, "end": 29.784},
+  {"kind": "en", "sentence": 6, "start": 30.558, "end": 32.083},
+  {"kind": "target", "sentence": 7, "start": 33.233, "end": 35.42},
+  {"kind": "en", "sentence": 7, "start": 35.967, "end": 37.088},
+  {"kind": "target", "sentence": 8, "start": 38.154, "end": 40.067},
+  {"kind": "en", "sentence": 8, "start": 40.759, "end": 42.124},
+  {"kind": "target", "sentence": 9, "start": 43.198, "end": 44.931},
+  {"kind": "en", "sentence": 9, "start": 45.606, "end": 46.836}
+ ]
+}

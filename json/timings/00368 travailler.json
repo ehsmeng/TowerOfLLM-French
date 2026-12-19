@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "language": "fr",
+ "order": 368,
+ "audio": "00368 travailler.mp3",
+ "audio_sha256": "8ff901492e797ee82fc288af7b2e396854c93f43137402d542ece8727853a99f",
+ "duration": 44.182,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.702},
+  {"kind": "target", "sentence": 0, "start": 2.455, "end": 3.784},
+  {"kind": "en", "sentence": 0, "start": 4.396, "end": 5.321},
+  {"kind": "target", "sentence": 1, "start": 6.363, "end": 7.997},
+  {"kind": "en", "sentence": 1, "start": 8.561, "end": 9.87},
+  {"kind": "target", "sentence": 2, "start": 10.874, "end": 11.763},
+  {"kind": "en", "sentence": 2, "start": 12.415, "end": 13.232},
+  {"kind": "target", "sentence": 3, "start": 14.31, "end": 15.696},
+  {"kind": "en", "sentence": 3, "start": 16.371, "end": 17.561},
+  {"kind": "target", "sentence": 4, "start": 18.55, "end": 20.175},
+  {"kind": "en", "sentence": 4, "start": 20.822, "end": 22.049},
+  {"kind": "target", "sentence": 5, "start": 23.104, "end": 24.699},
+  {"kind": "en", "sentence": 5, "start": 25.292, "end": 26.338},
+  {"kind": "target", "sentence": 6, "start": 27.361, "end": 28.744},
+  {"kind": "en", "sentence": 6, "start": 29.313, "end": 30.04},
+  {"kind": "target", "sentence": 7, "start": 31.115, "end": 32.782},
+  {"kind": "en", "sentence": 7, "start": 33.481, "end": 34.429},
+  {"kind": "target", "sentence": 8, "start": 35.519, "end": 36.905},
+  {"kind": "en", "sentence": 8, "start": 37.61, "end": 38.527},
+  {"kind": "target", "sentence": 9, "start": 39.598, "end": 41.337},
+  {"kind": "en", "sentence": 9, "start": 42.055, "end": 43.251}
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "language": "fr",
+ "order": 398,
+ "audio": "00398 oublié.mp3",
+ "audio_sha256": "6bb73b6ec35ca623319ac09f077c867c20df17df65b70a70d5ddca280340f3cc",
+ "duration": 44.346,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.955},
+  {"kind": "target", "sentence": 0, "start": 2.705, "end": 3.804},
+  {"kind": "en", "sentence": 0, "start": 4.504, "end": 5.037},
+  {"kind": "target", "sentence": 1, "start": 6.074, "end": 7.639},
+  {"kind": "en", "sentence": 1, "start": 8.376, "end": 9.302},
+  {"kind": "target", "sentence": 2, "start": 10.351, "end": 11.728},
+  {"kind": "en", "sentence": 2, "start": 12.289, "end": 13.087},
+  {"kind": "target", "sentence": 3, "start": 14.162, "end": 15.186},
+  {"kind": "en", "sentence": 3, "start": 15.951, "end": 17.074},
+  {"kind": "target", "sentence": 4, "start": 18.094, "end": 19.254},
+  {"kind": "en", "sentence": 4, "start": 20.008, "end": 20.888},
+  {"kind": "target", "sentence": 5, "start": 21.965, "end": 23.674},
+  {"kind": "en", "sentence": 5, "start": 24.298, "end": 25.316},
+  {"kind": "target", "sentence": 6, "start": 26.411, "end": 27.456},
+  {"kind": "en", "sentence": 6, "start": 28.23, "end": 29.367},
+  {"kind": "target", "sentence": 7, "start": 30.552, "end": 31.976},
+  {"kind": "en", "sentence": 7, "start": 32.637, "end": 33.735},
+  {"kind": "target", "sentence": 8, "start": 34.738, "end": 36.774},
+  {"kind": "en", "sentence": 8, "start": 37.515, "end": 38.689},
+  {"kind": "target", "sentence": 9, "start": 39.823, "end": 41.141},
+  {"kind": "en", "sentence": 9, "start": 41.923, "end": 43.235}
+ ]
+}

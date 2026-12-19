@@ -1,0 +1,30 @@
+{
+ "schema_version": 1,
+ "language": "fr",
+ "order": 393,
+ "audio": "00393 guerre.mp3",
+ "audio_sha256": "9d4abc3d111d478a848f24f0096918952c46c618239fa811895b9e1125663a20",
+ "duration": 42.73,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.681},
+  {"kind": "target", "sentence": 0, "start": 2.312, "end": 3.498},
+  {"kind": "en", "sentence": 0, "start": 4.203, "end": 5.329},
+  {"kind": "target", "sentence": 1, "start": 6.488, "end": 7.929},
+  {"kind": "en", "sentence": 1, "start": 8.645, "end": 9.834},
+  {"kind": "target", "sentence": 2, "start": 10.767, "end": 11.982},
+  {"kind": "en", "sentence": 2, "start": 12.616, "end": 13.518},
+  {"kind": "target", "sentence": 3, "start": 14.601, "end": 15.926},
+  {"kind": "en", "sentence": 3, "start": 16.517, "end": 17.343},
+  {"kind": "target", "sentence": 4, "start": 18.44, "end": 20.614},
+  {"kind": "en", "sentence": 4, "start": 21.384, "end": 23.183},
+  {"kind": "target", "sentence": 5, "start": 24.195, "end": 26.447},
+  {"kind": "en", "sentence": 5, "start": 27.09, "end": 28.566},
+  {"kind": "target", "sentence": 6, "start": 29.762, "end": 31.321},
+  {"kind": "en", "sentence": 6, "start": 31.926, "end": 33.061},
+  {"kind": "target", "sentence": 7, "start": 34.18, "end": 35.369},
+  {"kind": "en", "sentence": 7, "start": 35.97, "end": 36.765},
+  {"kind": "target", "sentence": 8, "start": 37.873, "end": 39.865},
+  {"kind": "en", "sentence": 8, "start": 40.409, "end": 41.68}
+ ]
+}

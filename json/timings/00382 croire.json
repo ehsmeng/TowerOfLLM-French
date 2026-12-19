@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "language": "fr",
+ "order": 382,
+ "audio": "00382 croire.mp3",
+ "audio_sha256": "8e3a01d88a6911f0bc3cafc1caae45f6aff2e2388abc9098a06e902cb6e59598",
+ "duration": 46.095,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.619},
+  {"kind": "target", "sentence": 0, "start": 2.452, "end": 3.644},
+  {"kind": "en", "sentence": 0, "start": 4.424, "end": 5.18},
+  {"kind": "target", "sentence": 1, "start": 6.425, "end": 8.048},
+  {"kind": "en", "sentence": 1, "start": 8.937, "end": 9.687},
+  {"kind": "target", "sentence": 2, "start": 10.932, "end": 11.871},
+  {"kind": "en", "sentence": 2, "start": 12.639, "end": 13.711},
+  {"kind": "target", "sentence": 3, "start": 14.873, "end": 16.229},
+  {"kind": "en", "sentence": 3, "start": 17.025, "end": 18.126},
+  {"kind": "target", "sentence": 4, "start": 19.249, "end": 20.75},
+  {"kind": "en", "sentence": 4, "start": 21.574, "end": 22.618},
+  {"kind": "target", "sentence": 5, "start": 23.693, "end": 24.897},
+  {"kind": "en", "sentence": 5, "start": 25.708, "end": 27.073},
+  {"kind": "target", "sentence": 6, "start": 28.194, "end": 29.489},
+  {"kind": "en", "sentence": 6, "start": 30.163, "end": 31.457},
+  {"kind": "target", "sentence": 7, "start": 32.48, "end": 34.862},
+  {"kind": "en", "sentence": 7, "start": 35.394, "end": 36.929},
+  {"kind": "target", "sentence": 8, "start": 38.036, "end": 39.32},
+  {"kind": "en", "sentence": 8, "start": 40.094, "end": 41.066},
+  {"kind": "target", "sentence": 9, "start": 42.188, "end": 43.267},
+  {"kind": "en", "sentence": 9, "start": 44.08, "end": 44.964}
+ ]
+}

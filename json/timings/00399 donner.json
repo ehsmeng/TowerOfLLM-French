@@ -1,0 +1,28 @@
+{
+ "schema_version": 1,
+ "language": "fr",
+ "order": 399,
+ "audio": "00399 donner.mp3",
+ "audio_sha256": "22057de24777a672b5b22333773cd107c44a841ed23b58355ef3af449594609e",
+ "duration": 38.011,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.555},
+  {"kind": "target", "sentence": 0, "start": 2.274, "end": 3.377},
+  {"kind": "en", "sentence": 0, "start": 4.071, "end": 4.732},
+  {"kind": "target", "sentence": 1, "start": 5.893, "end": 7.183},
+  {"kind": "en", "sentence": 1, "start": 7.961, "end": 9.15},
+  {"kind": "target", "sentence": 2, "start": 10.208, "end": 12.218},
+  {"kind": "en", "sentence": 2, "start": 12.922, "end": 14.616},
+  {"kind": "target", "sentence": 3, "start": 15.717, "end": 17.24},
+  {"kind": "en", "sentence": 3, "start": 17.965, "end": 18.928},
+  {"kind": "target", "sentence": 4, "start": 20.022, "end": 21.309},
+  {"kind": "en", "sentence": 4, "start": 22.015, "end": 23.205},
+  {"kind": "target", "sentence": 5, "start": 24.382, "end": 25.665},
+  {"kind": "en", "sentence": 5, "start": 26.463, "end": 27.59},
+  {"kind": "target", "sentence": 6, "start": 28.717, "end": 30.165},
+  {"kind": "en", "sentence": 6, "start": 30.773, "end": 31.859},
+  {"kind": "target", "sentence": 7, "start": 32.945, "end": 34.811},
+  {"kind": "en", "sentence": 7, "start": 35.523, "end": 36.911}
+ ]
+}
