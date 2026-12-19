@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "language": "fr",
+ "order": 973,
+ "audio": "00973 grand-père.mp3",
+ "audio_sha256": "7939ccfcb7d1574e986788cb5d04640d18f7df83d6b868bf8710a47e7b11b512",
+ "duration": 55.684,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.817},
+  {"kind": "target", "sentence": 0, "start": 2.624, "end": 4.464},
+  {"kind": "en", "sentence": 0, "start": 5.292, "end": 6.706},
+  {"kind": "target", "sentence": 1, "start": 7.802, "end": 10.545},
+  {"kind": "en", "sentence": 1, "start": 11.169, "end": 12.835},
+  {"kind": "target", "sentence": 2, "start": 13.846, "end": 15.844},
+  {"kind": "en", "sentence": 2, "start": 16.488, "end": 17.983},
+  {"kind": "target", "sentence": 3, "start": 19.074, "end": 20.643},
+  {"kind": "en", "sentence": 3, "start": 21.373, "end": 22.643},
+  {"kind": "target", "sentence": 4, "start": 23.69, "end": 26.47},
+  {"kind": "en", "sentence": 4, "start": 27.056, "end": 28.444},
+  {"kind": "target", "sentence": 5, "start": 29.613, "end": 31.519},
+  {"kind": "en", "sentence": 5, "start": 32.237, "end": 33.44},
+  {"kind": "target", "sentence": 6, "start": 34.442, "end": 36.749},
+  {"kind": "en", "sentence": 6, "start": 37.504, "end": 39.562},
+  {"kind": "target", "sentence": 7, "start": 40.735, "end": 42.378},
+  {"kind": "en", "sentence": 7, "start": 43.11, "end": 44.438},
+  {"kind": "target", "sentence": 8, "start": 45.567, "end": 47.771},
+  {"kind": "en", "sentence": 8, "start": 48.501, "end": 49.898},
+  {"kind": "target", "sentence": 9, "start": 50.895, "end": 52.515},
+  {"kind": "en", "sentence": 9, "start": 53.148, "end": 54.622}
+ ]
+}

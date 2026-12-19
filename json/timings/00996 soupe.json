@@ -1,0 +1,30 @@
+{
+ "schema_version": 1,
+ "language": "fr",
+ "order": 996,
+ "audio": "00996 soupe.mp3",
+ "audio_sha256": "b13111e62784d3444b78aeaf333108ac8a5649a534c2ecc6d8ea85dc349a876e",
+ "duration": 41.951,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.664},
+  {"kind": "target", "sentence": 0, "start": 2.461, "end": 3.468},
+  {"kind": "en", "sentence": 0, "start": 4.246, "end": 4.875},
+  {"kind": "target", "sentence": 1, "start": 5.945, "end": 7.158},
+  {"kind": "en", "sentence": 1, "start": 7.781, "end": 8.567},
+  {"kind": "target", "sentence": 2, "start": 9.617, "end": 11.443},
+  {"kind": "en", "sentence": 2, "start": 12.22, "end": 13.732},
+  {"kind": "target", "sentence": 3, "start": 14.835, "end": 16.124},
+  {"kind": "en", "sentence": 3, "start": 16.897, "end": 17.547},
+  {"kind": "target", "sentence": 4, "start": 18.626, "end": 19.873},
+  {"kind": "en", "sentence": 4, "start": 20.705, "end": 21.59},
+  {"kind": "target", "sentence": 5, "start": 22.703, "end": 24.297},
+  {"kind": "en", "sentence": 5, "start": 24.856, "end": 26.126},
+  {"kind": "target", "sentence": 6, "start": 27.123, "end": 29.763},
+  {"kind": "en", "sentence": 6, "start": 30.308, "end": 32.227},
+  {"kind": "target", "sentence": 7, "start": 33.243, "end": 35.008},
+  {"kind": "en", "sentence": 7, "start": 35.701, "end": 36.644},
+  {"kind": "target", "sentence": 8, "start": 37.787, "end": 39.141},
+  {"kind": "en", "sentence": 8, "start": 39.846, "end": 40.956}
+ ]
+}

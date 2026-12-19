@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "language": "fr",
+ "order": 974,
+ "audio": "00974 oublier.mp3",
+ "audio_sha256": "4b4ef6573b47913b1df1c9ed78f2e714417bc7bf29f84fdbed60fb48fe7773d0",
+ "duration": 48.084,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.695},
+  {"kind": "target", "sentence": 0, "start": 2.357, "end": 3.654},
+  {"kind": "en", "sentence": 0, "start": 4.356, "end": 5.053},
+  {"kind": "target", "sentence": 1, "start": 6.168, "end": 8.118},
+  {"kind": "en", "sentence": 1, "start": 8.766, "end": 9.759},
+  {"kind": "target", "sentence": 2, "start": 10.911, "end": 12.039},
+  {"kind": "en", "sentence": 2, "start": 12.709, "end": 13.429},
+  {"kind": "target", "sentence": 3, "start": 14.541, "end": 17.083},
+  {"kind": "en", "sentence": 3, "start": 17.786, "end": 19.599},
+  {"kind": "target", "sentence": 4, "start": 20.649, "end": 22.144},
+  {"kind": "en", "sentence": 4, "start": 22.761, "end": 24.016},
+  {"kind": "target", "sentence": 5, "start": 25.113, "end": 26.436},
+  {"kind": "en", "sentence": 5, "start": 27.1, "end": 28.036},
+  {"kind": "target", "sentence": 6, "start": 29.06, "end": 31.129},
+  {"kind": "en", "sentence": 6, "start": 31.814, "end": 32.814},
+  {"kind": "target", "sentence": 7, "start": 33.842, "end": 35.299},
+  {"kind": "en", "sentence": 7, "start": 35.998, "end": 36.9},
+  {"kind": "target", "sentence": 8, "start": 38.035, "end": 39.499},
+  {"kind": "en", "sentence": 8, "start": 40.14, "end": 41.371},
+  {"kind": "target", "sentence": 9, "start": 42.383, "end": 44.607},
+  {"kind": "en", "sentence": 9, "start": 45.284, "end": 47.12}
+ ]
+}
