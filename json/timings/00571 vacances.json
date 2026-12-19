@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "language": "fr",
+ "order": 571,
+ "audio": "00571 vacances.mp3",
+ "audio_sha256": "00e78d54879ca011e9863f3e95e598a66c827012d2a1d0dd0493c8605b9b5d4e",
+ "duration": 54.591,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.896},
+  {"kind": "target", "sentence": 0, "start": 2.662, "end": 3.87},
+  {"kind": "en", "sentence": 0, "start": 4.567, "end": 5.28},
+  {"kind": "target", "sentence": 1, "start": 6.366, "end": 8.377},
+  {"kind": "en", "sentence": 1, "start": 8.925, "end": 10.239},
+  {"kind": "target", "sentence": 2, "start": 11.283, "end": 13.212},
+  {"kind": "en", "sentence": 2, "start": 13.989, "end": 15.349},
+  {"kind": "target", "sentence": 3, "start": 16.527, "end": 18.062},
+  {"kind": "en", "sentence": 3, "start": 18.694, "end": 19.606},
+  {"kind": "target", "sentence": 4, "start": 20.697, "end": 22.465},
+  {"kind": "en", "sentence": 4, "start": 23.203, "end": 24.156},
+  {"kind": "target", "sentence": 5, "start": 25.257, "end": 28.135},
+  {"kind": "en", "sentence": 5, "start": 28.749, "end": 31.154},
+  {"kind": "target", "sentence": 6, "start": 32.183, "end": 34.375},
+  {"kind": "en", "sentence": 6, "start": 35.094, "end": 36.608},
+  {"kind": "target", "sentence": 7, "start": 37.633, "end": 40.098},
+  {"kind": "en", "sentence": 7, "start": 40.74, "end": 42.602},
+  {"kind": "target", "sentence": 8, "start": 43.636, "end": 45.554},
+  {"kind": "en", "sentence": 8, "start": 46.313, "end": 48.151},
+  {"kind": "target", "sentence": 9, "start": 49.345, "end": 51.345},
+  {"kind": "en", "sentence": 9, "start": 52.151, "end": 53.636}
+ ]
+}

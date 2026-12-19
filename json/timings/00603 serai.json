@@ -1,0 +1,30 @@
+{
+ "schema_version": 1,
+ "language": "fr",
+ "order": 603,
+ "audio": "00603 serai.mp3",
+ "audio_sha256": "959c3c6f5543592783b88cff2a9650099e24afa71e1040661f70de6d7ba24b09",
+ "duration": 43.115,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.507},
+  {"kind": "target", "sentence": 0, "start": 2.241, "end": 3.32},
+  {"kind": "en", "sentence": 0, "start": 3.954, "end": 4.931},
+  {"kind": "target", "sentence": 1, "start": 5.927, "end": 7.527},
+  {"kind": "en", "sentence": 1, "start": 8.137, "end": 9.178},
+  {"kind": "target", "sentence": 2, "start": 10.22, "end": 12.29},
+  {"kind": "en", "sentence": 2, "start": 12.842, "end": 13.948},
+  {"kind": "target", "sentence": 3, "start": 14.974, "end": 16.451},
+  {"kind": "en", "sentence": 3, "start": 17.016, "end": 18.452},
+  {"kind": "target", "sentence": 4, "start": 19.655, "end": 21.083},
+  {"kind": "en", "sentence": 4, "start": 21.794, "end": 22.933},
+  {"kind": "target", "sentence": 5, "start": 23.957, "end": 25.981},
+  {"kind": "en", "sentence": 5, "start": 26.75, "end": 28.668},
+  {"kind": "target", "sentence": 6, "start": 29.711, "end": 31.078},
+  {"kind": "en", "sentence": 6, "start": 31.632, "end": 32.235},
+  {"kind": "target", "sentence": 7, "start": 33.493, "end": 35.068},
+  {"kind": "en", "sentence": 7, "start": 35.744, "end": 36.782},
+  {"kind": "target", "sentence": 8, "start": 37.842, "end": 40.222},
+  {"kind": "en", "sentence": 8, "start": 40.796, "end": 41.977}
+ ]
+}
