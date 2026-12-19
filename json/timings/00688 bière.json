@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "language": "fr",
+ "order": 688,
+ "audio": "00688 bière.mp3",
+ "audio_sha256": "a1580c7f610ce84a385e187b5742304b99aec89e4305d008eb614f20b4b68376",
+ "duration": 46.511,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.825},
+  {"kind": "target", "sentence": 0, "start": 2.453, "end": 3.49},
+  {"kind": "en", "sentence": 0, "start": 4.183, "end": 4.892},
+  {"kind": "target", "sentence": 1, "start": 5.943, "end": 8.258},
+  {"kind": "en", "sentence": 1, "start": 9.104, "end": 10.034},
+  {"kind": "target", "sentence": 2, "start": 11.04, "end": 12.214},
+  {"kind": "en", "sentence": 2, "start": 12.955, "end": 13.792},
+  {"kind": "target", "sentence": 3, "start": 14.867, "end": 15.85},
+  {"kind": "en", "sentence": 3, "start": 16.605, "end": 17.44},
+  {"kind": "target", "sentence": 4, "start": 18.477, "end": 19.936},
+  {"kind": "en", "sentence": 4, "start": 20.65, "end": 21.772},
+  {"kind": "target", "sentence": 5, "start": 22.847, "end": 24.325},
+  {"kind": "en", "sentence": 5, "start": 24.945, "end": 26.348},
+  {"kind": "target", "sentence": 6, "start": 27.522, "end": 28.819},
+  {"kind": "en", "sentence": 6, "start": 29.536, "end": 30.529},
+  {"kind": "target", "sentence": 7, "start": 31.536, "end": 33.172},
+  {"kind": "en", "sentence": 7, "start": 33.945, "end": 34.96},
+  {"kind": "target", "sentence": 8, "start": 36.069, "end": 38.594},
+  {"kind": "en", "sentence": 8, "start": 39.25, "end": 40.718},
+  {"kind": "target", "sentence": 9, "start": 41.682, "end": 43.733},
+  {"kind": "en", "sentence": 9, "start": 44.398, "end": 45.465}
+ ]
+}

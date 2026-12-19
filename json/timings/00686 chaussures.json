@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "language": "fr",
+ "order": 686,
+ "audio": "00686 chaussures.mp3",
+ "audio_sha256": "ce5ed09ee1b900973fa9643ca62931dcca083768f0a6838820a2d5e4672bb2cf",
+ "duration": 46.754,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 1.001},
+  {"kind": "target", "sentence": 0, "start": 2.603, "end": 3.867},
+  {"kind": "en", "sentence": 0, "start": 4.566, "end": 5.45},
+  {"kind": "target", "sentence": 1, "start": 6.6, "end": 8.712},
+  {"kind": "en", "sentence": 1, "start": 9.458, "end": 10.369},
+  {"kind": "target", "sentence": 2, "start": 11.372, "end": 12.823},
+  {"kind": "en", "sentence": 2, "start": 13.494, "end": 14.61},
+  {"kind": "target", "sentence": 3, "start": 15.689, "end": 17.229},
+  {"kind": "en", "sentence": 3, "start": 17.935, "end": 19.315},
+  {"kind": "target", "sentence": 4, "start": 20.419, "end": 22.404},
+  {"kind": "en", "sentence": 4, "start": 22.973, "end": 24.052},
+  {"kind": "target", "sentence": 5, "start": 25.027, "end": 26.369},
+  {"kind": "en", "sentence": 5, "start": 27.109, "end": 28.187},
+  {"kind": "target", "sentence": 6, "start": 29.193, "end": 31.095},
+  {"kind": "en", "sentence": 6, "start": 31.655, "end": 33.047},
+  {"kind": "target", "sentence": 7, "start": 34.054, "end": 35.583},
+  {"kind": "en", "sentence": 7, "start": 36.304, "end": 37.464},
+  {"kind": "target", "sentence": 8, "start": 38.468, "end": 39.864},
+  {"kind": "en", "sentence": 8, "start": 40.526, "end": 41.543},
+  {"kind": "target", "sentence": 9, "start": 42.588, "end": 44.111},
+  {"kind": "en", "sentence": 9, "start": 44.859, "end": 45.792}
+ ]
+}

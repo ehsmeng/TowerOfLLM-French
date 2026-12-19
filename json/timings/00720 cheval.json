@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "language": "fr",
+ "order": 720,
+ "audio": "00720 cheval.mp3",
+ "audio_sha256": "17d72d6c4ef04f1542c5163ea9f3687431f366e9f666bcc435ef5b4134e54000",
+ "duration": 47.891,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.946},
+  {"kind": "target", "sentence": 0, "start": 2.638, "end": 3.79},
+  {"kind": "en", "sentence": 0, "start": 4.388, "end": 5.19},
+  {"kind": "target", "sentence": 1, "start": 6.212, "end": 7.587},
+  {"kind": "en", "sentence": 1, "start": 8.212, "end": 9.52},
+  {"kind": "target", "sentence": 2, "start": 10.687, "end": 12.097},
+  {"kind": "en", "sentence": 2, "start": 12.803, "end": 13.855},
+  {"kind": "target", "sentence": 3, "start": 14.871, "end": 16.809},
+  {"kind": "en", "sentence": 3, "start": 17.627, "end": 19.005},
+  {"kind": "target", "sentence": 4, "start": 20.143, "end": 21.925},
+  {"kind": "en", "sentence": 4, "start": 22.593, "end": 23.964},
+  {"kind": "target", "sentence": 5, "start": 24.959, "end": 27.356},
+  {"kind": "en", "sentence": 5, "start": 28.063, "end": 29.398},
+  {"kind": "target", "sentence": 6, "start": 30.453, "end": 31.788},
+  {"kind": "en", "sentence": 6, "start": 32.469, "end": 33.399},
+  {"kind": "target", "sentence": 7, "start": 34.481, "end": 35.897},
+  {"kind": "en", "sentence": 7, "start": 36.533, "end": 37.633},
+  {"kind": "target", "sentence": 8, "start": 38.637, "end": 39.975},
+  {"kind": "en", "sentence": 8, "start": 40.691, "end": 41.516},
+  {"kind": "target", "sentence": 9, "start": 42.539, "end": 44.601},
+  {"kind": "en", "sentence": 9, "start": 45.176, "end": 46.891}
+ ]
+}

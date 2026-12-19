@@ -1,0 +1,30 @@
+{
+ "schema_version": 1,
+ "language": "fr",
+ "order": 735,
+ "audio": "00735 arbres.mp3",
+ "audio_sha256": "52a7bf58d0fd9949203c5aa5b8d6096ac138bf74551e65cd26cfbd5179922b9c",
+ "duration": 47.73,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.492},
+  {"kind": "target", "sentence": 0, "start": 2.367, "end": 4.48},
+  {"kind": "en", "sentence": 0, "start": 5.233, "end": 6.69},
+  {"kind": "target", "sentence": 1, "start": 7.745, "end": 9.385},
+  {"kind": "en", "sentence": 1, "start": 10.162, "end": 11.401},
+  {"kind": "target", "sentence": 2, "start": 12.466, "end": 14.859},
+  {"kind": "en", "sentence": 2, "start": 15.58, "end": 17.513},
+  {"kind": "target", "sentence": 3, "start": 18.538, "end": 19.981},
+  {"kind": "en", "sentence": 3, "start": 20.788, "end": 22.217},
+  {"kind": "target", "sentence": 4, "start": 23.325, "end": 24.947},
+  {"kind": "en", "sentence": 4, "start": 25.685, "end": 27.107},
+  {"kind": "target", "sentence": 5, "start": 28.219, "end": 29.798},
+  {"kind": "en", "sentence": 5, "start": 30.554, "end": 32.07},
+  {"kind": "target", "sentence": 6, "start": 33.083, "end": 35.127},
+  {"kind": "en", "sentence": 6, "start": 35.873, "end": 37.011},
+  {"kind": "target", "sentence": 7, "start": 38.017, "end": 39.463},
+  {"kind": "en", "sentence": 7, "start": 40.233, "end": 41.704},
+  {"kind": "target", "sentence": 8, "start": 42.795, "end": 44.573},
+  {"kind": "en", "sentence": 8, "start": 45.299, "end": 46.815}
+ ]
+}
