@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "language": "fr",
+ "order": 771,
+ "audio": "00771 allés.mp3",
+ "audio_sha256": "f90e7761d57daa7cfcb90546a9cae0878f009607f44e95f5a64cfad340ea738d",
+ "duration": 48.705,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.456},
+  {"kind": "target", "sentence": 0, "start": 2.102, "end": 3.433},
+  {"kind": "en", "sentence": 0, "start": 4.127, "end": 5.001},
+  {"kind": "target", "sentence": 1, "start": 6.184, "end": 7.607},
+  {"kind": "en", "sentence": 1, "start": 8.304, "end": 9.13},
+  {"kind": "target", "sentence": 2, "start": 10.188, "end": 11.293},
+  {"kind": "en", "sentence": 2, "start": 12.016, "end": 12.739},
+  {"kind": "target", "sentence": 3, "start": 13.889, "end": 15.594},
+  {"kind": "en", "sentence": 3, "start": 16.449, "end": 17.648},
+  {"kind": "target", "sentence": 4, "start": 18.706, "end": 20.534},
+  {"kind": "en", "sentence": 4, "start": 21.152, "end": 22.088},
+  {"kind": "target", "sentence": 5, "start": 23.108, "end": 24.873},
+  {"kind": "en", "sentence": 5, "start": 25.619, "end": 26.735},
+  {"kind": "target", "sentence": 6, "start": 27.773, "end": 29.777},
+  {"kind": "en", "sentence": 6, "start": 30.445, "end": 31.594},
+  {"kind": "target", "sentence": 7, "start": 32.627, "end": 34.507},
+  {"kind": "en", "sentence": 7, "start": 35.12, "end": 36.195},
+  {"kind": "target", "sentence": 8, "start": 37.271, "end": 39.541},
+  {"kind": "en", "sentence": 8, "start": 40.415, "end": 41.552},
+  {"kind": "target", "sentence": 9, "start": 42.621, "end": 45.447},
+  {"kind": "en", "sentence": 9, "start": 46.08, "end": 47.637}
+ ]
+}

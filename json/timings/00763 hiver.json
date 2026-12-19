@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "language": "fr",
+ "order": 763,
+ "audio": "00763 hiver.mp3",
+ "audio_sha256": "306ae6bc7606873e7af2d6edb23b3c4c1576d7f4cf6d98db4e190209ede8975e",
+ "duration": 49.718,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.564},
+  {"kind": "target", "sentence": 0, "start": 2.134, "end": 3.809},
+  {"kind": "en", "sentence": 0, "start": 4.555, "end": 5.795},
+  {"kind": "target", "sentence": 1, "start": 6.825, "end": 7.88},
+  {"kind": "en", "sentence": 1, "start": 8.418, "end": 9.244},
+  {"kind": "target", "sentence": 2, "start": 10.308, "end": 11.821},
+  {"kind": "en", "sentence": 2, "start": 12.474, "end": 13.412},
+  {"kind": "target", "sentence": 3, "start": 14.529, "end": 16.364},
+  {"kind": "en", "sentence": 3, "start": 16.93, "end": 18.012},
+  {"kind": "target", "sentence": 4, "start": 19.113, "end": 21.455},
+  {"kind": "en", "sentence": 4, "start": 22.155, "end": 24.145},
+  {"kind": "target", "sentence": 5, "start": 25.257, "end": 27.504},
+  {"kind": "en", "sentence": 5, "start": 28.271, "end": 29.729},
+  {"kind": "target", "sentence": 6, "start": 30.738, "end": 32.184},
+  {"kind": "en", "sentence": 6, "start": 32.832, "end": 34.283},
+  {"kind": "target", "sentence": 7, "start": 35.472, "end": 37.305},
+  {"kind": "en", "sentence": 7, "start": 37.871, "end": 39.154},
+  {"kind": "target", "sentence": 8, "start": 40.188, "end": 41.463},
+  {"kind": "en", "sentence": 8, "start": 42.202, "end": 42.88},
+  {"kind": "target", "sentence": 9, "start": 43.965, "end": 46.679},
+  {"kind": "en", "sentence": 9, "start": 47.278, "end": 48.685}
+ ]
+}

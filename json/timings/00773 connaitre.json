@@ -1,0 +1,30 @@
+{
+ "schema_version": 1,
+ "language": "fr",
+ "order": 773,
+ "audio": "00773 connaitre.mp3",
+ "audio_sha256": "6a83735afcf499ae15c0bd9b615b65cf9427924a4e8ce41da7751fc92426bf25",
+ "duration": 45.748,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.636},
+  {"kind": "target", "sentence": 0, "start": 2.383, "end": 4.302},
+  {"kind": "en", "sentence": 0, "start": 5.02, "end": 5.915},
+  {"kind": "target", "sentence": 1, "start": 7.097, "end": 9.22},
+  {"kind": "en", "sentence": 1, "start": 9.934, "end": 10.855},
+  {"kind": "target", "sentence": 2, "start": 12.009, "end": 13.48},
+  {"kind": "en", "sentence": 2, "start": 14.219, "end": 15.415},
+  {"kind": "target", "sentence": 3, "start": 16.501, "end": 18.477},
+  {"kind": "en", "sentence": 3, "start": 19.117, "end": 20.806},
+  {"kind": "target", "sentence": 4, "start": 21.998, "end": 23.637},
+  {"kind": "en", "sentence": 4, "start": 24.212, "end": 25.389},
+  {"kind": "target", "sentence": 5, "start": 26.412, "end": 29.416},
+  {"kind": "en", "sentence": 5, "start": 29.992, "end": 31.387},
+  {"kind": "target", "sentence": 6, "start": 32.414, "end": 34.127},
+  {"kind": "en", "sentence": 6, "start": 34.871, "end": 35.715},
+  {"kind": "target", "sentence": 7, "start": 36.842, "end": 38.344},
+  {"kind": "en", "sentence": 7, "start": 39.129, "end": 40.132},
+  {"kind": "target", "sentence": 8, "start": 41.122, "end": 43.212},
+  {"kind": "en", "sentence": 8, "start": 43.737, "end": 44.749}
+ ]
+}

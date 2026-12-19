@@ -1,0 +1,30 @@
+{
+ "schema_version": 1,
+ "language": "fr",
+ "order": 777,
+ "audio": "00777 maladie.mp3",
+ "audio_sha256": "0025fde713695cfbc54c505873552942d7ddefe13dedd53d3c5cd59cd338f115",
+ "duration": 45.998,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.882},
+  {"kind": "target", "sentence": 0, "start": 2.748, "end": 4.611},
+  {"kind": "en", "sentence": 0, "start": 5.394, "end": 6.472},
+  {"kind": "target", "sentence": 1, "start": 7.642, "end": 9.044},
+  {"kind": "en", "sentence": 1, "start": 9.654, "end": 10.592},
+  {"kind": "target", "sentence": 2, "start": 11.613, "end": 12.718},
+  {"kind": "en", "sentence": 2, "start": 13.511, "end": 14.616},
+  {"kind": "target", "sentence": 3, "start": 15.713, "end": 16.985},
+  {"kind": "en", "sentence": 3, "start": 17.739, "end": 18.912},
+  {"kind": "target", "sentence": 4, "start": 20.041, "end": 22.335},
+  {"kind": "en", "sentence": 4, "start": 23.06, "end": 24.993},
+  {"kind": "target", "sentence": 5, "start": 26.038, "end": 27.383},
+  {"kind": "en", "sentence": 5, "start": 28.164, "end": 29.152},
+  {"kind": "target", "sentence": 6, "start": 30.339, "end": 31.663},
+  {"kind": "en", "sentence": 6, "start": 32.453, "end": 33.467},
+  {"kind": "target", "sentence": 7, "start": 34.65, "end": 36.755},
+  {"kind": "en", "sentence": 7, "start": 37.504, "end": 39.372},
+  {"kind": "target", "sentence": 8, "start": 40.563, "end": 42.748},
+  {"kind": "en", "sentence": 8, "start": 43.556, "end": 45.066}
+ ]
+}

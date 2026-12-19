@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "language": "fr",
+ "order": 751,
+ "audio": "00751 montagne.mp3",
+ "audio_sha256": "adbd28882e673c800c52d3ecc642058931a70ce1eef7ee7a1cc2727286712a32",
+ "duration": 52.139,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.787},
+  {"kind": "target", "sentence": 0, "start": 2.529, "end": 3.699},
+  {"kind": "en", "sentence": 0, "start": 4.394, "end": 5.573},
+  {"kind": "target", "sentence": 1, "start": 6.758, "end": 8.29},
+  {"kind": "en", "sentence": 1, "start": 8.98, "end": 9.905},
+  {"kind": "target", "sentence": 2, "start": 10.928, "end": 13.125},
+  {"kind": "en", "sentence": 2, "start": 13.885, "end": 14.939},
+  {"kind": "target", "sentence": 3, "start": 16.006, "end": 18.097},
+  {"kind": "en", "sentence": 3, "start": 18.638, "end": 20.456},
+  {"kind": "target", "sentence": 4, "start": 21.479, "end": 23.436},
+  {"kind": "en", "sentence": 4, "start": 24.152, "end": 25.344},
+  {"kind": "target", "sentence": 5, "start": 26.539, "end": 27.998},
+  {"kind": "en", "sentence": 5, "start": 28.599, "end": 30.035},
+  {"kind": "target", "sentence": 6, "start": 31.083, "end": 33.338},
+  {"kind": "en", "sentence": 6, "start": 34.034, "end": 35.367},
+  {"kind": "target", "sentence": 7, "start": 36.416, "end": 38.659},
+  {"kind": "en", "sentence": 7, "start": 39.374, "end": 41.2},
+  {"kind": "target", "sentence": 8, "start": 42.306, "end": 43.944},
+  {"kind": "en", "sentence": 8, "start": 44.612, "end": 46.051},
+  {"kind": "target", "sentence": 9, "start": 47.049, "end": 48.987},
+  {"kind": "en", "sentence": 9, "start": 49.678, "end": 51.219}
+ ]
+}
