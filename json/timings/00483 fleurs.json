@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "language": "fr",
+ "order": 483,
+ "audio": "00483 fleurs.mp3",
+ "audio_sha256": "098ef5cebbc6e4882509548e1b5772241d3ab2d12ded8263849ef2c99f3c0b56",
+ "duration": 50.719,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.855},
+  {"kind": "target", "sentence": 0, "start": 2.627, "end": 3.935},
+  {"kind": "en", "sentence": 0, "start": 4.479, "end": 5.449},
+  {"kind": "target", "sentence": 1, "start": 6.449, "end": 7.898},
+  {"kind": "en", "sentence": 1, "start": 8.691, "end": 9.706},
+  {"kind": "target", "sentence": 2, "start": 10.888, "end": 12.778},
+  {"kind": "en", "sentence": 2, "start": 13.54, "end": 15.108},
+  {"kind": "target", "sentence": 3, "start": 16.128, "end": 17.504},
+  {"kind": "en", "sentence": 3, "start": 18.153, "end": 19.645},
+  {"kind": "target", "sentence": 4, "start": 20.679, "end": 22.493},
+  {"kind": "en", "sentence": 4, "start": 23.174, "end": 24.605},
+  {"kind": "target", "sentence": 5, "start": 25.716, "end": 27.845},
+  {"kind": "en", "sentence": 5, "start": 28.454, "end": 29.926},
+  {"kind": "target", "sentence": 6, "start": 31.096, "end": 32.353},
+  {"kind": "en", "sentence": 6, "start": 33.13, "end": 34.12},
+  {"kind": "target", "sentence": 7, "start": 35.295, "end": 36.968},
+  {"kind": "en", "sentence": 7, "start": 37.765, "end": 39.249},
+  {"kind": "target", "sentence": 8, "start": 40.238, "end": 42.238},
+  {"kind": "en", "sentence": 8, "start": 42.915, "end": 44.55},
+  {"kind": "target", "sentence": 9, "start": 45.663, "end": 47.377},
+  {"kind": "en", "sentence": 9, "start": 48.315, "end": 49.818}
+ ]
+}

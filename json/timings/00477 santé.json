@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "language": "fr",
+ "order": 477,
+ "audio": "00477 santé.mp3",
+ "audio_sha256": "c23973e1f59ff80a2ca7a80f73cb8c802844fa1cba613aab90acfe2fb2e6c78e",
+ "duration": 47.218,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.833},
+  {"kind": "target", "sentence": 0, "start": 2.516, "end": 3.776},
+  {"kind": "en", "sentence": 0, "start": 4.443, "end": 5.223},
+  {"kind": "target", "sentence": 1, "start": 6.366, "end": 7.454},
+  {"kind": "en", "sentence": 1, "start": 8.127, "end": 8.764},
+  {"kind": "target", "sentence": 2, "start": 9.85, "end": 12.044},
+  {"kind": "en", "sentence": 2, "start": 12.677, "end": 14.027},
+  {"kind": "target", "sentence": 3, "start": 15.07, "end": 16.848},
+  {"kind": "en", "sentence": 3, "start": 17.488, "end": 18.868},
+  {"kind": "target", "sentence": 4, "start": 20.011, "end": 21.787},
+  {"kind": "en", "sentence": 4, "start": 22.39, "end": 23.72},
+  {"kind": "target", "sentence": 5, "start": 24.766, "end": 25.974},
+  {"kind": "en", "sentence": 5, "start": 26.709, "end": 27.493},
+  {"kind": "target", "sentence": 6, "start": 28.541, "end": 31.392},
+  {"kind": "en", "sentence": 6, "start": 32.015, "end": 33.64},
+  {"kind": "target", "sentence": 7, "start": 34.739, "end": 36.963},
+  {"kind": "en", "sentence": 7, "start": 37.635, "end": 38.748},
+  {"kind": "target", "sentence": 8, "start": 39.773, "end": 40.846},
+  {"kind": "en", "sentence": 8, "start": 41.46, "end": 41.993},
+  {"kind": "target", "sentence": 9, "start": 43.092, "end": 44.578},
+  {"kind": "en", "sentence": 9, "start": 45.255, "end": 46.299}
+ ]
+}

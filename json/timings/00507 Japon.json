@@ -1,0 +1,30 @@
+{
+ "schema_version": 1,
+ "language": "fr",
+ "order": 507,
+ "audio": "00507 Japon.mp3",
+ "audio_sha256": "c938f39897d3798ea0616a44ede65b7f671dcf9037dc72cff3c3a8e8c774566b",
+ "duration": 43.147,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.641},
+  {"kind": "target", "sentence": 0, "start": 2.307, "end": 3.533},
+  {"kind": "en", "sentence": 0, "start": 4.204, "end": 5.119},
+  {"kind": "target", "sentence": 1, "start": 6.157, "end": 7.638},
+  {"kind": "en", "sentence": 1, "start": 8.304, "end": 9.535},
+  {"kind": "target", "sentence": 2, "start": 10.608, "end": 12.283},
+  {"kind": "en", "sentence": 2, "start": 12.925, "end": 14.295},
+  {"kind": "target", "sentence": 3, "start": 15.349, "end": 16.488},
+  {"kind": "en", "sentence": 3, "start": 17.126, "end": 18.279},
+  {"kind": "target", "sentence": 4, "start": 19.326, "end": 20.666},
+  {"kind": "en", "sentence": 4, "start": 21.315, "end": 22.41},
+  {"kind": "target", "sentence": 5, "start": 23.47, "end": 24.943},
+  {"kind": "en", "sentence": 5, "start": 25.579, "end": 26.718},
+  {"kind": "target", "sentence": 6, "start": 27.779, "end": 29.527},
+  {"kind": "en", "sentence": 6, "start": 30.12, "end": 31.489},
+  {"kind": "target", "sentence": 7, "start": 32.665, "end": 34.328},
+  {"kind": "en", "sentence": 7, "start": 35.003, "end": 36.239},
+  {"kind": "target", "sentence": 8, "start": 37.247, "end": 39.335},
+  {"kind": "en", "sentence": 8, "start": 40.012, "end": 42.006}
+ ]
+}

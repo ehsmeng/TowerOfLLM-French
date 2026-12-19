@@ -1,0 +1,30 @@
+{
+ "schema_version": 1,
+ "language": "fr",
+ "order": 464,
+ "audio": "00464 boire.mp3",
+ "audio_sha256": "b3885cfa893ec8a432f5fc847e66c18f4738bb8a5793b402f00970326cf754e3",
+ "duration": 41.379,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.663},
+  {"kind": "target", "sentence": 0, "start": 2.449, "end": 3.836},
+  {"kind": "en", "sentence": 0, "start": 4.519, "end": 5.516},
+  {"kind": "target", "sentence": 1, "start": 6.565, "end": 8.116},
+  {"kind": "en", "sentence": 1, "start": 8.892, "end": 9.973},
+  {"kind": "target", "sentence": 2, "start": 11.04, "end": 12.473},
+  {"kind": "en", "sentence": 2, "start": 13.142, "end": 14.368},
+  {"kind": "target", "sentence": 3, "start": 15.441, "end": 16.69},
+  {"kind": "en", "sentence": 3, "start": 17.441, "end": 18.512},
+  {"kind": "target", "sentence": 4, "start": 19.56, "end": 20.725},
+  {"kind": "en", "sentence": 4, "start": 21.329, "end": 22.416},
+  {"kind": "target", "sentence": 5, "start": 23.468, "end": 25.478},
+  {"kind": "en", "sentence": 5, "start": 26.032, "end": 27.577},
+  {"kind": "target", "sentence": 6, "start": 28.592, "end": 29.655},
+  {"kind": "en", "sentence": 6, "start": 30.443, "end": 31.445},
+  {"kind": "target", "sentence": 7, "start": 32.535, "end": 33.723},
+  {"kind": "en", "sentence": 7, "start": 34.46, "end": 35.502},
+  {"kind": "target", "sentence": 8, "start": 36.557, "end": 38.326},
+  {"kind": "en", "sentence": 8, "start": 39.254, "end": 40.433}
+ ]
+}
