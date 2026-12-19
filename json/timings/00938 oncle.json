@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "language": "fr",
+ "order": 938,
+ "audio": "00938 oncle.mp3",
+ "audio_sha256": "8ac95a8189f6dbb832cd8e7dd2f9389dc925817ae2e527a5ce9340044fa1f1cf",
+ "duration": 52.068,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.67},
+  {"kind": "target", "sentence": 0, "start": 2.326, "end": 4.003},
+  {"kind": "en", "sentence": 0, "start": 4.65, "end": 6.27},
+  {"kind": "target", "sentence": 1, "start": 7.425, "end": 8.492},
+  {"kind": "en", "sentence": 1, "start": 9.231, "end": 10.485},
+  {"kind": "target", "sentence": 2, "start": 11.509, "end": 13.324},
+  {"kind": "en", "sentence": 2, "start": 13.998, "end": 15.246},
+  {"kind": "target", "sentence": 3, "start": 16.243, "end": 17.463},
+  {"kind": "en", "sentence": 3, "start": 18.175, "end": 19.126},
+  {"kind": "target", "sentence": 4, "start": 20.126, "end": 23.626},
+  {"kind": "en", "sentence": 4, "start": 24.181, "end": 25.814},
+  {"kind": "target", "sentence": 5, "start": 26.962, "end": 28.388},
+  {"kind": "en", "sentence": 5, "start": 29.014, "end": 30.403},
+  {"kind": "target", "sentence": 6, "start": 31.437, "end": 33.332},
+  {"kind": "en", "sentence": 6, "start": 34.021, "end": 35.268},
+  {"kind": "target", "sentence": 7, "start": 36.355, "end": 38.195},
+  {"kind": "en", "sentence": 7, "start": 39.041, "end": 39.988},
+  {"kind": "target", "sentence": 8, "start": 41.094, "end": 43.11},
+  {"kind": "en", "sentence": 8, "start": 43.87, "end": 44.757},
+  {"kind": "target", "sentence": 9, "start": 45.878, "end": 48.888},
+  {"kind": "en", "sentence": 9, "start": 49.51, "end": 50.98}
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "language": "fr",
+ "order": 946,
+ "audio": "00946 lunettes.mp3",
+ "audio_sha256": "78ed8924fc5d60498317f0ddc769eb6e48979d0117b7e94ba2d9bfcd970ec835",
+ "duration": 48.242,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.837},
+  {"kind": "target", "sentence": 0, "start": 2.521, "end": 3.716},
+  {"kind": "en", "sentence": 0, "start": 4.444, "end": 5.51},
+  {"kind": "target", "sentence": 1, "start": 6.696, "end": 8.489},
+  {"kind": "en", "sentence": 1, "start": 9.225, "end": 10.471},
+  {"kind": "target", "sentence": 2, "start": 11.639, "end": 13.031},
+  {"kind": "en", "sentence": 2, "start": 13.758, "end": 14.682},
+  {"kind": "target", "sentence": 3, "start": 15.853, "end": 17.313},
+  {"kind": "en", "sentence": 3, "start": 18.047, "end": 19.047},
+  {"kind": "target", "sentence": 4, "start": 20.045, "end": 22.219},
+  {"kind": "en", "sentence": 4, "start": 22.846, "end": 23.954},
+  {"kind": "target", "sentence": 5, "start": 25.098, "end": 26.379},
+  {"kind": "en", "sentence": 5, "start": 27.106, "end": 28.041},
+  {"kind": "target", "sentence": 6, "start": 29.043, "end": 30.171},
+  {"kind": "en", "sentence": 6, "start": 30.916, "end": 31.71},
+  {"kind": "target", "sentence": 7, "start": 32.859, "end": 34.841},
+  {"kind": "en", "sentence": 7, "start": 35.555, "end": 37.313},
+  {"kind": "target", "sentence": 8, "start": 38.387, "end": 40.492},
+  {"kind": "en", "sentence": 8, "start": 41.296, "end": 42.534},
+  {"kind": "target", "sentence": 9, "start": 43.712, "end": 45.323},
+  {"kind": "en", "sentence": 9, "start": 46.006, "end": 47.188}
+ ]
+}

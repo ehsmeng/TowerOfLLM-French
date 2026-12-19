@@ -1,0 +1,30 @@
+{
+ "schema_version": 1,
+ "language": "fr",
+ "order": 959,
+ "audio": "00959 tennis.mp3",
+ "audio_sha256": "272d764fc099421a3fce15561aa972907aee38433ede659eec3e042f5ee4f4c9",
+ "duration": 44.687,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.779},
+  {"kind": "target", "sentence": 0, "start": 2.389, "end": 3.543},
+  {"kind": "en", "sentence": 0, "start": 4.083, "end": 4.88},
+  {"kind": "target", "sentence": 1, "start": 5.915, "end": 6.956},
+  {"kind": "en", "sentence": 1, "start": 7.516, "end": 8.387},
+  {"kind": "target", "sentence": 2, "start": 9.569, "end": 12.089},
+  {"kind": "en", "sentence": 2, "start": 12.773, "end": 14.239},
+  {"kind": "target", "sentence": 3, "start": 15.251, "end": 17.0},
+  {"kind": "en", "sentence": 3, "start": 17.592, "end": 18.688},
+  {"kind": "target", "sentence": 4, "start": 19.726, "end": 21.185},
+  {"kind": "en", "sentence": 4, "start": 21.743, "end": 22.512},
+  {"kind": "target", "sentence": 5, "start": 23.502, "end": 25.645},
+  {"kind": "en", "sentence": 5, "start": 26.181, "end": 27.735},
+  {"kind": "target", "sentence": 6, "start": 28.736, "end": 31.113},
+  {"kind": "en", "sentence": 6, "start": 31.826, "end": 33.028},
+  {"kind": "target", "sentence": 7, "start": 34.031, "end": 36.366},
+  {"kind": "en", "sentence": 7, "start": 37.082, "end": 38.725},
+  {"kind": "target", "sentence": 8, "start": 39.724, "end": 42.128},
+  {"kind": "en", "sentence": 8, "start": 42.656, "end": 43.662}
+ ]
+}

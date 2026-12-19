@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "language": "fr",
+ "order": 957,
+ "audio": "00957 opinion.mp3",
+ "audio_sha256": "cc6b2eb2efe069f8adb38940e83b3e786a8d2af1a9dc4e91bbade4eb18badbf9",
+ "duration": 48.439,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.693},
+  {"kind": "target", "sentence": 0, "start": 2.3, "end": 3.359},
+  {"kind": "en", "sentence": 0, "start": 3.978, "end": 4.951},
+  {"kind": "target", "sentence": 1, "start": 5.973, "end": 7.025},
+  {"kind": "en", "sentence": 1, "start": 7.652, "end": 8.544},
+  {"kind": "target", "sentence": 2, "start": 9.597, "end": 10.828},
+  {"kind": "en", "sentence": 2, "start": 11.424, "end": 12.716},
+  {"kind": "target", "sentence": 3, "start": 13.718, "end": 15.291},
+  {"kind": "en", "sentence": 3, "start": 16.068, "end": 17.467},
+  {"kind": "target", "sentence": 4, "start": 18.525, "end": 20.233},
+  {"kind": "en", "sentence": 4, "start": 20.935, "end": 22.154},
+  {"kind": "target", "sentence": 5, "start": 23.277, "end": 25.093},
+  {"kind": "en", "sentence": 5, "start": 25.761, "end": 27.329},
+  {"kind": "target", "sentence": 6, "start": 28.366, "end": 29.935},
+  {"kind": "en", "sentence": 6, "start": 30.619, "end": 31.679},
+  {"kind": "target", "sentence": 7, "start": 32.824, "end": 34.766},
+  {"kind": "en", "sentence": 7, "start": 35.516, "end": 36.846},
+  {"kind": "target", "sentence": 8, "start": 37.928, "end": 39.701},
+  {"kind": "en", "sentence": 8, "start": 40.461, "end": 41.679},
+  {"kind": "target", "sentence": 9, "start": 42.811, "end": 45.125},
+  {"kind": "en", "sentence": 9, "start": 45.811, "end": 47.441}
+ ]
+}

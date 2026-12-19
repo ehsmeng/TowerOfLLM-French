@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "language": "fr",
+ "order": 950,
+ "audio": "00950 dollars.mp3",
+ "audio_sha256": "7b9766b5d4889c2c1ae43fee5c8b6e57a4d42ca84ab8af8518b9ffd50f1aa922",
+ "duration": 51.572,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.721},
+  {"kind": "target", "sentence": 0, "start": 2.348, "end": 3.5},
+  {"kind": "en", "sentence": 0, "start": 4.045, "end": 5.465},
+  {"kind": "target", "sentence": 1, "start": 6.641, "end": 8.316},
+  {"kind": "en", "sentence": 1, "start": 8.935, "end": 10.225},
+  {"kind": "target", "sentence": 2, "start": 11.283, "end": 12.434},
+  {"kind": "en", "sentence": 2, "start": 13.001, "end": 14.053},
+  {"kind": "target", "sentence": 3, "start": 15.045, "end": 16.481},
+  {"kind": "en", "sentence": 3, "start": 17.22, "end": 18.972},
+  {"kind": "target", "sentence": 4, "start": 19.985, "end": 21.992},
+  {"kind": "en", "sentence": 4, "start": 22.78, "end": 24.412},
+  {"kind": "target", "sentence": 5, "start": 25.594, "end": 27.277},
+  {"kind": "en", "sentence": 5, "start": 28.005, "end": 29.516},
+  {"kind": "target", "sentence": 6, "start": 30.688, "end": 32.771},
+  {"kind": "en", "sentence": 6, "start": 33.338, "end": 34.924},
+  {"kind": "target", "sentence": 7, "start": 36.067, "end": 37.499},
+  {"kind": "en", "sentence": 7, "start": 38.04, "end": 39.16},
+  {"kind": "target", "sentence": 8, "start": 40.343, "end": 41.977},
+  {"kind": "en", "sentence": 8, "start": 42.735, "end": 44.049},
+  {"kind": "target", "sentence": 9, "start": 45.222, "end": 47.661},
+  {"kind": "en", "sentence": 9, "start": 48.395, "end": 50.467}
+ ]
+}

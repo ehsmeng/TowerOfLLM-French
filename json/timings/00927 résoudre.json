@@ -1,0 +1,30 @@
+{
+ "schema_version": 1,
+ "language": "fr",
+ "order": 927,
+ "audio": "00927 résoudre.mp3",
+ "audio_sha256": "72538d802e0a14cf8d08203802d08605c40bf2e64b967e1d1524a54218d7c293",
+ "duration": 52.29,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.67},
+  {"kind": "target", "sentence": 0, "start": 2.661, "end": 4.319},
+  {"kind": "en", "sentence": 0, "start": 4.998, "end": 6.301},
+  {"kind": "target", "sentence": 1, "start": 7.374, "end": 9.676},
+  {"kind": "en", "sentence": 1, "start": 10.284, "end": 11.685},
+  {"kind": "target", "sentence": 2, "start": 12.699, "end": 14.82},
+  {"kind": "en", "sentence": 2, "start": 15.452, "end": 16.81},
+  {"kind": "target", "sentence": 3, "start": 17.885, "end": 19.883},
+  {"kind": "en", "sentence": 3, "start": 20.474, "end": 21.943},
+  {"kind": "target", "sentence": 4, "start": 23.024, "end": 24.531},
+  {"kind": "en", "sentence": 4, "start": 25.277, "end": 26.953},
+  {"kind": "target", "sentence": 5, "start": 28.065, "end": 30.224},
+  {"kind": "en", "sentence": 5, "start": 31.029, "end": 32.59},
+  {"kind": "target", "sentence": 6, "start": 33.706, "end": 36.69},
+  {"kind": "en", "sentence": 6, "start": 37.239, "end": 38.788},
+  {"kind": "target", "sentence": 7, "start": 39.793, "end": 42.15},
+  {"kind": "en", "sentence": 7, "start": 42.793, "end": 44.356},
+  {"kind": "target", "sentence": 8, "start": 45.467, "end": 48.834},
+  {"kind": "en", "sentence": 8, "start": 49.431, "end": 51.314}
+ ]
+}

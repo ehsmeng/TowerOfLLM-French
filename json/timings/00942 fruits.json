@@ -1,0 +1,30 @@
+{
+ "schema_version": 1,
+ "language": "fr",
+ "order": 942,
+ "audio": "00942 fruits.mp3",
+ "audio_sha256": "852f28fefb68584df602b7741ff9dee6146da3f17a7f11d4866f3c01065dcc22",
+ "duration": 42.007,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.591},
+  {"kind": "target", "sentence": 0, "start": 2.214, "end": 3.193},
+  {"kind": "en", "sentence": 0, "start": 3.864, "end": 4.66},
+  {"kind": "target", "sentence": 1, "start": 5.707, "end": 7.304},
+  {"kind": "en", "sentence": 1, "start": 7.981, "end": 9.082},
+  {"kind": "target", "sentence": 2, "start": 10.091, "end": 10.928},
+  {"kind": "en", "sentence": 2, "start": 11.571, "end": 12.222},
+  {"kind": "target", "sentence": 3, "start": 13.403, "end": 15.321},
+  {"kind": "en", "sentence": 3, "start": 15.97, "end": 17.264},
+  {"kind": "target", "sentence": 4, "start": 18.307, "end": 20.206},
+  {"kind": "en", "sentence": 4, "start": 20.811, "end": 22.113},
+  {"kind": "target", "sentence": 5, "start": 23.202, "end": 24.902},
+  {"kind": "en", "sentence": 5, "start": 25.537, "end": 26.744},
+  {"kind": "target", "sentence": 6, "start": 27.878, "end": 29.243},
+  {"kind": "en", "sentence": 6, "start": 29.945, "end": 31.178},
+  {"kind": "target", "sentence": 7, "start": 32.304, "end": 34.266},
+  {"kind": "en", "sentence": 7, "start": 34.983, "end": 36.33},
+  {"kind": "target", "sentence": 8, "start": 37.38, "end": 39.206},
+  {"kind": "en", "sentence": 8, "start": 39.817, "end": 41.004}
+ ]
+}

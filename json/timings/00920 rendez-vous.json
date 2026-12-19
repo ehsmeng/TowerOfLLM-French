@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "language": "fr",
+ "order": 920,
+ "audio": "00920 rendez-vous.mp3",
+ "audio_sha256": "3e5c7e6a492e73c22ed236473aff27421e2191f346f45a21fcfe5421c00ac168",
+ "duration": 51.267,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.635},
+  {"kind": "target", "sentence": 0, "start": 2.482, "end": 3.974},
+  {"kind": "en", "sentence": 0, "start": 4.703, "end": 5.887},
+  {"kind": "target", "sentence": 1, "start": 6.933, "end": 8.447},
+  {"kind": "en", "sentence": 1, "start": 9.151, "end": 10.803},
+  {"kind": "target", "sentence": 2, "start": 11.889, "end": 13.818},
+  {"kind": "en", "sentence": 2, "start": 14.54, "end": 15.955},
+  {"kind": "target", "sentence": 3, "start": 17.146, "end": 19.189},
+  {"kind": "en", "sentence": 3, "start": 19.729, "end": 20.521},
+  {"kind": "target", "sentence": 4, "start": 21.659, "end": 23.695},
+  {"kind": "en", "sentence": 4, "start": 24.439, "end": 25.976},
+  {"kind": "target", "sentence": 5, "start": 27.015, "end": 28.659},
+  {"kind": "en", "sentence": 5, "start": 29.449, "end": 30.464},
+  {"kind": "target", "sentence": 6, "start": 31.511, "end": 33.179},
+  {"kind": "en", "sentence": 6, "start": 33.917, "end": 35.214},
+  {"kind": "target", "sentence": 7, "start": 36.251, "end": 38.196},
+  {"kind": "en", "sentence": 7, "start": 38.885, "end": 40.223},
+  {"kind": "target", "sentence": 8, "start": 41.318, "end": 43.63},
+  {"kind": "en", "sentence": 8, "start": 44.297, "end": 45.46},
+  {"kind": "target", "sentence": 9, "start": 46.612, "end": 48.6},
+  {"kind": "en", "sentence": 9, "start": 49.257, "end": 50.153}
+ ]
+}
