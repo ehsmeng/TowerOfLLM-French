@@ -1,0 +1,30 @@
+{
+ "schema_version": 1,
+ "language": "fr",
+ "order": 186,
+ "audio": "00186 nuit.mp3",
+ "audio_sha256": "28e06e72cb68eb447a9cc2aba66289f538be3767eae6eb05ea7f8ede07ca735f",
+ "duration": 36.818,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.538},
+  {"kind": "target", "sentence": 0, "start": 2.177, "end": 2.863},
+  {"kind": "en", "sentence": 0, "start": 3.487, "end": 3.979},
+  {"kind": "target", "sentence": 1, "start": 5.034, "end": 5.859},
+  {"kind": "en", "sentence": 1, "start": 6.427, "end": 7.071},
+  {"kind": "target", "sentence": 2, "start": 8.117, "end": 9.352},
+  {"kind": "en", "sentence": 2, "start": 9.955, "end": 10.746},
+  {"kind": "target", "sentence": 3, "start": 11.782, "end": 12.808},
+  {"kind": "en", "sentence": 3, "start": 13.451, "end": 14.402},
+  {"kind": "target", "sentence": 4, "start": 15.47, "end": 17.041},
+  {"kind": "en", "sentence": 4, "start": 17.725, "end": 19.06},
+  {"kind": "target", "sentence": 5, "start": 20.096, "end": 21.3},
+  {"kind": "en", "sentence": 5, "start": 22.017, "end": 22.915},
+  {"kind": "target", "sentence": 6, "start": 24.01, "end": 25.583},
+  {"kind": "en", "sentence": 6, "start": 26.251, "end": 27.155},
+  {"kind": "target", "sentence": 7, "start": 28.435, "end": 30.272},
+  {"kind": "en", "sentence": 7, "start": 30.84, "end": 32.03},
+  {"kind": "target", "sentence": 8, "start": 33.033, "end": 34.224},
+  {"kind": "en", "sentence": 8, "start": 34.897, "end": 35.725}
+ ]
+}

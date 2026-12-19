@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "language": "fr",
+ "order": 208,
+ "audio": "00208 aimerais.mp3",
+ "audio_sha256": "da097de3bf049818622feb4c30c3a86c6ef8cb18db13bed5cbb525f3d2e2b749",
+ "duration": 45.222,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.721},
+  {"kind": "target", "sentence": 0, "start": 2.381, "end": 3.854},
+  {"kind": "en", "sentence": 0, "start": 4.506, "end": 5.624},
+  {"kind": "target", "sentence": 1, "start": 6.738, "end": 8.81},
+  {"kind": "en", "sentence": 1, "start": 9.687, "end": 10.996},
+  {"kind": "target", "sentence": 2, "start": 12.024, "end": 13.4},
+  {"kind": "en", "sentence": 2, "start": 14.005, "end": 15.024},
+  {"kind": "target", "sentence": 3, "start": 16.078, "end": 17.795},
+  {"kind": "en", "sentence": 3, "start": 18.476, "end": 19.658},
+  {"kind": "target", "sentence": 4, "start": 20.702, "end": 21.411},
+  {"kind": "en", "sentence": 4, "start": 22.095, "end": 22.809},
+  {"kind": "target", "sentence": 5, "start": 23.837, "end": 25.846},
+  {"kind": "en", "sentence": 5, "start": 26.586, "end": 28.024},
+  {"kind": "target", "sentence": 6, "start": 29.221, "end": 30.603},
+  {"kind": "en", "sentence": 6, "start": 31.21, "end": 32.153},
+  {"kind": "target", "sentence": 7, "start": 33.19, "end": 34.289},
+  {"kind": "en", "sentence": 7, "start": 34.942, "end": 35.773},
+  {"kind": "target", "sentence": 8, "start": 36.93, "end": 38.198},
+  {"kind": "en", "sentence": 8, "start": 38.909, "end": 39.712},
+  {"kind": "target", "sentence": 9, "start": 40.836, "end": 42.25},
+  {"kind": "en", "sentence": 9, "start": 43.004, "end": 44.118}
+ ]
+}

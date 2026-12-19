@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "language": "fr",
+ "order": 217,
+ "audio": "00217 ville.mp3",
+ "audio_sha256": "71673b6921f067c6e1bfe61d3986b6a6d4e61da08497339d258980f8782c2eee",
+ "duration": 46.573,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.566},
+  {"kind": "target", "sentence": 0, "start": 2.326, "end": 3.561},
+  {"kind": "en", "sentence": 0, "start": 4.157, "end": 4.995},
+  {"kind": "target", "sentence": 1, "start": 6.145, "end": 7.055},
+  {"kind": "en", "sentence": 1, "start": 7.695, "end": 8.591},
+  {"kind": "target", "sentence": 2, "start": 9.642, "end": 11.32},
+  {"kind": "en", "sentence": 2, "start": 11.931, "end": 12.678},
+  {"kind": "target", "sentence": 3, "start": 13.845, "end": 15.396},
+  {"kind": "en", "sentence": 3, "start": 16.287, "end": 17.299},
+  {"kind": "target", "sentence": 4, "start": 18.424, "end": 20.441},
+  {"kind": "en", "sentence": 4, "start": 21.106, "end": 22.494},
+  {"kind": "target", "sentence": 5, "start": 23.615, "end": 24.834},
+  {"kind": "en", "sentence": 5, "start": 25.555, "end": 27.064},
+  {"kind": "target", "sentence": 6, "start": 28.139, "end": 30.042},
+  {"kind": "en", "sentence": 6, "start": 30.669, "end": 32.22},
+  {"kind": "target", "sentence": 7, "start": 33.253, "end": 34.894},
+  {"kind": "en", "sentence": 7, "start": 35.573, "end": 36.796},
+  {"kind": "target", "sentence": 8, "start": 37.915, "end": 40.339},
+  {"kind": "en", "sentence": 8, "start": 40.94, "end": 42.204},
+  {"kind": "target", "sentence": 9, "start": 43.291, "end": 44.117},
+  {"kind": "en", "sentence": 9, "start": 44.875, "end": 45.63}
+ ]
+}

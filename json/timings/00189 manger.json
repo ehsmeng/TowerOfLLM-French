@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "language": "fr",
+ "order": 189,
+ "audio": "00189 manger.mp3",
+ "audio_sha256": "0856e3cf3868b29b44b396152099cc7fa1eb1e1de3ea67d28b02c4235a7726d0",
+ "duration": 38.997,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.657},
+  {"kind": "target", "sentence": 0, "start": 2.306, "end": 3.138},
+  {"kind": "en", "sentence": 0, "start": 3.751, "end": 4.464},
+  {"kind": "target", "sentence": 1, "start": 5.555, "end": 6.375},
+  {"kind": "en", "sentence": 1, "start": 6.957, "end": 7.505},
+  {"kind": "target", "sentence": 2, "start": 8.651, "end": 9.497},
+  {"kind": "en", "sentence": 2, "start": 10.139, "end": 10.95},
+  {"kind": "target", "sentence": 3, "start": 11.946, "end": 13.06},
+  {"kind": "en", "sentence": 3, "start": 13.658, "end": 14.44},
+  {"kind": "target", "sentence": 4, "start": 15.56, "end": 16.413},
+  {"kind": "en", "sentence": 4, "start": 16.976, "end": 17.839},
+  {"kind": "target", "sentence": 5, "start": 18.929, "end": 20.462},
+  {"kind": "en", "sentence": 5, "start": 21.035, "end": 22.247},
+  {"kind": "target", "sentence": 6, "start": 23.44, "end": 24.476},
+  {"kind": "en", "sentence": 6, "start": 25.164, "end": 25.974},
+  {"kind": "target", "sentence": 7, "start": 27.108, "end": 28.369},
+  {"kind": "en", "sentence": 7, "start": 29.119, "end": 29.851},
+  {"kind": "target", "sentence": 8, "start": 31.019, "end": 31.82},
+  {"kind": "en", "sentence": 8, "start": 32.509, "end": 34.014},
+  {"kind": "target", "sentence": 9, "start": 35.194, "end": 36.386},
+  {"kind": "en", "sentence": 9, "start": 37.057, "end": 38.016}
+ ]
+}
