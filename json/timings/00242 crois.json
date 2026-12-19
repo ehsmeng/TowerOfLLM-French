@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "language": "fr",
+ "order": 242,
+ "audio": "00242 crois.mp3",
+ "audio_sha256": "133f0215c72f95140a121455ead5327eee1d2a1d27243d64ed42d9e45b74de29",
+ "duration": 37.638,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.51},
+  {"kind": "target", "sentence": 0, "start": 2.441, "end": 3.153},
+  {"kind": "en", "sentence": 0, "start": 3.802, "end": 4.441},
+  {"kind": "target", "sentence": 1, "start": 5.543, "end": 6.36},
+  {"kind": "en", "sentence": 1, "start": 7.087, "end": 7.913},
+  {"kind": "target", "sentence": 2, "start": 9.015, "end": 9.979},
+  {"kind": "en", "sentence": 2, "start": 10.698, "end": 11.414},
+  {"kind": "target", "sentence": 3, "start": 12.57, "end": 13.188},
+  {"kind": "en", "sentence": 3, "start": 13.903, "end": 14.696},
+  {"kind": "target", "sentence": 4, "start": 15.75, "end": 16.294},
+  {"kind": "en", "sentence": 4, "start": 16.893, "end": 17.536},
+  {"kind": "target", "sentence": 5, "start": 18.703, "end": 19.71},
+  {"kind": "en", "sentence": 5, "start": 20.399, "end": 21.206},
+  {"kind": "target", "sentence": 6, "start": 22.285, "end": 23.418},
+  {"kind": "en", "sentence": 6, "start": 24.06, "end": 24.828},
+  {"kind": "target", "sentence": 7, "start": 25.995, "end": 27.022},
+  {"kind": "en", "sentence": 7, "start": 27.593, "end": 28.475},
+  {"kind": "target", "sentence": 8, "start": 29.512, "end": 30.472},
+  {"kind": "en", "sentence": 8, "start": 31.073, "end": 31.982},
+  {"kind": "target", "sentence": 9, "start": 33.094, "end": 34.946},
+  {"kind": "en", "sentence": 9, "start": 35.503, "end": 36.645}
+ ]
+}

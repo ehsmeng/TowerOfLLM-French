@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "language": "fr",
+ "order": 259,
+ "audio": "00259 chambre.mp3",
+ "audio_sha256": "accf47cc2bf68515850a953726c75198ced09db00d4a6133c633898ddd8c890f",
+ "duration": 44.631,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.594},
+  {"kind": "target", "sentence": 0, "start": 2.303, "end": 3.226},
+  {"kind": "en", "sentence": 0, "start": 3.969, "end": 4.802},
+  {"kind": "target", "sentence": 1, "start": 5.966, "end": 7.091},
+  {"kind": "en", "sentence": 1, "start": 7.778, "end": 8.407},
+  {"kind": "target", "sentence": 2, "start": 9.555, "end": 10.574},
+  {"kind": "en", "sentence": 2, "start": 11.219, "end": 12.261},
+  {"kind": "target", "sentence": 3, "start": 13.331, "end": 14.447},
+  {"kind": "en", "sentence": 3, "start": 15.175, "end": 15.973},
+  {"kind": "target", "sentence": 4, "start": 17.07, "end": 18.167},
+  {"kind": "en", "sentence": 4, "start": 18.821, "end": 19.471},
+  {"kind": "target", "sentence": 5, "start": 20.562, "end": 22.113},
+  {"kind": "en", "sentence": 5, "start": 22.793, "end": 23.921},
+  {"kind": "target", "sentence": 6, "start": 25.026, "end": 26.723},
+  {"kind": "en", "sentence": 6, "start": 27.479, "end": 28.763},
+  {"kind": "target", "sentence": 7, "start": 29.88, "end": 31.909},
+  {"kind": "en", "sentence": 7, "start": 32.598, "end": 33.493},
+  {"kind": "target", "sentence": 8, "start": 34.628, "end": 36.642},
+  {"kind": "en", "sentence": 8, "start": 37.237, "end": 38.358},
+  {"kind": "target", "sentence": 9, "start": 39.439, "end": 41.536},
+  {"kind": "en", "sentence": 9, "start": 42.261, "end": 43.565}
+ ]
+}

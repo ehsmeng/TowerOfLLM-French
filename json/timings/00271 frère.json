@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "language": "fr",
+ "order": 271,
+ "audio": "00271 frère.mp3",
+ "audio_sha256": "c396e5752f2dcdc5f32716ffb3503495004df646022d126733ad3112f39c449b",
+ "duration": 44.504,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 1.015},
+  {"kind": "target", "sentence": 0, "start": 2.573, "end": 3.554},
+  {"kind": "en", "sentence": 0, "start": 4.355, "end": 5.257},
+  {"kind": "target", "sentence": 1, "start": 6.336, "end": 7.156},
+  {"kind": "en", "sentence": 1, "start": 7.866, "end": 8.667},
+  {"kind": "target", "sentence": 2, "start": 9.692, "end": 10.765},
+  {"kind": "en", "sentence": 2, "start": 11.489, "end": 12.263},
+  {"kind": "target", "sentence": 3, "start": 13.253, "end": 14.166},
+  {"kind": "en", "sentence": 3, "start": 14.911, "end": 15.902},
+  {"kind": "target", "sentence": 4, "start": 16.943, "end": 18.378},
+  {"kind": "en", "sentence": 4, "start": 19.051, "end": 20.331},
+  {"kind": "target", "sentence": 5, "start": 21.448, "end": 22.567},
+  {"kind": "en", "sentence": 5, "start": 23.283, "end": 24.098},
+  {"kind": "target", "sentence": 6, "start": 25.319, "end": 26.455},
+  {"kind": "en", "sentence": 6, "start": 27.215, "end": 28.338},
+  {"kind": "target", "sentence": 7, "start": 29.339, "end": 31.052},
+  {"kind": "en", "sentence": 7, "start": 31.769, "end": 33.142},
+  {"kind": "target", "sentence": 8, "start": 34.232, "end": 36.441},
+  {"kind": "en", "sentence": 8, "start": 37.207, "end": 38.492},
+  {"kind": "target", "sentence": 9, "start": 39.505, "end": 41.085},
+  {"kind": "en", "sentence": 9, "start": 41.862, "end": 43.483}
+ ]
+}
