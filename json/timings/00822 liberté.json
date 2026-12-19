@@ -1,0 +1,28 @@
+{
+ "schema_version": 1,
+ "language": "fr",
+ "order": 822,
+ "audio": "00822 liberté.mp3",
+ "audio_sha256": "e31c3a7f232ad201525ba331805592110c9d7184859a9b7a87be6d7f111d9562",
+ "duration": 38.51,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.713},
+  {"kind": "target", "sentence": 0, "start": 2.525, "end": 3.877},
+  {"kind": "en", "sentence": 0, "start": 4.615, "end": 5.927},
+  {"kind": "target", "sentence": 1, "start": 7.083, "end": 8.713},
+  {"kind": "en", "sentence": 1, "start": 9.468, "end": 10.299},
+  {"kind": "target", "sentence": 2, "start": 11.51, "end": 12.919},
+  {"kind": "en", "sentence": 2, "start": 13.597, "end": 14.754},
+  {"kind": "target", "sentence": 3, "start": 15.788, "end": 17.103},
+  {"kind": "en", "sentence": 3, "start": 17.835, "end": 18.603},
+  {"kind": "target", "sentence": 4, "start": 19.71, "end": 21.058},
+  {"kind": "en", "sentence": 4, "start": 21.682, "end": 22.68},
+  {"kind": "target", "sentence": 5, "start": 23.808, "end": 25.653},
+  {"kind": "en", "sentence": 5, "start": 26.398, "end": 27.486},
+  {"kind": "target", "sentence": 6, "start": 28.494, "end": 30.271},
+  {"kind": "en", "sentence": 6, "start": 30.952, "end": 32.303},
+  {"kind": "target", "sentence": 7, "start": 33.372, "end": 35.375},
+  {"kind": "en", "sentence": 7, "start": 36.117, "end": 37.55}
+ ]
+}

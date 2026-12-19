@@ -1,0 +1,30 @@
+{
+ "schema_version": 1,
+ "language": "fr",
+ "order": 850,
+ "audio": "00850 soirée.mp3",
+ "audio_sha256": "47b5c1d2a2f05acdf417d9696dbc5bb58a3622f32359c8c4c47d0975b6ab035e",
+ "duration": 45.754,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 1.359},
+  {"kind": "target", "sentence": 0, "start": 2.932, "end": 3.917},
+  {"kind": "en", "sentence": 0, "start": 4.671, "end": 5.66},
+  {"kind": "target", "sentence": 1, "start": 6.864, "end": 8.513},
+  {"kind": "en", "sentence": 1, "start": 9.292, "end": 10.299},
+  {"kind": "target", "sentence": 2, "start": 11.332, "end": 13.418},
+  {"kind": "en", "sentence": 2, "start": 13.966, "end": 15.007},
+  {"kind": "target", "sentence": 3, "start": 16.041, "end": 17.526},
+  {"kind": "en", "sentence": 3, "start": 18.282, "end": 19.468},
+  {"kind": "target", "sentence": 4, "start": 20.509, "end": 22.013},
+  {"kind": "en", "sentence": 4, "start": 22.8, "end": 23.658},
+  {"kind": "target", "sentence": 5, "start": 24.694, "end": 27.449},
+  {"kind": "en", "sentence": 5, "start": 28.119, "end": 29.483},
+  {"kind": "target", "sentence": 6, "start": 30.478, "end": 32.031},
+  {"kind": "en", "sentence": 6, "start": 32.649, "end": 33.836},
+  {"kind": "target", "sentence": 7, "start": 34.916, "end": 36.931},
+  {"kind": "en", "sentence": 7, "start": 37.709, "end": 39.073},
+  {"kind": "target", "sentence": 8, "start": 40.127, "end": 42.254},
+  {"kind": "en", "sentence": 8, "start": 42.917, "end": 44.774}
+ ]
+}

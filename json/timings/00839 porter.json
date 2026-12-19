@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "language": "fr",
+ "order": 839,
+ "audio": "00839 porter.mp3",
+ "audio_sha256": "65b7b052e4de2348011b283e48a20b996e9a8a6d59872afde81db85f3cbcfd99",
+ "duration": 50.687,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.521},
+  {"kind": "target", "sentence": 0, "start": 2.341, "end": 3.768},
+  {"kind": "en", "sentence": 0, "start": 4.437, "end": 5.713},
+  {"kind": "target", "sentence": 1, "start": 6.789, "end": 7.885},
+  {"kind": "en", "sentence": 1, "start": 8.608, "end": 9.418},
+  {"kind": "target", "sentence": 2, "start": 10.508, "end": 12.677},
+  {"kind": "en", "sentence": 2, "start": 13.255, "end": 14.787},
+  {"kind": "target", "sentence": 3, "start": 15.927, "end": 17.568},
+  {"kind": "en", "sentence": 3, "start": 18.18, "end": 19.487},
+  {"kind": "target", "sentence": 4, "start": 20.689, "end": 22.23},
+  {"kind": "en", "sentence": 4, "start": 22.997, "end": 24.374},
+  {"kind": "target", "sentence": 5, "start": 25.46, "end": 27.409},
+  {"kind": "en", "sentence": 5, "start": 28.023, "end": 29.264},
+  {"kind": "target", "sentence": 6, "start": 30.362, "end": 31.998},
+  {"kind": "en", "sentence": 6, "start": 32.787, "end": 33.709},
+  {"kind": "target", "sentence": 7, "start": 34.737, "end": 36.308},
+  {"kind": "en", "sentence": 7, "start": 37.078, "end": 38.353},
+  {"kind": "target", "sentence": 8, "start": 39.541, "end": 41.29},
+  {"kind": "en", "sentence": 8, "start": 42.094, "end": 42.961},
+  {"kind": "target", "sentence": 9, "start": 44.024, "end": 46.787},
+  {"kind": "en", "sentence": 9, "start": 47.463, "end": 49.716}
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "schema_version": 1,
+ "language": "fr",
+ "order": 813,
+ "audio": "00813 président.mp3",
+ "audio_sha256": "eb6b499e078b975ae71dab1cef984ea6b0a898871d7d4d7f28f999265e27709b",
+ "duration": 49.582,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.921},
+  {"kind": "target", "sentence": 0, "start": 2.66, "end": 3.894},
+  {"kind": "en", "sentence": 0, "start": 4.597, "end": 6.026},
+  {"kind": "target", "sentence": 1, "start": 7.206, "end": 9.103},
+  {"kind": "en", "sentence": 1, "start": 9.781, "end": 11.155},
+  {"kind": "target", "sentence": 2, "start": 12.23, "end": 15.089},
+  {"kind": "en", "sentence": 2, "start": 15.828, "end": 17.44},
+  {"kind": "target", "sentence": 3, "start": 18.606, "end": 20.312},
+  {"kind": "en", "sentence": 3, "start": 20.954, "end": 22.243},
+  {"kind": "target", "sentence": 4, "start": 23.262, "end": 25.658},
+  {"kind": "en", "sentence": 4, "start": 26.456, "end": 27.827},
+  {"kind": "target", "sentence": 5, "start": 28.865, "end": 30.738},
+  {"kind": "en", "sentence": 5, "start": 31.382, "end": 32.685},
+  {"kind": "target", "sentence": 6, "start": 33.695, "end": 35.985},
+  {"kind": "en", "sentence": 6, "start": 36.649, "end": 37.907},
+  {"kind": "target", "sentence": 7, "start": 38.912, "end": 41.39},
+  {"kind": "en", "sentence": 7, "start": 42.112, "end": 44.183},
+  {"kind": "target", "sentence": 8, "start": 45.212, "end": 46.79},
+  {"kind": "en", "sentence": 8, "start": 47.429, "end": 48.483}
+ ]
+}

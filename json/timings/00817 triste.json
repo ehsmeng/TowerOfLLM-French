@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "language": "fr",
+ "order": 817,
+ "audio": "00817 triste.mp3",
+ "audio_sha256": "221b59940dfd552ee601797d703a3eff6da35586cd9133214d94be1ce57b21bb",
+ "duration": 46.498,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.638},
+  {"kind": "target", "sentence": 0, "start": 2.398, "end": 3.301},
+  {"kind": "en", "sentence": 0, "start": 4.041, "end": 4.651},
+  {"kind": "target", "sentence": 1, "start": 5.709, "end": 7.077},
+  {"kind": "en", "sentence": 1, "start": 7.832, "end": 8.717},
+  {"kind": "target", "sentence": 2, "start": 9.89, "end": 10.92},
+  {"kind": "en", "sentence": 2, "start": 11.455, "end": 12.291},
+  {"kind": "target", "sentence": 3, "start": 13.353, "end": 14.876},
+  {"kind": "en", "sentence": 3, "start": 15.45, "end": 16.394},
+  {"kind": "target", "sentence": 4, "start": 17.514, "end": 18.855},
+  {"kind": "en", "sentence": 4, "start": 19.596, "end": 20.614},
+  {"kind": "target", "sentence": 5, "start": 21.604, "end": 23.946},
+  {"kind": "en", "sentence": 5, "start": 24.636, "end": 26.231},
+  {"kind": "target", "sentence": 6, "start": 27.357, "end": 29.202},
+  {"kind": "en", "sentence": 6, "start": 29.897, "end": 31.333},
+  {"kind": "target", "sentence": 7, "start": 32.34, "end": 33.834},
+  {"kind": "en", "sentence": 7, "start": 34.596, "end": 35.82},
+  {"kind": "target", "sentence": 8, "start": 36.918, "end": 39.333},
+  {"kind": "en", "sentence": 8, "start": 40.038, "end": 41.393},
+  {"kind": "target", "sentence": 9, "start": 42.453, "end": 43.966},
+  {"kind": "en", "sentence": 9, "start": 44.585, "end": 45.537}
+ ]
+}

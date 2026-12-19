@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "language": "fr",
+ "order": 809,
+ "audio": "00809 société.mp3",
+ "audio_sha256": "5d31491ffa1d68642b07cc90f71f85615d7209a43ec24e6c2404a8ffe87fd9be",
+ "duration": 56.605,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.828},
+  {"kind": "target", "sentence": 0, "start": 2.615, "end": 4.165},
+  {"kind": "en", "sentence": 0, "start": 4.964, "end": 6.18},
+  {"kind": "target", "sentence": 1, "start": 7.269, "end": 9.564},
+  {"kind": "en", "sentence": 1, "start": 10.155, "end": 11.564},
+  {"kind": "target", "sentence": 2, "start": 12.713, "end": 15.003},
+  {"kind": "en", "sentence": 2, "start": 15.635, "end": 17.556},
+  {"kind": "target", "sentence": 3, "start": 18.757, "end": 20.424},
+  {"kind": "en", "sentence": 3, "start": 21.171, "end": 22.127},
+  {"kind": "target", "sentence": 4, "start": 23.23, "end": 26.326},
+  {"kind": "en", "sentence": 4, "start": 27.008, "end": 28.999},
+  {"kind": "target", "sentence": 5, "start": 30.149, "end": 32.391},
+  {"kind": "en", "sentence": 5, "start": 33.053, "end": 34.189},
+  {"kind": "target", "sentence": 6, "start": 35.222, "end": 36.851},
+  {"kind": "en", "sentence": 6, "start": 37.584, "end": 38.658},
+  {"kind": "target", "sentence": 7, "start": 39.711, "end": 41.909},
+  {"kind": "en", "sentence": 7, "start": 42.646, "end": 43.851},
+  {"kind": "target", "sentence": 8, "start": 44.961, "end": 47.438},
+  {"kind": "en", "sentence": 8, "start": 48.225, "end": 49.934},
+  {"kind": "target", "sentence": 9, "start": 50.979, "end": 53.281},
+  {"kind": "en", "sentence": 9, "start": 53.922, "end": 55.61}
+ ]
+}
