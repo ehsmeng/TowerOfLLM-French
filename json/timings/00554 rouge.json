@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "language": "fr",
+ "order": 554,
+ "audio": "00554 rouge.mp3",
+ "audio_sha256": "5367b877a9ff4c0fb80b1a54b1b6c75fc0e010375aacefa1ee5042aba13bd9f0",
+ "duration": 44.28,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.648},
+  {"kind": "target", "sentence": 0, "start": 2.277, "end": 3.497},
+  {"kind": "en", "sentence": 0, "start": 4.071, "end": 5.122},
+  {"kind": "target", "sentence": 1, "start": 6.166, "end": 7.983},
+  {"kind": "en", "sentence": 1, "start": 8.527, "end": 9.476},
+  {"kind": "target", "sentence": 2, "start": 10.577, "end": 12.252},
+  {"kind": "en", "sentence": 2, "start": 12.914, "end": 14.261},
+  {"kind": "target", "sentence": 3, "start": 15.254, "end": 16.707},
+  {"kind": "en", "sentence": 3, "start": 17.297, "end": 18.248},
+  {"kind": "target", "sentence": 4, "start": 19.287, "end": 20.571},
+  {"kind": "en", "sentence": 4, "start": 21.111, "end": 22.416},
+  {"kind": "target", "sentence": 5, "start": 23.542, "end": 25.446},
+  {"kind": "en", "sentence": 5, "start": 26.189, "end": 27.195},
+  {"kind": "target", "sentence": 6, "start": 28.29, "end": 29.372},
+  {"kind": "en", "sentence": 6, "start": 29.963, "end": 30.754},
+  {"kind": "target", "sentence": 7, "start": 31.873, "end": 34.074},
+  {"kind": "en", "sentence": 7, "start": 34.655, "end": 35.747},
+  {"kind": "target", "sentence": 8, "start": 36.802, "end": 38.036},
+  {"kind": "en", "sentence": 8, "start": 38.63, "end": 39.329},
+  {"kind": "target", "sentence": 9, "start": 40.455, "end": 41.674},
+  {"kind": "en", "sentence": 9, "start": 42.418, "end": 43.201}
+ ]
+}

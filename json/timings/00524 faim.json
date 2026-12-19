@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "language": "fr",
+ "order": 524,
+ "audio": "00524 faim.mp3",
+ "audio_sha256": "5c4ff8e64bda7c78298b4a5f4443cf69525cbc36bec30e93390df8dacdcc5420",
+ "duration": 42.29,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.587},
+  {"kind": "target", "sentence": 0, "start": 2.177, "end": 3.029},
+  {"kind": "en", "sentence": 0, "start": 3.657, "end": 4.43},
+  {"kind": "target", "sentence": 1, "start": 5.423, "end": 6.701},
+  {"kind": "en", "sentence": 1, "start": 7.296, "end": 8.015},
+  {"kind": "target", "sentence": 2, "start": 9.044, "end": 9.85},
+  {"kind": "en", "sentence": 2, "start": 10.637, "end": 11.422},
+  {"kind": "target", "sentence": 3, "start": 12.622, "end": 13.901},
+  {"kind": "en", "sentence": 3, "start": 15.034, "end": 16.034},
+  {"kind": "target", "sentence": 4, "start": 17.085, "end": 18.144},
+  {"kind": "en", "sentence": 4, "start": 18.954, "end": 19.79},
+  {"kind": "target", "sentence": 5, "start": 20.826, "end": 21.618},
+  {"kind": "en", "sentence": 5, "start": 22.443, "end": 23.162},
+  {"kind": "target", "sentence": 6, "start": 24.173, "end": 25.421},
+  {"kind": "en", "sentence": 6, "start": 26.189, "end": 26.995},
+  {"kind": "target", "sentence": 7, "start": 28.047, "end": 29.911},
+  {"kind": "en", "sentence": 7, "start": 30.687, "end": 31.731},
+  {"kind": "target", "sentence": 8, "start": 32.9, "end": 33.814},
+  {"kind": "en", "sentence": 8, "start": 34.652, "end": 35.407},
+  {"kind": "target", "sentence": 9, "start": 36.432, "end": 39.075},
+  {"kind": "en", "sentence": 9, "start": 39.66, "end": 41.305}
+ ]
+}

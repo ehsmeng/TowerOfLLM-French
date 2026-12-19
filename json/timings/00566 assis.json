@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "language": "fr",
+ "order": 566,
+ "audio": "00566 assis.mp3",
+ "audio_sha256": "28b1000898f40d8f8367937e64fb6dfd11f117cbb66f9a87b3cfdc3b472203ab",
+ "duration": 46.485,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.528},
+  {"kind": "target", "sentence": 0, "start": 2.358, "end": 3.926},
+  {"kind": "en", "sentence": 0, "start": 4.545, "end": 5.302},
+  {"kind": "target", "sentence": 1, "start": 6.401, "end": 8.116},
+  {"kind": "en", "sentence": 1, "start": 8.836, "end": 9.844},
+  {"kind": "target", "sentence": 2, "start": 10.989, "end": 11.82},
+  {"kind": "en", "sentence": 2, "start": 12.688, "end": 13.297},
+  {"kind": "target", "sentence": 3, "start": 14.327, "end": 15.775},
+  {"kind": "en", "sentence": 3, "start": 16.422, "end": 17.493},
+  {"kind": "target", "sentence": 4, "start": 18.585, "end": 20.271},
+  {"kind": "en", "sentence": 4, "start": 20.937, "end": 22.065},
+  {"kind": "target", "sentence": 5, "start": 23.129, "end": 25.06},
+  {"kind": "en", "sentence": 5, "start": 25.665, "end": 27.059},
+  {"kind": "target", "sentence": 6, "start": 28.137, "end": 30.235},
+  {"kind": "en", "sentence": 6, "start": 30.983, "end": 32.298},
+  {"kind": "target", "sentence": 7, "start": 33.403, "end": 34.871},
+  {"kind": "en", "sentence": 7, "start": 35.526, "end": 36.536},
+  {"kind": "target", "sentence": 8, "start": 37.651, "end": 38.818},
+  {"kind": "en", "sentence": 8, "start": 39.566, "end": 40.856},
+  {"kind": "target", "sentence": 9, "start": 41.873, "end": 43.629},
+  {"kind": "en", "sentence": 9, "start": 44.417, "end": 45.487}
+ ]
+}

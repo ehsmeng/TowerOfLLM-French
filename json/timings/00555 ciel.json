@@ -1,0 +1,24 @@
+{
+ "schema_version": 1,
+ "language": "fr",
+ "order": 555,
+ "audio": "00555 ciel.mp3",
+ "audio_sha256": "97294f23ec0fbe20f192c1b1840a9ff4f4f15e0c4cde1cc41a4c608409b0e66b",
+ "duration": 30.435,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.619},
+  {"kind": "target", "sentence": 0, "start": 2.235, "end": 3.943},
+  {"kind": "en", "sentence": 0, "start": 4.683, "end": 5.672},
+  {"kind": "target", "sentence": 1, "start": 6.761, "end": 8.677},
+  {"kind": "en", "sentence": 1, "start": 9.232, "end": 10.215},
+  {"kind": "target", "sentence": 2, "start": 11.342, "end": 13.055},
+  {"kind": "en", "sentence": 2, "start": 13.692, "end": 15.186},
+  {"kind": "target", "sentence": 3, "start": 16.295, "end": 18.014},
+  {"kind": "en", "sentence": 3, "start": 18.685, "end": 20.172},
+  {"kind": "target", "sentence": 4, "start": 21.253, "end": 22.876},
+  {"kind": "en", "sentence": 4, "start": 23.537, "end": 24.892},
+  {"kind": "target", "sentence": 5, "start": 25.98, "end": 27.53},
+  {"kind": "en", "sentence": 5, "start": 28.193, "end": 29.425}
+ ]
+}
