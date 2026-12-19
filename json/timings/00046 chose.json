@@ -1,0 +1,20 @@
+{
+ "schema_version": 1,
+ "language": "fr",
+ "order": 46,
+ "audio": "00046 chose.mp3",
+ "audio_sha256": "ff05c8b03d307f2e13cc87ead902e42fbf674236ba7698f7af08f278845794f6",
+ "duration": 16.457,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.716},
+  {"kind": "target", "sentence": 0, "start": 2.286, "end": 3.215},
+  {"kind": "en", "sentence": 0, "start": 3.78, "end": 4.484},
+  {"kind": "target", "sentence": 1, "start": 5.616, "end": 6.467},
+  {"kind": "en", "sentence": 1, "start": 7.081, "end": 7.759},
+  {"kind": "target", "sentence": 2, "start": 8.804, "end": 10.032},
+  {"kind": "en", "sentence": 2, "start": 10.588, "end": 11.663},
+  {"kind": "target", "sentence": 3, "start": 12.812, "end": 14.093},
+  {"kind": "en", "sentence": 3, "start": 14.641, "end": 15.478}
+ ]
+}

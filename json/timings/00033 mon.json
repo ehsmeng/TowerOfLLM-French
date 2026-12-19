@@ -1,0 +1,14 @@
+{
+ "schema_version": 1,
+ "language": "fr",
+ "order": 33,
+ "audio": "00033 mon.mp3",
+ "audio_sha256": "b2579a21b5dcadf7d9687b16be35de024f9ed021d44e512982ecd4f4e6b144de",
+ "duration": 5.762,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.533},
+  {"kind": "target", "sentence": 0, "start": 2.208, "end": 3.217},
+  {"kind": "en", "sentence": 0, "start": 3.94, "end": 4.736}
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "schema_version": 1,
+ "language": "fr",
+ "order": 39,
+ "audio": "00039 très.mp3",
+ "audio_sha256": "fbc7046a5cbe48bce7650283d61f63be9db753883d593fb743a13905ffd6cf4a",
+ "duration": 5.282,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.387},
+  {"kind": "target", "sentence": 0, "start": 2.044, "end": 2.789},
+  {"kind": "en", "sentence": 0, "start": 3.507, "end": 4.301}
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "schema_version": 1,
+ "language": "fr",
+ "order": 23,
+ "audio": "00023 elles.mp3",
+ "audio_sha256": "688787340be6f4be63e59e758efb2bc39bcd124faaf59ca241076dd298623413",
+ "duration": 28.375,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.409},
+  {"kind": "target", "sentence": 0, "start": 2.158, "end": 3.156},
+  {"kind": "en", "sentence": 0, "start": 3.886, "end": 4.747},
+  {"kind": "target", "sentence": 1, "start": 5.763, "end": 6.923},
+  {"kind": "en", "sentence": 1, "start": 7.57, "end": 8.313},
+  {"kind": "target", "sentence": 2, "start": 9.347, "end": 10.536},
+  {"kind": "en", "sentence": 2, "start": 11.245, "end": 12.043},
+  {"kind": "target", "sentence": 3, "start": 13.145, "end": 14.214},
+  {"kind": "en", "sentence": 3, "start": 14.895, "end": 15.568},
+  {"kind": "target", "sentence": 4, "start": 16.67, "end": 17.694},
+  {"kind": "en", "sentence": 4, "start": 18.41, "end": 19.134},
+  {"kind": "target", "sentence": 5, "start": 20.311, "end": 21.383},
+  {"kind": "en", "sentence": 5, "start": 21.927, "end": 22.6},
+  {"kind": "target", "sentence": 6, "start": 23.697, "end": 25.29},
+  {"kind": "en", "sentence": 6, "start": 25.946, "end": 27.467}
+ ]
+}

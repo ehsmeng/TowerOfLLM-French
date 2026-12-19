@@ -1,0 +1,16 @@
+{
+ "schema_version": 1,
+ "language": "fr",
+ "order": 22,
+ "audio": "00022 ils.mp3",
+ "audio_sha256": "1b7a45c2fa628b7a6610dd86bc2c0e05238d6e55d06111e110f948d8efe51691",
+ "duration": 9.424,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.538},
+  {"kind": "target", "sentence": 0, "start": 2.159, "end": 3.267},
+  {"kind": "en", "sentence": 0, "start": 3.942, "end": 4.65},
+  {"kind": "target", "sentence": 1, "start": 5.819, "end": 6.981},
+  {"kind": "en", "sentence": 1, "start": 7.602, "end": 8.38}
+ ]
+}

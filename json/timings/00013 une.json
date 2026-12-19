@@ -1,0 +1,16 @@
+{
+ "schema_version": 1,
+ "language": "fr",
+ "order": 13,
+ "audio": "00013 une.mp3",
+ "audio_sha256": "59b395b8e59aef91d3aec4cb2f133480af2fd7f5a88d33ef26703e8de195dd6d",
+ "duration": 9.011,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.468},
+  {"kind": "target", "sentence": 0, "start": 2.165, "end": 2.985},
+  {"kind": "en", "sentence": 0, "start": 3.644, "end": 4.339},
+  {"kind": "target", "sentence": 1, "start": 5.332, "end": 6.285},
+  {"kind": "en", "sentence": 1, "start": 7.122, "end": 7.955}
+ ]
+}

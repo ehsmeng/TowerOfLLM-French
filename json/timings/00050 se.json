@@ -1,0 +1,16 @@
+{
+ "schema_version": 1,
+ "language": "fr",
+ "order": 50,
+ "audio": "00050 se.mp3",
+ "audio_sha256": "591090fe11e13fb96515a461498aec3a4484f11e2144375b7058ddb2c336483b",
+ "duration": 10.152,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.462},
+  {"kind": "target", "sentence": 0, "start": 2.179, "end": 3.143},
+  {"kind": "en", "sentence": 0, "start": 3.822, "end": 4.631},
+  {"kind": "target", "sentence": 1, "start": 5.62, "end": 7.176},
+  {"kind": "en", "sentence": 1, "start": 7.822, "end": 9.107}
+ ]
+}

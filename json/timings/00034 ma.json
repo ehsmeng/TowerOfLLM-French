@@ -1,0 +1,14 @@
+{
+ "schema_version": 1,
+ "language": "fr",
+ "order": 34,
+ "audio": "00034 ma.mp3",
+ "audio_sha256": "999d6b31ac8a1b1f8ca30da40dc157ec0823053426c3c177e2ba553542f7d6fe",
+ "duration": 5.866,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.94},
+  {"kind": "target", "sentence": 0, "start": 2.542, "end": 3.432},
+  {"kind": "en", "sentence": 0, "start": 4.046, "end": 4.927}
+ ]
+}

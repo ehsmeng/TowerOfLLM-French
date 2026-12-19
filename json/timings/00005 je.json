@@ -1,0 +1,14 @@
+{
+ "schema_version": 1,
+ "language": "fr",
+ "order": 5,
+ "audio": "00005 je.mp3",
+ "audio_sha256": "06e206e21c2bf9365b59fb646b3c2348fe6fa56e00c66e4aa554e8ebe6740cbe",
+ "duration": 5.86,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.62},
+  {"kind": "target", "sentence": 0, "start": 2.437, "end": 3.474},
+  {"kind": "en", "sentence": 0, "start": 4.166, "end": 4.753}
+ ]
+}
