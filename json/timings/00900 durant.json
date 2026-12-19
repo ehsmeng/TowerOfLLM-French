@@ -1,0 +1,28 @@
+{
+ "schema_version": 1,
+ "language": "fr",
+ "order": 900,
+ "audio": "00900 durant.mp3",
+ "audio_sha256": "534daf3fb82296d89e54e75ea5263fd6e92ef188d95fd805e184cbd066f8c74a",
+ "duration": 44.657,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.542},
+  {"kind": "target", "sentence": 0, "start": 2.176, "end": 4.83},
+  {"kind": "en", "sentence": 0, "start": 5.41, "end": 6.664},
+  {"kind": "target", "sentence": 1, "start": 7.675, "end": 10.29},
+  {"kind": "en", "sentence": 1, "start": 10.908, "end": 12.52},
+  {"kind": "target", "sentence": 2, "start": 13.682, "end": 16.346},
+  {"kind": "en", "sentence": 2, "start": 17.05, "end": 18.556},
+  {"kind": "target", "sentence": 3, "start": 19.633, "end": 21.536},
+  {"kind": "en", "sentence": 3, "start": 22.124, "end": 23.175},
+  {"kind": "target", "sentence": 4, "start": 24.301, "end": 26.269},
+  {"kind": "en", "sentence": 4, "start": 26.813, "end": 28.088},
+  {"kind": "target", "sentence": 5, "start": 29.172, "end": 31.409},
+  {"kind": "en", "sentence": 5, "start": 32.181, "end": 33.82},
+  {"kind": "target", "sentence": 6, "start": 35.004, "end": 37.284},
+  {"kind": "en", "sentence": 6, "start": 37.847, "end": 38.984},
+  {"kind": "target", "sentence": 7, "start": 40.036, "end": 41.51},
+  {"kind": "en", "sentence": 7, "start": 42.135, "end": 43.564}
+ ]
+}

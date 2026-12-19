@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "language": "fr",
+ "order": 897,
+ "audio": "00897 chats.mp3",
+ "audio_sha256": "e68bda212c99e439cbf10560c28db6504443aca58803cd9fa49ef42865e37cc7",
+ "duration": 47.06,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.384},
+  {"kind": "target", "sentence": 0, "start": 2.175, "end": 3.229},
+  {"kind": "en", "sentence": 0, "start": 3.767, "end": 4.645},
+  {"kind": "target", "sentence": 1, "start": 5.675, "end": 6.633},
+  {"kind": "en", "sentence": 1, "start": 7.317, "end": 8.158},
+  {"kind": "target", "sentence": 2, "start": 9.157, "end": 10.487},
+  {"kind": "en", "sentence": 2, "start": 11.205, "end": 12.41},
+  {"kind": "target", "sentence": 3, "start": 13.435, "end": 15.088},
+  {"kind": "en", "sentence": 3, "start": 15.84, "end": 17.245},
+  {"kind": "target", "sentence": 4, "start": 18.284, "end": 19.788},
+  {"kind": "en", "sentence": 4, "start": 20.547, "end": 21.858},
+  {"kind": "target", "sentence": 5, "start": 22.86, "end": 24.113},
+  {"kind": "en", "sentence": 5, "start": 24.849, "end": 26.336},
+  {"kind": "target", "sentence": 6, "start": 27.325, "end": 29.461},
+  {"kind": "en", "sentence": 6, "start": 30.196, "end": 31.704},
+  {"kind": "target", "sentence": 7, "start": 32.857, "end": 34.293},
+  {"kind": "en", "sentence": 7, "start": 35.071, "end": 36.032},
+  {"kind": "target", "sentence": 8, "start": 37.19, "end": 39.588},
+  {"kind": "en", "sentence": 8, "start": 40.329, "end": 41.959},
+  {"kind": "target", "sentence": 9, "start": 42.991, "end": 44.33},
+  {"kind": "en", "sentence": 9, "start": 45.045, "end": 46.059}
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "language": "fr",
+ "order": 862,
+ "audio": "00862 lundi.mp3",
+ "audio_sha256": "d0887327ebfbb7fa91c135c076e1b936f0c82378d28ed2380033a66c2b02fe95",
+ "duration": 48.177,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.672},
+  {"kind": "target", "sentence": 0, "start": 2.451, "end": 3.904},
+  {"kind": "en", "sentence": 0, "start": 4.676, "end": 5.741},
+  {"kind": "target", "sentence": 1, "start": 6.792, "end": 8.846},
+  {"kind": "en", "sentence": 1, "start": 9.49, "end": 10.926},
+  {"kind": "target", "sentence": 2, "start": 11.929, "end": 12.85},
+  {"kind": "en", "sentence": 2, "start": 13.581, "end": 14.817},
+  {"kind": "target", "sentence": 3, "start": 15.784, "end": 17.837},
+  {"kind": "en", "sentence": 3, "start": 18.616, "end": 19.648},
+  {"kind": "target", "sentence": 4, "start": 20.739, "end": 22.398},
+  {"kind": "en", "sentence": 4, "start": 23.047, "end": 24.333},
+  {"kind": "target", "sentence": 5, "start": 25.421, "end": 26.708},
+  {"kind": "en", "sentence": 5, "start": 27.353, "end": 28.326},
+  {"kind": "target", "sentence": 6, "start": 29.508, "end": 31.208},
+  {"kind": "en", "sentence": 6, "start": 31.822, "end": 33.099},
+  {"kind": "target", "sentence": 7, "start": 34.206, "end": 35.781},
+  {"kind": "en", "sentence": 7, "start": 36.543, "end": 37.652},
+  {"kind": "target", "sentence": 8, "start": 38.708, "end": 39.343},
+  {"kind": "en", "sentence": 8, "start": 40.222, "end": 40.909},
+  {"kind": "target", "sentence": 9, "start": 41.954, "end": 44.811},
+  {"kind": "en", "sentence": 9, "start": 45.498, "end": 47.147}
+ ]
+}

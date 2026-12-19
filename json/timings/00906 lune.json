@@ -1,0 +1,28 @@
+{
+ "schema_version": 1,
+ "language": "fr",
+ "order": 906,
+ "audio": "00906 lune.mp3",
+ "audio_sha256": "e3108aeb7acde741f4e498e999069a006be0dcb247721e96b3f70e1d9cfcf8fb",
+ "duration": 39.89,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.731},
+  {"kind": "target", "sentence": 0, "start": 2.476, "end": 4.481},
+  {"kind": "en", "sentence": 0, "start": 5.039, "end": 6.635},
+  {"kind": "target", "sentence": 1, "start": 7.689, "end": 8.925},
+  {"kind": "en", "sentence": 1, "start": 9.664, "end": 10.375},
+  {"kind": "target", "sentence": 2, "start": 11.45, "end": 13.078},
+  {"kind": "en", "sentence": 2, "start": 13.848, "end": 14.727},
+  {"kind": "target", "sentence": 3, "start": 15.795, "end": 17.804},
+  {"kind": "en", "sentence": 3, "start": 18.45, "end": 19.563},
+  {"kind": "target", "sentence": 4, "start": 20.696, "end": 23.24},
+  {"kind": "en", "sentence": 4, "start": 23.78, "end": 24.973},
+  {"kind": "target", "sentence": 5, "start": 26.056, "end": 27.893},
+  {"kind": "en", "sentence": 5, "start": 28.621, "end": 29.796},
+  {"kind": "target", "sentence": 6, "start": 30.873, "end": 32.582},
+  {"kind": "en", "sentence": 6, "start": 33.278, "end": 34.517},
+  {"kind": "target", "sentence": 7, "start": 35.59, "end": 37.172},
+  {"kind": "en", "sentence": 7, "start": 37.873, "end": 38.941}
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "language": "fr",
+ "order": 853,
+ "audio": "00853 discours.mp3",
+ "audio_sha256": "cdf2966f89602f1883fe0c1bc8d381a515aea0204d0c468a2c53d704b245971f",
+ "duration": 52.117,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.852},
+  {"kind": "target", "sentence": 0, "start": 2.468, "end": 4.214},
+  {"kind": "en", "sentence": 0, "start": 4.816, "end": 5.988},
+  {"kind": "target", "sentence": 1, "start": 7.167, "end": 8.6},
+  {"kind": "en", "sentence": 1, "start": 9.321, "end": 10.595},
+  {"kind": "target", "sentence": 2, "start": 11.656, "end": 13.314},
+  {"kind": "en", "sentence": 2, "start": 14.058, "end": 14.953},
+  {"kind": "target", "sentence": 3, "start": 16.147, "end": 19.098},
+  {"kind": "en", "sentence": 3, "start": 19.771, "end": 21.523},
+  {"kind": "target", "sentence": 4, "start": 22.559, "end": 24.22},
+  {"kind": "en", "sentence": 4, "start": 24.906, "end": 26.273},
+  {"kind": "target", "sentence": 5, "start": 27.281, "end": 29.679},
+  {"kind": "en", "sentence": 5, "start": 30.414, "end": 31.59},
+  {"kind": "target", "sentence": 6, "start": 32.621, "end": 34.218},
+  {"kind": "en", "sentence": 6, "start": 34.965, "end": 36.266},
+  {"kind": "target", "sentence": 7, "start": 37.278, "end": 39.88},
+  {"kind": "en", "sentence": 7, "start": 40.498, "end": 42.331},
+  {"kind": "target", "sentence": 8, "start": 43.389, "end": 44.702},
+  {"kind": "en", "sentence": 8, "start": 45.44, "end": 46.789},
+  {"kind": "target", "sentence": 9, "start": 47.764, "end": 49.351},
+  {"kind": "en", "sentence": 9, "start": 50.175, "end": 51.175}
+ ]
+}
