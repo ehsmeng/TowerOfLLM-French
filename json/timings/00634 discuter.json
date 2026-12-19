@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "language": "fr",
+ "order": 634,
+ "audio": "00634 discuter.mp3",
+ "audio_sha256": "3234f090b47c25c70b46e86b337e019eacebfaf7492a5bd7751b32f724f20e41",
+ "duration": 49.187,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.868},
+  {"kind": "target", "sentence": 0, "start": 2.576, "end": 4.411},
+  {"kind": "en", "sentence": 0, "start": 5.028, "end": 6.36},
+  {"kind": "target", "sentence": 1, "start": 7.408, "end": 8.475},
+  {"kind": "en", "sentence": 1, "start": 9.144, "end": 9.793},
+  {"kind": "target", "sentence": 2, "start": 10.82, "end": 12.156},
+  {"kind": "en", "sentence": 2, "start": 12.876, "end": 13.764},
+  {"kind": "target", "sentence": 3, "start": 14.94, "end": 16.525},
+  {"kind": "en", "sentence": 3, "start": 17.128, "end": 18.245},
+  {"kind": "target", "sentence": 4, "start": 19.347, "end": 20.653},
+  {"kind": "en", "sentence": 4, "start": 21.383, "end": 22.418},
+  {"kind": "target", "sentence": 5, "start": 23.607, "end": 25.242},
+  {"kind": "en", "sentence": 5, "start": 25.936, "end": 26.962},
+  {"kind": "target", "sentence": 6, "start": 28.08, "end": 29.983},
+  {"kind": "en", "sentence": 6, "start": 30.656, "end": 31.932},
+  {"kind": "target", "sentence": 7, "start": 33.019, "end": 35.689},
+  {"kind": "en", "sentence": 7, "start": 36.434, "end": 37.798},
+  {"kind": "target", "sentence": 8, "start": 38.961, "end": 40.961},
+  {"kind": "en", "sentence": 8, "start": 41.643, "end": 43.048},
+  {"kind": "target", "sentence": 9, "start": 44.059, "end": 46.037},
+  {"kind": "en", "sentence": 9, "start": 46.745, "end": 48.281}
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "schema_version": 1,
+ "language": "fr",
+ "order": 659,
+ "audio": "00659 animaux.mp3",
+ "audio_sha256": "37702ad3aff7fe5c67564cbf69dc7a6e51d060bf8f2f398e8d2d2adab2637f1c",
+ "duration": 45.962,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.678},
+  {"kind": "target", "sentence": 0, "start": 2.551, "end": 3.669},
+  {"kind": "en", "sentence": 0, "start": 4.445, "end": 5.286},
+  {"kind": "target", "sentence": 1, "start": 6.283, "end": 7.972},
+  {"kind": "en", "sentence": 1, "start": 8.731, "end": 9.969},
+  {"kind": "target", "sentence": 2, "start": 11.131, "end": 13.373},
+  {"kind": "en", "sentence": 2, "start": 14.107, "end": 15.52},
+  {"kind": "target", "sentence": 3, "start": 16.69, "end": 18.022},
+  {"kind": "en", "sentence": 3, "start": 18.842, "end": 19.987},
+  {"kind": "target", "sentence": 4, "start": 21.184, "end": 22.861},
+  {"kind": "en", "sentence": 4, "start": 23.634, "end": 24.673},
+  {"kind": "target", "sentence": 5, "start": 25.727, "end": 26.794},
+  {"kind": "en", "sentence": 5, "start": 27.407, "end": 28.419},
+  {"kind": "target", "sentence": 6, "start": 29.599, "end": 31.66},
+  {"kind": "en", "sentence": 6, "start": 32.453, "end": 33.916},
+  {"kind": "target", "sentence": 7, "start": 34.919, "end": 37.321},
+  {"kind": "en", "sentence": 7, "start": 37.98, "end": 39.593},
+  {"kind": "target", "sentence": 8, "start": 40.677, "end": 42.717},
+  {"kind": "en", "sentence": 8, "start": 43.489, "end": 45.018}
+ ]
+}

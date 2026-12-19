@@ -1,0 +1,30 @@
+{
+ "schema_version": 1,
+ "language": "fr",
+ "order": 636,
+ "audio": "00636 États-Unis.mp3",
+ "audio_sha256": "8cfe639c0a282e5f4d26ce2001fecc17116f9d448cb9cae30e413e2f73797f1c",
+ "duration": 50.434,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.766},
+  {"kind": "target", "sentence": 0, "start": 2.523, "end": 4.034},
+  {"kind": "en", "sentence": 0, "start": 4.715, "end": 6.019},
+  {"kind": "target", "sentence": 1, "start": 7.206, "end": 9.02},
+  {"kind": "en", "sentence": 1, "start": 9.655, "end": 11.15},
+  {"kind": "target", "sentence": 2, "start": 12.17, "end": 13.685},
+  {"kind": "en", "sentence": 2, "start": 14.361, "end": 15.955},
+  {"kind": "target", "sentence": 3, "start": 16.959, "end": 19.251},
+  {"kind": "en", "sentence": 3, "start": 19.968, "end": 21.606},
+  {"kind": "target", "sentence": 4, "start": 22.718, "end": 24.127},
+  {"kind": "en", "sentence": 4, "start": 24.879, "end": 26.183},
+  {"kind": "target", "sentence": 5, "start": 27.255, "end": 29.959},
+  {"kind": "en", "sentence": 5, "start": 30.76, "end": 33.195},
+  {"kind": "target", "sentence": 6, "start": 34.218, "end": 35.848},
+  {"kind": "en", "sentence": 6, "start": 36.539, "end": 37.951},
+  {"kind": "target", "sentence": 7, "start": 39.126, "end": 40.842},
+  {"kind": "en", "sentence": 7, "start": 41.552, "end": 43.325},
+  {"kind": "target", "sentence": 8, "start": 44.427, "end": 47.012},
+  {"kind": "en", "sentence": 8, "start": 47.642, "end": 49.387}
+ ]
+}

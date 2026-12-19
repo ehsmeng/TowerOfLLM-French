@@ -1,0 +1,28 @@
+{
+ "schema_version": 1,
+ "language": "fr",
+ "order": 656,
+ "audio": "00656 autour.mp3",
+ "audio_sha256": "dfca7df1849e1297232a290642b4f062be5d81f3cf80263de5122b6cc11c4cfb",
+ "duration": 45.541,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.628},
+  {"kind": "target", "sentence": 0, "start": 2.286, "end": 4.024},
+  {"kind": "en", "sentence": 0, "start": 4.769, "end": 5.492},
+  {"kind": "target", "sentence": 1, "start": 6.677, "end": 8.931},
+  {"kind": "en", "sentence": 1, "start": 9.544, "end": 11.075},
+  {"kind": "target", "sentence": 2, "start": 12.204, "end": 14.388},
+  {"kind": "en", "sentence": 2, "start": 15.059, "end": 16.695},
+  {"kind": "target", "sentence": 3, "start": 17.709, "end": 19.372},
+  {"kind": "en", "sentence": 3, "start": 20.134, "end": 21.181},
+  {"kind": "target", "sentence": 4, "start": 22.339, "end": 25.706},
+  {"kind": "en", "sentence": 4, "start": 26.289, "end": 28.009},
+  {"kind": "target", "sentence": 5, "start": 29.023, "end": 30.868},
+  {"kind": "en", "sentence": 5, "start": 31.646, "end": 32.782},
+  {"kind": "target", "sentence": 6, "start": 33.861, "end": 35.206},
+  {"kind": "en", "sentence": 6, "start": 35.857, "end": 36.683},
+  {"kind": "target", "sentence": 7, "start": 37.766, "end": 41.739},
+  {"kind": "en", "sentence": 7, "start": 42.344, "end": 44.407}
+ ]
+}

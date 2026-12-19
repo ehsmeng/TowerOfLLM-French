@@ -1,0 +1,28 @@
+{
+ "schema_version": 1,
+ "language": "fr",
+ "order": 630,
+ "audio": "00630 entreprise.mp3",
+ "audio_sha256": "f7e101425982ff1f0f1d5e4faa0ce3952772b8fbe7ca722ef87a322dbc51215c",
+ "duration": 45.788,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.894},
+  {"kind": "target", "sentence": 0, "start": 2.6, "end": 4.999},
+  {"kind": "en", "sentence": 0, "start": 5.682, "end": 6.819},
+  {"kind": "target", "sentence": 1, "start": 7.851, "end": 10.202},
+  {"kind": "en", "sentence": 1, "start": 10.771, "end": 12.232},
+  {"kind": "target", "sentence": 2, "start": 13.425, "end": 16.183},
+  {"kind": "en", "sentence": 2, "start": 16.94, "end": 18.883},
+  {"kind": "target", "sentence": 3, "start": 19.959, "end": 22.721},
+  {"kind": "en", "sentence": 3, "start": 23.3, "end": 24.931},
+  {"kind": "target", "sentence": 4, "start": 25.938, "end": 28.624},
+  {"kind": "en", "sentence": 4, "start": 29.305, "end": 30.632},
+  {"kind": "target", "sentence": 5, "start": 31.697, "end": 33.7},
+  {"kind": "en", "sentence": 5, "start": 34.28, "end": 35.48},
+  {"kind": "target", "sentence": 6, "start": 36.508, "end": 38.342},
+  {"kind": "en", "sentence": 6, "start": 38.993, "end": 40.241},
+  {"kind": "target", "sentence": 7, "start": 41.432, "end": 43.113},
+  {"kind": "en", "sentence": 7, "start": 43.682, "end": 44.77}
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "schema_version": 1,
+ "language": "fr",
+ "order": 651,
+ "audio": "00651 belles.mp3",
+ "audio_sha256": "f4e249437a53c82d58094a58914aaed4bbb7ee8f906172f0e1ca190788a4d77c",
+ "duration": 46.523,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.797},
+  {"kind": "target", "sentence": 0, "start": 2.445, "end": 3.703},
+  {"kind": "en", "sentence": 0, "start": 4.683, "end": 5.761},
+  {"kind": "target", "sentence": 1, "start": 6.81, "end": 8.991},
+  {"kind": "en", "sentence": 1, "start": 9.545, "end": 10.8},
+  {"kind": "target", "sentence": 2, "start": 11.991, "end": 13.418},
+  {"kind": "en", "sentence": 2, "start": 14.257, "end": 15.333},
+  {"kind": "target", "sentence": 3, "start": 16.461, "end": 18.71},
+  {"kind": "en", "sentence": 3, "start": 19.537, "end": 21.186},
+  {"kind": "target", "sentence": 4, "start": 22.273, "end": 23.482},
+  {"kind": "en", "sentence": 4, "start": 24.174, "end": 25.445},
+  {"kind": "target", "sentence": 5, "start": 26.473, "end": 28.282},
+  {"kind": "en", "sentence": 5, "start": 28.995, "end": 30.248},
+  {"kind": "target", "sentence": 6, "start": 31.352, "end": 32.73},
+  {"kind": "en", "sentence": 6, "start": 33.293, "end": 34.414},
+  {"kind": "target", "sentence": 7, "start": 35.48, "end": 37.263},
+  {"kind": "en", "sentence": 7, "start": 38.4, "end": 40.014},
+  {"kind": "target", "sentence": 8, "start": 41.071, "end": 43.249},
+  {"kind": "en", "sentence": 8, "start": 43.902, "end": 45.424}
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "schema_version": 1,
+ "language": "fr",
+ "order": 679,
+ "audio": "00679 chiens.mp3",
+ "audio_sha256": "c92087c4915e7e2ec9b9e7cad6c55ce0d8c355fe0bbf42c3647213aeee3dbc0a",
+ "duration": 37.65,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.557},
+  {"kind": "target", "sentence": 0, "start": 2.281, "end": 3.331},
+  {"kind": "en", "sentence": 0, "start": 3.967, "end": 4.878},
+  {"kind": "target", "sentence": 1, "start": 6.055, "end": 7.061},
+  {"kind": "en", "sentence": 1, "start": 7.646, "end": 8.569},
+  {"kind": "target", "sentence": 2, "start": 9.663, "end": 11.224},
+  {"kind": "en", "sentence": 2, "start": 11.984, "end": 12.996},
+  {"kind": "target", "sentence": 3, "start": 14.087, "end": 15.278},
+  {"kind": "en", "sentence": 3, "start": 16.063, "end": 17.019},
+  {"kind": "target", "sentence": 4, "start": 18.035, "end": 19.314},
+  {"kind": "en", "sentence": 4, "start": 20.065, "end": 21.506},
+  {"kind": "target", "sentence": 5, "start": 22.595, "end": 24.217},
+  {"kind": "en", "sentence": 5, "start": 24.99, "end": 26.041},
+  {"kind": "target", "sentence": 6, "start": 27.169, "end": 28.949},
+  {"kind": "en", "sentence": 6, "start": 29.659, "end": 31.095},
+  {"kind": "target", "sentence": 7, "start": 32.124, "end": 34.13},
+  {"kind": "en", "sentence": 7, "start": 34.914, "end": 36.694}
+ ]
+}

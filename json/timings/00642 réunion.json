@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "language": "fr",
+ "order": 642,
+ "audio": "00642 réunion.mp3",
+ "audio_sha256": "2c1b1e2926847aa0fce8165bd0e500dfb0121134b1d69404107281085af07a24",
+ "duration": 50.291,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.9},
+  {"kind": "target", "sentence": 0, "start": 2.553, "end": 3.975},
+  {"kind": "en", "sentence": 0, "start": 4.646, "end": 5.701},
+  {"kind": "target", "sentence": 1, "start": 6.8, "end": 8.292},
+  {"kind": "en", "sentence": 1, "start": 8.951, "end": 10.123},
+  {"kind": "target", "sentence": 2, "start": 11.179, "end": 12.196},
+  {"kind": "en", "sentence": 2, "start": 12.913, "end": 13.52},
+  {"kind": "target", "sentence": 3, "start": 14.581, "end": 17.011},
+  {"kind": "en", "sentence": 3, "start": 17.721, "end": 19.621},
+  {"kind": "target", "sentence": 4, "start": 20.797, "end": 22.45},
+  {"kind": "en", "sentence": 4, "start": 23.104, "end": 24.469},
+  {"kind": "target", "sentence": 5, "start": 25.455, "end": 27.751},
+  {"kind": "en", "sentence": 5, "start": 28.46, "end": 29.47},
+  {"kind": "target", "sentence": 6, "start": 30.537, "end": 32.736},
+  {"kind": "en", "sentence": 6, "start": 33.297, "end": 34.157},
+  {"kind": "target", "sentence": 7, "start": 35.245, "end": 37.279},
+  {"kind": "en", "sentence": 7, "start": 37.856, "end": 39.371},
+  {"kind": "target", "sentence": 8, "start": 40.377, "end": 42.42},
+  {"kind": "en", "sentence": 8, "start": 43.198, "end": 44.892},
+  {"kind": "target", "sentence": 9, "start": 46.075, "end": 47.722},
+  {"kind": "en", "sentence": 9, "start": 48.402, "end": 49.353}
+ ]
+}

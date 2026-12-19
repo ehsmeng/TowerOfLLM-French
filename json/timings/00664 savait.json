@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "language": "fr",
+ "order": 664,
+ "audio": "00664 savait.mp3",
+ "audio_sha256": "3b85e248704e5f5faf6a12560091d20c056e77d0199b2dca1ad7022f6ad010c8",
+ "duration": 45.723,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.511},
+  {"kind": "target", "sentence": 0, "start": 2.402, "end": 3.326},
+  {"kind": "en", "sentence": 0, "start": 4.071, "end": 4.734},
+  {"kind": "target", "sentence": 1, "start": 5.803, "end": 6.754},
+  {"kind": "en", "sentence": 1, "start": 7.476, "end": 8.188},
+  {"kind": "target", "sentence": 2, "start": 9.259, "end": 11.197},
+  {"kind": "en", "sentence": 2, "start": 11.886, "end": 13.021},
+  {"kind": "target", "sentence": 3, "start": 14.026, "end": 15.501},
+  {"kind": "en", "sentence": 3, "start": 16.175, "end": 17.11},
+  {"kind": "target", "sentence": 4, "start": 18.173, "end": 20.019},
+  {"kind": "en", "sentence": 4, "start": 20.776, "end": 22.015},
+  {"kind": "target", "sentence": 5, "start": 23.038, "end": 24.197},
+  {"kind": "en", "sentence": 5, "start": 24.922, "end": 25.721},
+  {"kind": "target", "sentence": 6, "start": 26.739, "end": 28.628},
+  {"kind": "en", "sentence": 6, "start": 29.347, "end": 30.628},
+  {"kind": "target", "sentence": 7, "start": 31.641, "end": 32.545},
+  {"kind": "en", "sentence": 7, "start": 33.282, "end": 33.879},
+  {"kind": "target", "sentence": 8, "start": 35.137, "end": 37.645},
+  {"kind": "en", "sentence": 8, "start": 38.296, "end": 39.937},
+  {"kind": "target", "sentence": 9, "start": 41.054, "end": 42.835},
+  {"kind": "en", "sentence": 9, "start": 43.563, "end": 44.697}
+ ]
+}

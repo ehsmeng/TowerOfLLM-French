@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "language": "fr",
+ "order": 632,
+ "audio": "00632 mourir.mp3",
+ "audio_sha256": "54fe4bb5e715916b93e2b42a6661cecac2897d1f4d41fb897a67507d13cdc466",
+ "duration": 46.708,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.598},
+  {"kind": "target", "sentence": 0, "start": 2.351, "end": 3.741},
+  {"kind": "en", "sentence": 0, "start": 4.395, "end": 5.379},
+  {"kind": "target", "sentence": 1, "start": 6.46, "end": 7.913},
+  {"kind": "en", "sentence": 1, "start": 8.632, "end": 9.433},
+  {"kind": "target", "sentence": 2, "start": 10.533, "end": 12.799},
+  {"kind": "en", "sentence": 2, "start": 13.445, "end": 14.418},
+  {"kind": "target", "sentence": 3, "start": 15.611, "end": 17.443},
+  {"kind": "en", "sentence": 3, "start": 18.123, "end": 19.675},
+  {"kind": "target", "sentence": 4, "start": 20.762, "end": 22.549},
+  {"kind": "en", "sentence": 4, "start": 23.368, "end": 24.295},
+  {"kind": "target", "sentence": 5, "start": 25.403, "end": 26.438},
+  {"kind": "en", "sentence": 5, "start": 27.219, "end": 28.138},
+  {"kind": "target", "sentence": 6, "start": 29.207, "end": 30.858},
+  {"kind": "en", "sentence": 6, "start": 31.6, "end": 32.717},
+  {"kind": "target", "sentence": 7, "start": 33.833, "end": 35.148},
+  {"kind": "en", "sentence": 7, "start": 36.025, "end": 36.857},
+  {"kind": "target", "sentence": 8, "start": 37.934, "end": 39.806},
+  {"kind": "en", "sentence": 8, "start": 40.415, "end": 41.55},
+  {"kind": "target", "sentence": 9, "start": 42.685, "end": 43.937},
+  {"kind": "en", "sentence": 9, "start": 44.711, "end": 45.735}
+ ]
+}
