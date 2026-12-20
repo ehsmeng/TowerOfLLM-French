@@ -1,0 +1,28 @@
+{
+ "schema_version": 1,
+ "language": "fr",
+ "order": 919,
+ "audio": "00919 bateau.mp3",
+ "audio_sha256": "388eccff8a0010a51e89df753092b21edf22790ccd49bda95d3248907407d4f8",
+ "duration": 38.906,
+ "method": "generator",
+ "lines": [
+  {"kind": "head", "start": 0.039, "end": 1.416},
+  {"kind": "target", "sentence": 0, "start": 3.091, "end": 4.87},
+  {"kind": "en", "sentence": 0, "start": 5.579, "end": 6.682},
+  {"kind": "target", "sentence": 1, "start": 7.716, "end": 9.855},
+  {"kind": "en", "sentence": 1, "start": 10.648, "end": 11.742},
+  {"kind": "target", "sentence": 2, "start": 12.803, "end": 14.49},
+  {"kind": "en", "sentence": 2, "start": 15.296, "end": 16.194},
+  {"kind": "target", "sentence": 3, "start": 17.395, "end": 18.995},
+  {"kind": "en", "sentence": 3, "start": 19.639, "end": 20.882},
+  {"kind": "target", "sentence": 4, "start": 22.009, "end": 23.721},
+  {"kind": "en", "sentence": 4, "start": 24.558, "end": 25.559},
+  {"kind": "target", "sentence": 5, "start": 26.687, "end": 28.039},
+  {"kind": "en", "sentence": 5, "start": 28.844, "end": 29.745},
+  {"kind": "target", "sentence": 6, "start": 30.864, "end": 32.234},
+  {"kind": "en", "sentence": 6, "start": 32.909, "end": 33.842},
+  {"kind": "target", "sentence": 7, "start": 35.024, "end": 36.174},
+  {"kind": "en", "sentence": 7, "start": 36.905, "end": 37.916}
+ ]
+}

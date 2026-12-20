@@ -1,0 +1,30 @@
+{
+ "schema_version": 1,
+ "language": "fr",
+ "order": 766,
+ "audio": "00766 mariage.mp3",
+ "audio_sha256": "edea753c0f4b13faaa398e3df770440cb14639c8387bb085e7333d21fb28639a",
+ "duration": 43.194,
+ "method": "generator",
+ "lines": [
+  {"kind": "head", "start": 0.072, "end": 0.877},
+  {"kind": "target", "sentence": 0, "start": 2.682, "end": 3.743},
+  {"kind": "en", "sentence": 0, "start": 4.413, "end": 5.266},
+  {"kind": "target", "sentence": 1, "start": 6.322, "end": 7.732},
+  {"kind": "en", "sentence": 1, "start": 8.437, "end": 9.327},
+  {"kind": "target", "sentence": 2, "start": 10.421, "end": 11.789},
+  {"kind": "en", "sentence": 2, "start": 12.515, "end": 13.682},
+  {"kind": "target", "sentence": 3, "start": 14.774, "end": 16.289},
+  {"kind": "en", "sentence": 3, "start": 17.023, "end": 17.962},
+  {"kind": "target", "sentence": 4, "start": 19.017, "end": 20.628},
+  {"kind": "en", "sentence": 4, "start": 21.275, "end": 22.669},
+  {"kind": "target", "sentence": 5, "start": 23.858, "end": 25.783},
+  {"kind": "en", "sentence": 5, "start": 26.585, "end": 27.668},
+  {"kind": "target", "sentence": 6, "start": 28.813, "end": 30.435},
+  {"kind": "en", "sentence": 6, "start": 31.368, "end": 32.552},
+  {"kind": "target", "sentence": 7, "start": 33.742, "end": 35.341},
+  {"kind": "en", "sentence": 7, "start": 36.087, "end": 37.739},
+  {"kind": "target", "sentence": 8, "start": 38.744, "end": 40.216},
+  {"kind": "en", "sentence": 8, "start": 40.915, "end": 42.089}
+ ]
+}

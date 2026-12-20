@@ -1,0 +1,20 @@
+{
+ "schema_version": 1,
+ "language": "fr",
+ "order": 6,
+ "audio": "00006 suis.mp3",
+ "audio_sha256": "ac6a7123588ed7e1c477d9b7b97998d08edb4ec9abfd53b411ae983c2ed97c71",
+ "duration": 19.565,
+ "method": "generator",
+ "lines": [
+  {"kind": "head", "start": 0.031, "end": 0.479},
+  {"kind": "target", "sentence": 0, "start": 2.209, "end": 3.24},
+  {"kind": "en", "sentence": 0, "start": 3.776, "end": 4.34},
+  {"kind": "target", "sentence": 1, "start": 5.372, "end": 6.193},
+  {"kind": "en", "sentence": 1, "start": 6.809, "end": 7.35},
+  {"kind": "target", "sentence": 2, "start": 8.386, "end": 10.823},
+  {"kind": "en", "sentence": 2, "start": 11.461, "end": 12.766},
+  {"kind": "target", "sentence": 3, "start": 13.776, "end": 16.116},
+  {"kind": "en", "sentence": 3, "start": 16.781, "end": 18.628}
+ ]
+}

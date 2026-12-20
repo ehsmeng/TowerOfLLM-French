@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "language": "fr",
+ "order": 528,
+ "audio": "00528 vélo.mp3",
+ "audio_sha256": "48e2b94e467e69027d5596b3c6d4282e867019603222fc820f5ef0aae0a98228",
+ "duration": 46.827,
+ "method": "generator",
+ "lines": [
+  {"kind": "head", "start": 0.038, "end": 0.485},
+  {"kind": "target", "sentence": 0, "start": 2.299, "end": 3.583},
+  {"kind": "en", "sentence": 0, "start": 4.27, "end": 5.376},
+  {"kind": "target", "sentence": 1, "start": 6.391, "end": 7.114},
+  {"kind": "en", "sentence": 1, "start": 7.866, "end": 8.563},
+  {"kind": "target", "sentence": 2, "start": 9.636, "end": 11.396},
+  {"kind": "en", "sentence": 2, "start": 12.038, "end": 13.255},
+  {"kind": "target", "sentence": 3, "start": 14.358, "end": 16.169},
+  {"kind": "en", "sentence": 3, "start": 16.96, "end": 18.095},
+  {"kind": "target", "sentence": 4, "start": 19.164, "end": 20.351},
+  {"kind": "en", "sentence": 4, "start": 21.034, "end": 21.862},
+  {"kind": "target", "sentence": 5, "start": 22.93, "end": 25.017},
+  {"kind": "en", "sentence": 5, "start": 25.758, "end": 27.011},
+  {"kind": "target", "sentence": 6, "start": 28.055, "end": 30.516},
+  {"kind": "en", "sentence": 6, "start": 31.2, "end": 32.527},
+  {"kind": "target", "sentence": 7, "start": 33.652, "end": 35.502},
+  {"kind": "en", "sentence": 7, "start": 36.254, "end": 37.498},
+  {"kind": "target", "sentence": 8, "start": 38.539, "end": 40.086},
+  {"kind": "en", "sentence": 8, "start": 40.726, "end": 41.747},
+  {"kind": "target", "sentence": 9, "start": 42.746, "end": 44.14},
+  {"kind": "en", "sentence": 9, "start": 44.926, "end": 45.774}
+ ]
+}

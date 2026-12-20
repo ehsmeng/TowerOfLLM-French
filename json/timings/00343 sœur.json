@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "language": "fr",
+ "order": 343,
+ "audio": "00343 sœur.mp3",
+ "audio_sha256": "1f32175d09f57dd98cf0e12045f7942f4934efabfbf86e09f733c7abc040e36d",
+ "duration": 46.447,
+ "method": "generator",
+ "lines": [
+  {"kind": "head", "start": 0.029, "end": 1.279},
+  {"kind": "target", "sentence": 0, "start": 2.862, "end": 3.779},
+  {"kind": "en", "sentence": 0, "start": 4.631, "end": 5.717},
+  {"kind": "target", "sentence": 1, "start": 6.774, "end": 7.737},
+  {"kind": "en", "sentence": 1, "start": 8.53, "end": 9.327},
+  {"kind": "target", "sentence": 2, "start": 10.364, "end": 11.622},
+  {"kind": "en", "sentence": 2, "start": 12.248, "end": 13.479},
+  {"kind": "target", "sentence": 3, "start": 14.506, "end": 15.604},
+  {"kind": "en", "sentence": 3, "start": 16.264, "end": 17.671},
+  {"kind": "target", "sentence": 4, "start": 18.692, "end": 20.041},
+  {"kind": "en", "sentence": 4, "start": 20.796, "end": 21.761},
+  {"kind": "target", "sentence": 5, "start": 22.835, "end": 24.494},
+  {"kind": "en", "sentence": 5, "start": 25.291, "end": 26.772},
+  {"kind": "target", "sentence": 6, "start": 27.816, "end": 29.074},
+  {"kind": "en", "sentence": 6, "start": 29.855, "end": 31.143},
+  {"kind": "target", "sentence": 7, "start": 32.163, "end": 34.48},
+  {"kind": "en", "sentence": 7, "start": 35.253, "end": 37.346},
+  {"kind": "target", "sentence": 8, "start": 38.431, "end": 40.343},
+  {"kind": "en", "sentence": 8, "start": 40.971, "end": 41.81},
+  {"kind": "target", "sentence": 9, "start": 42.872, "end": 43.943},
+  {"kind": "en", "sentence": 9, "start": 44.769, "end": 45.433}
+ ]
+}

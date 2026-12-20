@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "language": "fr",
+ "order": 676,
+ "audio": "00676 jeunes.mp3",
+ "audio_sha256": "39bc78d9ad6d6cc464a6b6adeabcad2533a839a7788945c0e29f635d613ce237",
+ "duration": 47.086,
+ "method": "generator",
+ "lines": [
+  {"kind": "head", "start": 0.035, "end": 0.703},
+  {"kind": "target", "sentence": 0, "start": 2.486, "end": 3.438},
+  {"kind": "en", "sentence": 0, "start": 4.02, "end": 4.641},
+  {"kind": "target", "sentence": 1, "start": 5.707, "end": 6.84},
+  {"kind": "en", "sentence": 1, "start": 7.436, "end": 8.059},
+  {"kind": "target", "sentence": 2, "start": 9.154, "end": 10.873},
+  {"kind": "en", "sentence": 2, "start": 11.431, "end": 12.671},
+  {"kind": "target", "sentence": 3, "start": 13.683, "end": 14.924},
+  {"kind": "en", "sentence": 3, "start": 15.515, "end": 16.505},
+  {"kind": "target", "sentence": 4, "start": 17.594, "end": 19.176},
+  {"kind": "en", "sentence": 4, "start": 19.866, "end": 20.788},
+  {"kind": "target", "sentence": 5, "start": 21.971, "end": 24.027},
+  {"kind": "en", "sentence": 5, "start": 24.728, "end": 26.28},
+  {"kind": "target", "sentence": 6, "start": 27.337, "end": 29.061},
+  {"kind": "en", "sentence": 6, "start": 29.604, "end": 30.784},
+  {"kind": "target", "sentence": 7, "start": 31.814, "end": 33.939},
+  {"kind": "en", "sentence": 7, "start": 34.579, "end": 36.123},
+  {"kind": "target", "sentence": 8, "start": 37.193, "end": 39.205},
+  {"kind": "en", "sentence": 8, "start": 39.953, "end": 41.516},
+  {"kind": "target", "sentence": 9, "start": 42.535, "end": 44.109},
+  {"kind": "en", "sentence": 9, "start": 44.69, "end": 46.108}
+ ]
+}

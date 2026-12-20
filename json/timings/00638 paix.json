@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "language": "fr",
+ "order": 638,
+ "audio": "00638 paix.mp3",
+ "audio_sha256": "c4c895262ab563b01f2c0c8339114ae2cb8713388292e64449d90b695175fa24",
+ "duration": 48.209,
+ "method": "generator",
+ "lines": [
+  {"kind": "head", "start": 0.029, "end": 0.303},
+  {"kind": "target", "sentence": 0, "start": 2.166, "end": 3.789},
+  {"kind": "en", "sentence": 0, "start": 4.6, "end": 5.708},
+  {"kind": "target", "sentence": 1, "start": 6.891, "end": 8.398},
+  {"kind": "en", "sentence": 1, "start": 9.223, "end": 10.48},
+  {"kind": "target", "sentence": 2, "start": 11.469, "end": 12.685},
+  {"kind": "en", "sentence": 2, "start": 13.521, "end": 14.489},
+  {"kind": "target", "sentence": 3, "start": 15.685, "end": 16.898},
+  {"kind": "en", "sentence": 3, "start": 17.499, "end": 18.386},
+  {"kind": "target", "sentence": 4, "start": 19.43, "end": 22.044},
+  {"kind": "en", "sentence": 4, "start": 22.882, "end": 24.794},
+  {"kind": "target", "sentence": 5, "start": 25.852, "end": 27.522},
+  {"kind": "en", "sentence": 5, "start": 28.086, "end": 29.005},
+  {"kind": "target", "sentence": 6, "start": 30.034, "end": 31.628},
+  {"kind": "en", "sentence": 6, "start": 32.217, "end": 33.102},
+  {"kind": "target", "sentence": 7, "start": 34.107, "end": 35.03},
+  {"kind": "en", "sentence": 7, "start": 35.85, "end": 36.669},
+  {"kind": "target", "sentence": 8, "start": 37.709, "end": 39.303},
+  {"kind": "en", "sentence": 8, "start": 39.998, "end": 41.103},
+  {"kind": "target", "sentence": 9, "start": 42.246, "end": 44.419},
+  {"kind": "en", "sentence": 9, "start": 45.478, "end": 47.265}
+ ]
+}

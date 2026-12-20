@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "language": "fr",
+ "order": 176,
+ "audio": "00176 école.mp3",
+ "audio_sha256": "7344927009e786647010ce4e925cd9755b0058acc9d66df04891d57020ed8df4",
+ "duration": 44.57,
+ "method": "generator",
+ "lines": [
+  {"kind": "head", "start": 0.026, "end": 0.602},
+  {"kind": "target", "sentence": 0, "start": 2.244, "end": 3.855},
+  {"kind": "en", "sentence": 0, "start": 4.485, "end": 5.579},
+  {"kind": "target", "sentence": 1, "start": 6.61, "end": 7.498},
+  {"kind": "en", "sentence": 1, "start": 8.066, "end": 8.915},
+  {"kind": "target", "sentence": 2, "start": 10.006, "end": 11.378},
+  {"kind": "en", "sentence": 2, "start": 11.979, "end": 12.987},
+  {"kind": "target", "sentence": 3, "start": 14.0, "end": 15.162},
+  {"kind": "en", "sentence": 3, "start": 15.699, "end": 16.545},
+  {"kind": "target", "sentence": 4, "start": 17.623, "end": 19.021},
+  {"kind": "en", "sentence": 4, "start": 19.708, "end": 21.021},
+  {"kind": "target", "sentence": 5, "start": 22.112, "end": 23.356},
+  {"kind": "en", "sentence": 5, "start": 23.983, "end": 24.726},
+  {"kind": "target", "sentence": 6, "start": 25.808, "end": 27.147},
+  {"kind": "en", "sentence": 6, "start": 27.806, "end": 28.822},
+  {"kind": "target", "sentence": 7, "start": 29.855, "end": 31.501},
+  {"kind": "en", "sentence": 7, "start": 32.258, "end": 33.363},
+  {"kind": "target", "sentence": 8, "start": 34.54, "end": 36.522},
+  {"kind": "en", "sentence": 8, "start": 37.283, "end": 39.478},
+  {"kind": "target", "sentence": 9, "start": 40.522, "end": 41.728},
+  {"kind": "en", "sentence": 9, "start": 42.369, "end": 43.477}
+ ]
+}
