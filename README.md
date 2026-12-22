@@ -1,5 +1,8 @@
 # TowerOfLLM — French
 
+This is an experiment by Marcus Engene to solve his own problem: learning
+languages efficiently.
+
 The 1,000 most common French word forms, taught one at a time in frequency
 order, each with short example sentences, English translations, grammar notes
 and an audio file. Every sentence uses only words you have already met (an
@@ -92,5 +95,12 @@ for how to send it. Readers who sent sentences are listed in
   [Tatoeba](https://tatoeba.org) collection, licensed under
   [CC BY 2.0 FR](https://creativecommons.org/licenses/by/2.0/fr/). Only word
   counts were used; every course sentence is newly written.
+- **Audio voice:** synthetic speech made with
+  [Chatterbox Multilingual](https://github.com/resemble-ai/chatterbox); the
+  French voice is based on a clip made with the
+  [Piper](https://github.com/rhasspy/piper) voice `fr_FR-siwis-medium`, from the
+  [SIWIS French Speech Synthesis Database](https://datashare.ed.ac.uk/handle/10283/2353)
+  (Yamagishi, Honnet, Garner and Lazaridis, 2017), licensed under
+  [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 - The tools that generate the course are MIT-licensed, in
   [TowerOfLLM](https://github.com/ehsmeng/TowerOfLLM).
