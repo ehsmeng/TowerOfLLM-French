@@ -102,5 +102,10 @@ for how to send it. Readers who sent sentences are listed in
   [SIWIS French Speech Synthesis Database](https://datashare.ed.ac.uk/handle/10283/2353)
   (Yamagishi, Honnet, Garner and Lazaridis, 2017), licensed under
   [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+- **The audio is synthetic.** No person recorded this course: the French voice
+  was made by imitating a short reference clip, itself made with a synthetic
+  voice trained on recordings of a real speaker (credited above), and the
+  English lines use Chatterbox's built-in voice. No speaker endorses this
+  project or is affiliated with it.
 - The tools that generate the course are MIT-licensed, in
   [TowerOfLLM](https://github.com/ehsmeng/TowerOfLLM).
