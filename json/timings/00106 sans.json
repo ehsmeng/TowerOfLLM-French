@@ -1,5 +1,5 @@
 {
- "schema_version": 1,
+ "schema_version": 2,
  "language": "fr",
  "order": 106,
  "audio": "00106 sans.mp3",
@@ -7,20 +7,20 @@
  "duration": 32.979,
  "method": "generator",
  "lines": [
-  {"kind": "head", "start": 0.02, "end": 0.435},
-  {"kind": "target", "sentence": 0, "start": 2.199, "end": 3.782},
-  {"kind": "en", "sentence": 0, "start": 4.448, "end": 5.827},
-  {"kind": "target", "sentence": 1, "start": 6.843, "end": 8.136},
-  {"kind": "en", "sentence": 1, "start": 8.81, "end": 10.128},
-  {"kind": "target", "sentence": 2, "start": 11.173, "end": 12.615},
-  {"kind": "en", "sentence": 2, "start": 13.333, "end": 14.615},
-  {"kind": "target", "sentence": 3, "start": 15.757, "end": 17.349},
-  {"kind": "en", "sentence": 3, "start": 17.948, "end": 19.211},
-  {"kind": "target", "sentence": 4, "start": 20.23, "end": 21.09},
-  {"kind": "en", "sentence": 4, "start": 21.726, "end": 22.556},
-  {"kind": "target", "sentence": 5, "start": 23.582, "end": 24.773},
-  {"kind": "en", "sentence": 5, "start": 25.507, "end": 26.75},
-  {"kind": "target", "sentence": 6, "start": 27.897, "end": 29.866},
-  {"kind": "en", "sentence": 6, "start": 30.493, "end": 31.979}
+  {"kind": "head", "start": 0.02, "end": 0.435, "text": "sans"},
+  {"kind": "target", "sentence": 0, "start": 2.199, "end": 3.782, "text": "Je ne peux pas faire ça sans toi."},
+  {"kind": "en", "sentence": 0, "start": 4.448, "end": 5.827, "text": "I can't do this without you."},
+  {"kind": "target", "sentence": 1, "start": 6.843, "end": 8.136, "text": "Sans toi, je ne suis rien."},
+  {"kind": "en", "sentence": 1, "start": 8.81, "end": 10.128, "text": "Without you, I'm nothing."},
+  {"kind": "target", "sentence": 2, "start": 11.173, "end": 12.615, "text": "Elle va à Paris sans lui."},
+  {"kind": "en", "sentence": 2, "start": 13.333, "end": 14.615, "text": "She's going to Paris without him."},
+  {"kind": "target", "sentence": 3, "start": 15.757, "end": 17.349, "text": "On va à Rome sans Robert."},
+  {"kind": "en", "sentence": 3, "start": 17.948, "end": 19.211, "text": "We're going to Rome without Robert."},
+  {"kind": "target", "sentence": 4, "start": 20.23, "end": 21.09, "text": "Sans moi !"},
+  {"kind": "en", "sentence": 4, "start": 21.726, "end": 22.556, "text": "Count me out!"},
+  {"kind": "target", "sentence": 5, "start": 23.582, "end": 24.773, "text": "Il fait tout sans moi."},
+  {"kind": "en", "sentence": 5, "start": 25.507, "end": 26.75, "text": "He does everything without me."},
+  {"kind": "target", "sentence": 6, "start": 27.897, "end": 29.866, "text": "Il a fait ça sans rien dire."},
+  {"kind": "en", "sentence": 6, "start": 30.493, "end": 31.979, "text": "He did that without saying anything."}
  ]
 }

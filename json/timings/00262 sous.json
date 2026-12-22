@@ -1,5 +1,5 @@
 {
- "schema_version": 1,
+ "schema_version": 2,
  "language": "fr",
  "order": 262,
  "audio": "00262 sous.mp3",
@@ -7,18 +7,18 @@
  "duration": 29.874,
  "method": "silence",
  "lines": [
-  {"kind": "head", "start": 0.0, "end": 0.639},
-  {"kind": "target", "sentence": 0, "start": 2.234, "end": 3.855},
-  {"kind": "en", "sentence": 0, "start": 4.5, "end": 5.69},
-  {"kind": "target", "sentence": 1, "start": 6.794, "end": 8.472},
-  {"kind": "en", "sentence": 1, "start": 9.184, "end": 10.419},
-  {"kind": "target", "sentence": 2, "start": 11.579, "end": 13.06},
-  {"kind": "en", "sentence": 2, "start": 13.606, "end": 14.582},
-  {"kind": "target", "sentence": 3, "start": 15.594, "end": 17.782},
-  {"kind": "en", "sentence": 3, "start": 18.408, "end": 19.881},
-  {"kind": "target", "sentence": 4, "start": 20.983, "end": 22.779},
-  {"kind": "en", "sentence": 4, "start": 23.402, "end": 24.603},
-  {"kind": "target", "sentence": 5, "start": 25.739, "end": 26.937},
-  {"kind": "en", "sentence": 5, "start": 27.661, "end": 28.9}
+  {"kind": "head", "start": 0.0, "end": 0.639, "text": "sous"},
+  {"kind": "target", "sentence": 0, "start": 2.234, "end": 3.855, "text": "Le chien est sous la voiture."},
+  {"kind": "en", "sentence": 0, "start": 4.5, "end": 5.69, "text": "The dog is under the car."},
+  {"kind": "target", "sentence": 1, "start": 6.794, "end": 8.472, "text": "Il y a de l'eau sous la porte."},
+  {"kind": "en", "sentence": 1, "start": 9.184, "end": 10.419, "text": "There's water under the door."},
+  {"kind": "target", "sentence": 2, "start": 11.579, "end": 13.06, "text": "Qu'est-ce qu'il y a sous la voiture ?"},
+  {"kind": "en", "sentence": 2, "start": 13.606, "end": 14.582, "text": "What's under the car?"},
+  {"kind": "target", "sentence": 3, "start": 15.594, "end": 17.782, "text": "J'ai trouvé ton argent sous ton livre."},
+  {"kind": "en", "sentence": 3, "start": 18.408, "end": 19.881, "text": "I found your money under your book."},
+  {"kind": "target", "sentence": 4, "start": 20.983, "end": 22.779, "text": "Il y a quelque chose sous la porte !"},
+  {"kind": "en", "sentence": 4, "start": 23.402, "end": 24.603, "text": "There's something under the door!"},
+  {"kind": "target", "sentence": 5, "start": 25.739, "end": 26.937, "text": "Il l'a fait sous mes yeux."},
+  {"kind": "en", "sentence": 5, "start": 27.661, "end": 28.9, "text": "He did it right before my eyes."}
  ]
 }

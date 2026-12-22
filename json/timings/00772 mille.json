@@ -1,5 +1,5 @@
 {
- "schema_version": 1,
+ "schema_version": 2,
  "language": "fr",
  "order": 772,
  "audio": "00772 mille.mp3",
@@ -7,20 +7,20 @@
  "duration": 35.438,
  "method": "generator",
  "lines": [
-  {"kind": "head", "start": 0.036, "end": 0.698},
-  {"kind": "target", "sentence": 0, "start": 2.749, "end": 4.651},
-  {"kind": "en", "sentence": 0, "start": 5.271, "end": 6.594},
-  {"kind": "target", "sentence": 1, "start": 7.758, "end": 9.0},
-  {"kind": "en", "sentence": 1, "start": 9.821, "end": 11.14},
-  {"kind": "target", "sentence": 2, "start": 12.222, "end": 13.449},
-  {"kind": "en", "sentence": 2, "start": 14.094, "end": 15.079},
-  {"kind": "target", "sentence": 3, "start": 16.089, "end": 17.498},
-  {"kind": "en", "sentence": 3, "start": 18.144, "end": 19.628},
-  {"kind": "target", "sentence": 4, "start": 20.625, "end": 22.065},
-  {"kind": "en", "sentence": 4, "start": 22.616, "end": 23.984},
-  {"kind": "target", "sentence": 5, "start": 25.107, "end": 26.486},
-  {"kind": "en", "sentence": 5, "start": 27.286, "end": 28.905},
-  {"kind": "target", "sentence": 6, "start": 30.06, "end": 31.743},
-  {"kind": "en", "sentence": 6, "start": 32.477, "end": 34.414}
+  {"kind": "head", "start": 0.036, "end": 0.698, "text": "mille"},
+  {"kind": "target", "sentence": 0, "start": 2.749, "end": 4.651, "text": "Il y a mille personnes ici."},
+  {"kind": "en", "sentence": 0, "start": 5.271, "end": 6.594, "text": "There are a thousand people here."},
+  {"kind": "target", "sentence": 1, "start": 7.758, "end": 9.0, "text": "J'ai mille choses à faire."},
+  {"kind": "en", "sentence": 1, "start": 9.821, "end": 11.14, "text": "I have a thousand things to do."},
+  {"kind": "target", "sentence": 2, "start": 12.222, "end": 13.449, "text": "Merci mille fois !"},
+  {"kind": "en", "sentence": 2, "start": 14.094, "end": 15.079, "text": "Thanks a million!"},
+  {"kind": "target", "sentence": 3, "start": 16.089, "end": 17.498, "text": "Je te l'ai dit mille fois !"},
+  {"kind": "en", "sentence": 3, "start": 18.144, "end": 19.628, "text": "I've told you a thousand times!"},
+  {"kind": "target", "sentence": 4, "start": 20.625, "end": 22.065, "text": "Il y avait deux-mille personnes."},
+  {"kind": "en", "sentence": 4, "start": 22.616, "end": 23.984, "text": "There were two thousand people."},
+  {"kind": "target", "sentence": 5, "start": 25.107, "end": 26.486, "text": "Ce village a mille ans."},
+  {"kind": "en", "sentence": 5, "start": 27.286, "end": 28.905, "text": "This village is a thousand years old."},
+  {"kind": "target", "sentence": 6, "start": 30.06, "end": 31.743, "text": "Cette ville a trois-mille ans."},
+  {"kind": "en", "sentence": 6, "start": 32.477, "end": 34.414, "text": "This city is three thousand years old."}
  ]
 }

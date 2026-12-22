@@ -1,5 +1,5 @@
 {
- "schema_version": 1,
+ "schema_version": 2,
  "language": "fr",
  "order": 932,
  "audio": "00932 papier.mp3",
@@ -7,20 +7,20 @@
  "duration": 32.423,
  "method": "silence",
  "lines": [
-  {"kind": "head", "start": 0.0, "end": 0.551},
-  {"kind": "target", "sentence": 0, "start": 2.21, "end": 3.389},
-  {"kind": "en", "sentence": 0, "start": 4.013, "end": 4.853},
-  {"kind": "target", "sentence": 1, "start": 5.945, "end": 6.893},
-  {"kind": "en", "sentence": 1, "start": 7.481, "end": 8.367},
-  {"kind": "target", "sentence": 2, "start": 9.404, "end": 11.399},
-  {"kind": "en", "sentence": 2, "start": 12.082, "end": 13.329},
-  {"kind": "target", "sentence": 3, "start": 14.508, "end": 16.015},
-  {"kind": "en", "sentence": 3, "start": 16.692, "end": 17.775},
-  {"kind": "target", "sentence": 4, "start": 18.771, "end": 20.419},
-  {"kind": "en", "sentence": 4, "start": 21.028, "end": 22.273},
-  {"kind": "target", "sentence": 5, "start": 23.338, "end": 25.843},
-  {"kind": "en", "sentence": 5, "start": 26.466, "end": 28.013},
-  {"kind": "target", "sentence": 6, "start": 29.122, "end": 30.106},
-  {"kind": "en", "sentence": 6, "start": 30.728, "end": 31.456}
+  {"kind": "head", "start": 0.0, "end": 0.551, "text": "papier"},
+  {"kind": "target", "sentence": 0, "start": 2.21, "end": 3.389, "text": "Je n'ai pas de papier."},
+  {"kind": "en", "sentence": 0, "start": 4.013, "end": 4.853, "text": "I don't have any paper."},
+  {"kind": "target", "sentence": 1, "start": 5.945, "end": 6.893, "text": "Tu as du papier ?"},
+  {"kind": "en", "sentence": 1, "start": 7.481, "end": 8.367, "text": "Do you have some paper?"},
+  {"kind": "target", "sentence": 2, "start": 9.404, "end": 11.399, "text": "Il a écrit son nom sur un papier."},
+  {"kind": "en", "sentence": 2, "start": 12.082, "end": 13.329, "text": "He wrote his name on a piece of paper."},
+  {"kind": "target", "sentence": 3, "start": 14.508, "end": 16.015, "text": "Ce sac est en papier."},
+  {"kind": "en", "sentence": 3, "start": 16.692, "end": 17.775, "text": "This bag is made of paper."},
+  {"kind": "target", "sentence": 4, "start": 18.771, "end": 20.419, "text": "Je préfère lire sur papier."},
+  {"kind": "en", "sentence": 4, "start": 21.028, "end": 22.273, "text": "I prefer reading on paper."},
+  {"kind": "target", "sentence": 5, "start": 23.338, "end": 25.843, "text": "Il faut beaucoup de papier pour faire un livre."},
+  {"kind": "en", "sentence": 5, "start": 26.466, "end": 28.013, "text": "It takes a lot of paper to make a book."},
+  {"kind": "target", "sentence": 6, "start": 29.122, "end": 30.106, "text": "Où est le papier ?"},
+  {"kind": "en", "sentence": 6, "start": 30.728, "end": 31.456, "text": "Where's the paper?"}
  ]
 }

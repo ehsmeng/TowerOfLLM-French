@@ -1,5 +1,5 @@
 {
- "schema_version": 1,
+ "schema_version": 2,
  "language": "fr",
  "order": 18,
  "audio": "00018 tu.mp3",
@@ -7,10 +7,10 @@
  "duration": 9.225,
  "method": "silence",
  "lines": [
-  {"kind": "head", "start": 0.0, "end": 0.536},
-  {"kind": "target", "sentence": 0, "start": 2.156, "end": 3.217},
-  {"kind": "en", "sentence": 0, "start": 3.858, "end": 4.476},
-  {"kind": "target", "sentence": 1, "start": 5.609, "end": 6.808},
-  {"kind": "en", "sentence": 1, "start": 7.495, "end": 8.147}
+  {"kind": "head", "start": 0.0, "end": 0.536, "text": "tu"},
+  {"kind": "target", "sentence": 0, "start": 2.156, "end": 3.217, "text": "Tu es avec moi ?"},
+  {"kind": "en", "sentence": 0, "start": 3.858, "end": 4.476, "text": "Are you with me?"},
+  {"kind": "target", "sentence": 1, "start": 5.609, "end": 6.808, "text": "Tu n'es pas avec elle ?"},
+  {"kind": "en", "sentence": 1, "start": 7.495, "end": 8.147, "text": "Aren't you with her?"}
  ]
 }

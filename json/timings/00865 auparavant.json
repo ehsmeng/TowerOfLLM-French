@@ -1,5 +1,5 @@
 {
- "schema_version": 1,
+ "schema_version": 2,
  "language": "fr",
  "order": 865,
  "audio": "00865 auparavant.mp3",
@@ -7,20 +7,20 @@
  "duration": 41.39,
  "method": "silence",
  "lines": [
-  {"kind": "head", "start": 0.0, "end": 0.772},
-  {"kind": "target", "sentence": 0, "start": 2.536, "end": 4.655},
-  {"kind": "en", "sentence": 0, "start": 5.378, "end": 6.598},
-  {"kind": "target", "sentence": 1, "start": 7.638, "end": 9.717},
-  {"kind": "en", "sentence": 1, "start": 10.497, "end": 11.925},
-  {"kind": "target", "sentence": 2, "start": 12.905, "end": 15.224},
-  {"kind": "en", "sentence": 2, "start": 15.868, "end": 17.131},
-  {"kind": "target", "sentence": 3, "start": 18.183, "end": 20.616},
-  {"kind": "en", "sentence": 3, "start": 21.326, "end": 22.68},
-  {"kind": "target", "sentence": 4, "start": 23.755, "end": 26.495},
-  {"kind": "en", "sentence": 4, "start": 27.293, "end": 28.705},
-  {"kind": "target", "sentence": 5, "start": 29.758, "end": 32.012},
-  {"kind": "en", "sentence": 5, "start": 32.702, "end": 33.924},
-  {"kind": "target", "sentence": 6, "start": 34.959, "end": 38.079},
-  {"kind": "en", "sentence": 6, "start": 38.8, "end": 40.365}
+  {"kind": "head", "start": 0.0, "end": 0.772, "text": "auparavant"},
+  {"kind": "target", "sentence": 0, "start": 2.536, "end": 4.655, "text": "Je ne l'avais jamais vu auparavant."},
+  {"kind": "en", "sentence": 0, "start": 5.378, "end": 6.598, "text": "I had never seen him before."},
+  {"kind": "target", "sentence": 1, "start": 7.638, "end": 9.717, "text": "Auparavant, elle était à Londres."},
+  {"kind": "en", "sentence": 1, "start": 10.497, "end": 11.925, "text": "Before that, she was in London."},
+  {"kind": "target", "sentence": 2, "start": 12.905, "end": 15.224, "text": "Auparavant, il était professeur."},
+  {"kind": "en", "sentence": 2, "start": 15.868, "end": 17.131, "text": "Previously, he was a teacher."},
+  {"kind": "target", "sentence": 3, "start": 18.183, "end": 20.616, "text": "Deux jours auparavant, il était malade."},
+  {"kind": "en", "sentence": 3, "start": 21.326, "end": 22.68, "text": "Two days earlier, he was sick."},
+  {"kind": "target", "sentence": 4, "start": 23.755, "end": 26.495, "text": "Je n'étais jamais allé à Rome auparavant."},
+  {"kind": "en", "sentence": 4, "start": 27.293, "end": 28.705, "text": "I had never been to Rome before."},
+  {"kind": "target", "sentence": 5, "start": 29.758, "end": 32.012, "text": "Auparavant, la vie était plus simple."},
+  {"kind": "en", "sentence": 5, "start": 32.702, "end": 33.924, "text": "Life used to be simpler."},
+  {"kind": "target", "sentence": 6, "start": 34.959, "end": 38.079, "text": "Une semaine auparavant, elle avait acheté une voiture."},
+  {"kind": "en", "sentence": 6, "start": 38.8, "end": 40.365, "text": "A week earlier, she had bought a car."}
  ]
 }

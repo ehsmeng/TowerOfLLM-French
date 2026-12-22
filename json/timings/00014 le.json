@@ -1,5 +1,5 @@
 {
- "schema_version": 1,
+ "schema_version": 2,
  "language": "fr",
  "order": 14,
  "audio": "00014 le.mp3",
@@ -7,12 +7,12 @@
  "duration": 11.551,
  "method": "silence",
  "lines": [
-  {"kind": "head", "start": 0.0, "end": 0.501},
-  {"kind": "target", "sentence": 0, "start": 2.114, "end": 2.801},
-  {"kind": "en", "sentence": 0, "start": 3.495, "end": 4.269},
-  {"kind": "target", "sentence": 1, "start": 5.361, "end": 6.114},
-  {"kind": "en", "sentence": 1, "start": 6.808, "end": 7.474},
-  {"kind": "target", "sentence": 2, "start": 8.605, "end": 9.239},
-  {"kind": "en", "sentence": 2, "start": 9.828, "end": 10.537}
+  {"kind": "head", "start": 0.0, "end": 0.501, "text": "le"},
+  {"kind": "target", "sentence": 0, "start": 2.114, "end": 2.801, "text": "C'est le train."},
+  {"kind": "en", "sentence": 0, "start": 3.495, "end": 4.269, "text": "That's the train."},
+  {"kind": "target", "sentence": 1, "start": 5.361, "end": 6.114, "text": "Je le vois."},
+  {"kind": "en", "sentence": 1, "start": 6.808, "end": 7.474, "text": "I see him."},
+  {"kind": "target", "sentence": 2, "start": 8.605, "end": 9.239, "text": "Tu le connais ?"},
+  {"kind": "en", "sentence": 2, "start": 9.828, "end": 10.537, "text": "Do you know him?"}
  ]
 }

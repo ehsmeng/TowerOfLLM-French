@@ -1,5 +1,5 @@
 {
- "schema_version": 1,
+ "schema_version": 2,
  "language": "fr",
  "order": 489,
  "audio": "00489 années.mp3",
@@ -7,20 +7,20 @@
  "duration": 40.16,
  "method": "silence",
  "lines": [
-  {"kind": "head", "start": 0.0, "end": 0.538},
-  {"kind": "target", "sentence": 0, "start": 2.207, "end": 4.482},
-  {"kind": "en", "sentence": 0, "start": 5.158, "end": 6.978},
-  {"kind": "target", "sentence": 1, "start": 8.033, "end": 10.195},
-  {"kind": "en", "sentence": 1, "start": 10.839, "end": 12.257},
-  {"kind": "target", "sentence": 2, "start": 13.342, "end": 15.062},
-  {"kind": "en", "sentence": 2, "start": 15.676, "end": 17.202},
-  {"kind": "target", "sentence": 3, "start": 18.399, "end": 20.61},
-  {"kind": "en", "sentence": 3, "start": 21.248, "end": 22.434},
-  {"kind": "target", "sentence": 4, "start": 23.622, "end": 25.794},
-  {"kind": "en", "sentence": 4, "start": 26.43, "end": 27.942},
-  {"kind": "target", "sentence": 5, "start": 28.932, "end": 31.202},
-  {"kind": "en", "sentence": 5, "start": 31.94, "end": 33.759},
-  {"kind": "target", "sentence": 6, "start": 34.852, "end": 37.238},
-  {"kind": "en", "sentence": 6, "start": 37.916, "end": 39.244}
+  {"kind": "head", "start": 0.0, "end": 0.538, "text": "années"},
+  {"kind": "target", "sentence": 0, "start": 2.207, "end": 4.482, "text": "Il y a quelques années, j'étais à Paris."},
+  {"kind": "en", "sentence": 0, "start": 5.158, "end": 6.978, "text": "A few years ago, I was in Paris."},
+  {"kind": "target", "sentence": 1, "start": 8.033, "end": 10.195, "text": "Pendant des années, elle n'a rien dit."},
+  {"kind": "en", "sentence": 1, "start": 10.839, "end": 12.257, "text": "For years, she didn't say anything."},
+  {"kind": "target", "sentence": 2, "start": 13.342, "end": 15.062, "text": "Je ne l'ai pas vu depuis des années."},
+  {"kind": "en", "sentence": 2, "start": 15.676, "end": 17.202, "text": "I haven't seen him for years."},
+  {"kind": "target", "sentence": 3, "start": 18.399, "end": 20.61, "text": "Ça fait des années que je connais Marie."},
+  {"kind": "en", "sentence": 3, "start": 21.248, "end": 22.434, "text": "I've known Marie for years."},
+  {"kind": "target", "sentence": 4, "start": 23.622, "end": 25.794, "text": "Il a passé plusieurs années en France."},
+  {"kind": "en", "sentence": 4, "start": 26.43, "end": 27.942, "text": "He spent several years in France."},
+  {"kind": "target", "sentence": 5, "start": 28.932, "end": 31.202, "text": "Après toutes ces années, tu es toujours là."},
+  {"kind": "en", "sentence": 5, "start": 31.94, "end": 33.759, "text": "After all these years, you're still here."},
+  {"kind": "target", "sentence": 6, "start": 34.852, "end": 37.238, "text": "Ils ont été amis pendant des années."},
+  {"kind": "en", "sentence": 6, "start": 37.916, "end": 39.244, "text": "They were friends for years."}
  ]
 }

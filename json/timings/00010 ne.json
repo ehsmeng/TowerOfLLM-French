@@ -1,5 +1,5 @@
 {
- "schema_version": 1,
+ "schema_version": 2,
  "language": "fr",
  "order": 10,
  "audio": "00010 ne.mp3",
@@ -7,10 +7,10 @@
  "duration": 9.048,
  "method": "silence",
  "lines": [
-  {"kind": "head", "start": 0.0, "end": 0.464},
-  {"kind": "target", "sentence": 0, "start": 2.1, "end": 3.437},
-  {"kind": "en", "sentence": 0, "start": 4.119, "end": 4.982},
-  {"kind": "target", "sentence": 1, "start": 6.066, "end": 6.765},
-  {"kind": "en", "sentence": 1, "start": 7.487, "end": 7.989}
+  {"kind": "head", "start": 0.0, "end": 0.464, "text": "ne"},
+  {"kind": "target", "sentence": 0, "start": 2.1, "end": 3.437, "text": "Elle n'est pas avec moi."},
+  {"kind": "en", "sentence": 0, "start": 4.119, "end": 4.982, "text": "She isn't with me."},
+  {"kind": "target", "sentence": 1, "start": 6.066, "end": 6.765, "text": "Je ne sais pas."},
+  {"kind": "en", "sentence": 1, "start": 7.487, "end": 7.989, "text": "I don't know."}
  ]
 }

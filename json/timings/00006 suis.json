@@ -1,5 +1,5 @@
 {
- "schema_version": 1,
+ "schema_version": 2,
  "language": "fr",
  "order": 6,
  "audio": "00006 suis.mp3",
@@ -7,14 +7,14 @@
  "duration": 19.565,
  "method": "generator",
  "lines": [
-  {"kind": "head", "start": 0.031, "end": 0.479},
-  {"kind": "target", "sentence": 0, "start": 2.209, "end": 3.24},
-  {"kind": "en", "sentence": 0, "start": 3.776, "end": 4.34},
-  {"kind": "target", "sentence": 1, "start": 5.372, "end": 6.193},
-  {"kind": "en", "sentence": 1, "start": 6.809, "end": 7.35},
-  {"kind": "target", "sentence": 2, "start": 8.386, "end": 10.823},
-  {"kind": "en", "sentence": 2, "start": 11.461, "end": 12.766},
-  {"kind": "target", "sentence": 3, "start": 13.776, "end": 16.116},
-  {"kind": "en", "sentence": 3, "start": 16.781, "end": 18.628}
+  {"kind": "head", "start": 0.031, "end": 0.479, "text": "suis"},
+  {"kind": "target", "sentence": 0, "start": 2.209, "end": 3.24, "text": "Je suis Peter."},
+  {"kind": "en", "sentence": 0, "start": 3.776, "end": 4.34, "text": "I'm Peter."},
+  {"kind": "target", "sentence": 1, "start": 5.372, "end": 6.193, "text": "Je suis Maria."},
+  {"kind": "en", "sentence": 1, "start": 6.809, "end": 7.35, "text": "I'm Maria."},
+  {"kind": "target", "sentence": 2, "start": 8.386, "end": 10.823, "text": "Je suis Kate ; elle, c'est Maria."},
+  {"kind": "en", "sentence": 2, "start": 11.461, "end": 12.766, "text": "I'm Kate; she's Maria."},
+  {"kind": "target", "sentence": 3, "start": 13.776, "end": 16.116, "text": "C'est Yanni ? — Je suis Yanni."},
+  {"kind": "en", "sentence": 3, "start": 16.781, "end": 18.628, "text": "Is that Yanni? — I'm Yanni."}
  ]
 }

@@ -1,5 +1,5 @@
 {
- "schema_version": 1,
+ "schema_version": 2,
  "language": "fr",
  "order": 39,
  "audio": "00039 très.mp3",
@@ -7,8 +7,8 @@
  "duration": 5.282,
  "method": "silence",
  "lines": [
-  {"kind": "head", "start": 0.0, "end": 0.387},
-  {"kind": "target", "sentence": 0, "start": 2.044, "end": 2.789},
-  {"kind": "en", "sentence": 0, "start": 3.507, "end": 4.301}
+  {"kind": "head", "start": 0.0, "end": 0.387, "text": "très"},
+  {"kind": "target", "sentence": 0, "start": 2.044, "end": 2.789, "text": "C'est très bien."},
+  {"kind": "en", "sentence": 0, "start": 3.507, "end": 4.301, "text": "That's very good."}
  ]
 }

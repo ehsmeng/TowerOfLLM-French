@@ -1,5 +1,5 @@
 {
- "schema_version": 1,
+ "schema_version": 2,
  "language": "fr",
  "order": 58,
  "audio": "00058 au.mp3",
@@ -7,12 +7,12 @@
  "duration": 16.874,
  "method": "silence",
  "lines": [
-  {"kind": "head", "start": 0.0, "end": 0.487},
-  {"kind": "target", "sentence": 0, "start": 2.081, "end": 3.459},
-  {"kind": "en", "sentence": 0, "start": 4.133, "end": 5.859},
-  {"kind": "target", "sentence": 1, "start": 6.944, "end": 8.47},
-  {"kind": "en", "sentence": 1, "start": 9.124, "end": 10.47},
-  {"kind": "target", "sentence": 2, "start": 11.563, "end": 13.368},
-  {"kind": "en", "sentence": 2, "start": 14.041, "end": 15.838}
+  {"kind": "head", "start": 0.0, "end": 0.487, "text": "au"},
+  {"kind": "target", "sentence": 0, "start": 2.081, "end": 3.459, "text": "Je n'ai que toi au monde."},
+  {"kind": "en", "sentence": 0, "start": 4.133, "end": 5.859, "text": "You're all I have in the world."},
+  {"kind": "target", "sentence": 1, "start": 6.944, "end": 8.47, "text": "Elle n'a que lui au monde."},
+  {"kind": "en", "sentence": 1, "start": 9.124, "end": 10.47, "text": "He's all she has in the world."},
+  {"kind": "target", "sentence": 2, "start": 11.563, "end": 13.368, "text": "Il n'a plus que moi au monde."},
+  {"kind": "en", "sentence": 2, "start": 14.041, "end": 15.838, "text": "I'm all he has left in the world."}
  ]
 }

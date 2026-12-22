@@ -1,5 +1,5 @@
 {
- "schema_version": 1,
+ "schema_version": 2,
  "language": "fr",
  "order": 3,
  "audio": "00003 elle.mp3",
@@ -7,10 +7,10 @@
  "duration": 8.728,
  "method": "silence",
  "lines": [
-  {"kind": "head", "start": 0.0, "end": 0.485},
-  {"kind": "target", "sentence": 0, "start": 2.115, "end": 2.924},
-  {"kind": "en", "sentence": 0, "start": 3.554, "end": 4.226},
-  {"kind": "target", "sentence": 1, "start": 5.312, "end": 6.419},
-  {"kind": "en", "sentence": 1, "start": 7.081, "end": 7.656}
+  {"kind": "head", "start": 0.0, "end": 0.485, "text": "elle"},
+  {"kind": "target", "sentence": 0, "start": 2.115, "end": 2.924, "text": "Elle est ici."},
+  {"kind": "en", "sentence": 0, "start": 3.554, "end": 4.226, "text": "She is here."},
+  {"kind": "target", "sentence": 1, "start": 5.312, "end": 6.419, "text": "Il est avec elle."},
+  {"kind": "en", "sentence": 1, "start": 7.081, "end": 7.656, "text": "He is with her."}
  ]
 }

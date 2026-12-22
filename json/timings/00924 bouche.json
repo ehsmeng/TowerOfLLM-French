@@ -1,5 +1,5 @@
 {
- "schema_version": 1,
+ "schema_version": 2,
  "language": "fr",
  "order": 924,
  "audio": "00924 bouche.mp3",
@@ -7,20 +7,20 @@
  "duration": 34.839,
  "method": "silence",
  "lines": [
-  {"kind": "head", "start": 0.0, "end": 0.895},
-  {"kind": "target", "sentence": 0, "start": 2.493, "end": 4.25},
-  {"kind": "en", "sentence": 0, "start": 5.03, "end": 6.07},
-  {"kind": "target", "sentence": 1, "start": 7.115, "end": 8.307},
-  {"kind": "en", "sentence": 1, "start": 9.129, "end": 10.03},
-  {"kind": "target", "sentence": 2, "start": 11.019, "end": 12.244},
-  {"kind": "en", "sentence": 2, "start": 13.072, "end": 14.064},
-  {"kind": "target", "sentence": 3, "start": 15.091, "end": 17.379},
-  {"kind": "en", "sentence": 3, "start": 18.165, "end": 19.652},
-  {"kind": "target", "sentence": 4, "start": 20.726, "end": 22.644},
-  {"kind": "en", "sentence": 4, "start": 23.355, "end": 24.534},
-  {"kind": "target", "sentence": 5, "start": 25.603, "end": 27.328},
-  {"kind": "en", "sentence": 5, "start": 28.095, "end": 29.21},
-  {"kind": "target", "sentence": 6, "start": 30.321, "end": 31.841},
-  {"kind": "en", "sentence": 6, "start": 32.57, "end": 33.892}
+  {"kind": "head", "start": 0.0, "end": 0.895, "text": "bouche"},
+  {"kind": "target", "sentence": 0, "start": 2.493, "end": 4.25, "text": "Pouvez-vous ouvrir la bouche ?"},
+  {"kind": "en", "sentence": 0, "start": 5.03, "end": 6.07, "text": "Could you open your mouth?"},
+  {"kind": "target", "sentence": 1, "start": 7.115, "end": 8.307, "text": "J'ai mal à la bouche."},
+  {"kind": "en", "sentence": 1, "start": 9.129, "end": 10.03, "text": "My mouth hurts."},
+  {"kind": "target", "sentence": 2, "start": 11.019, "end": 12.244, "text": "Elle a une petite bouche."},
+  {"kind": "en", "sentence": 2, "start": 13.072, "end": 14.064, "text": "She has a small mouth."},
+  {"kind": "target", "sentence": 3, "start": 15.091, "end": 17.379, "text": "Il n'a pas ouvert la bouche de toute la soirée."},
+  {"kind": "en", "sentence": 3, "start": 18.165, "end": 19.652, "text": "He didn't open his mouth all evening."},
+  {"kind": "target", "sentence": 4, "start": 20.726, "end": 22.644, "text": "Je l'ai entendu de sa propre bouche."},
+  {"kind": "en", "sentence": 4, "start": 23.355, "end": 24.534, "text": "I heard it from his own mouth."},
+  {"kind": "target", "sentence": 5, "start": 25.603, "end": 27.328, "text": "Il y a quelque chose dans ma bouche."},
+  {"kind": "en", "sentence": 5, "start": 28.095, "end": 29.21, "text": "There's something in my mouth."},
+  {"kind": "target", "sentence": 6, "start": 30.321, "end": 31.841, "text": "Ne mets pas ça dans ta bouche !"},
+  {"kind": "en", "sentence": 6, "start": 32.57, "end": 33.892, "text": "Don't put that in your mouth!"}
  ]
 }

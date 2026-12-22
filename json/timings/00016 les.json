@@ -1,5 +1,5 @@
 {
- "schema_version": 1,
+ "schema_version": 2,
  "language": "fr",
  "order": 16,
  "audio": "00016 les.mp3",
@@ -7,12 +7,12 @@
  "duration": 13.03,
  "method": "silence",
  "lines": [
-  {"kind": "head", "start": 0.0, "end": 0.513},
-  {"kind": "target", "sentence": 0, "start": 2.195, "end": 3.55},
-  {"kind": "en", "sentence": 0, "start": 4.179, "end": 5.303},
-  {"kind": "target", "sentence": 1, "start": 6.382, "end": 7.104},
-  {"kind": "en", "sentence": 1, "start": 7.79, "end": 8.418},
-  {"kind": "target", "sentence": 2, "start": 9.55, "end": 10.609},
-  {"kind": "en", "sentence": 2, "start": 11.165, "end": 11.993}
+  {"kind": "head", "start": 0.0, "end": 0.513, "text": "les"},
+  {"kind": "target", "sentence": 0, "start": 2.195, "end": 3.55, "text": "Il est avec les enfants."},
+  {"kind": "en", "sentence": 0, "start": 4.179, "end": 5.303, "text": "He is with the children."},
+  {"kind": "target", "sentence": 1, "start": 6.382, "end": 7.104, "text": "Je les aime."},
+  {"kind": "en", "sentence": 1, "start": 7.79, "end": 8.418, "text": "I love them."},
+  {"kind": "target", "sentence": 2, "start": 9.55, "end": 10.609, "text": "Je ne les vois pas."},
+  {"kind": "en", "sentence": 2, "start": 11.165, "end": 11.993, "text": "I don't see them."}
  ]
 }

@@ -1,5 +1,5 @@
 {
- "schema_version": 1,
+ "schema_version": 2,
  "language": "fr",
  "order": 25,
  "audio": "00025 toi.mp3",
@@ -7,20 +7,20 @@
  "duration": 26.5,
  "method": "silence",
  "lines": [
-  {"kind": "head", "start": 0.0, "end": 0.326},
-  {"kind": "target", "sentence": 0, "start": 1.996, "end": 2.605},
-  {"kind": "en", "sentence": 0, "start": 3.193, "end": 3.834},
-  {"kind": "target", "sentence": 1, "start": 4.916, "end": 5.979},
-  {"kind": "en", "sentence": 1, "start": 6.611, "end": 7.175},
-  {"kind": "target", "sentence": 2, "start": 8.344, "end": 8.86},
-  {"kind": "en", "sentence": 2, "start": 9.539, "end": 10.042},
-  {"kind": "target", "sentence": 3, "start": 11.144, "end": 12.621},
-  {"kind": "en", "sentence": 3, "start": 13.334, "end": 14.72},
-  {"kind": "target", "sentence": 4, "start": 15.75, "end": 16.611},
-  {"kind": "en", "sentence": 4, "start": 17.265, "end": 17.904},
-  {"kind": "target", "sentence": 5, "start": 19.03, "end": 20.197},
-  {"kind": "en", "sentence": 5, "start": 20.795, "end": 21.42},
-  {"kind": "target", "sentence": 6, "start": 22.549, "end": 23.998},
-  {"kind": "en", "sentence": 6, "start": 24.646, "end": 25.486}
+  {"kind": "head", "start": 0.0, "end": 0.326, "text": "toi"},
+  {"kind": "target", "sentence": 0, "start": 1.996, "end": 2.605, "text": "C'est toi ?"},
+  {"kind": "en", "sentence": 0, "start": 3.193, "end": 3.834, "text": "Is that you?"},
+  {"kind": "target", "sentence": 1, "start": 4.916, "end": 5.979, "text": "Je suis avec toi."},
+  {"kind": "en", "sentence": 1, "start": 6.611, "end": 7.175, "text": "I'm with you."},
+  {"kind": "target", "sentence": 2, "start": 8.344, "end": 8.86, "text": "Et toi ?"},
+  {"kind": "en", "sentence": 2, "start": 9.539, "end": 10.042, "text": "And you?"},
+  {"kind": "target", "sentence": 3, "start": 11.144, "end": 12.621, "text": "Toi, tu es avec nous ?"},
+  {"kind": "en", "sentence": 3, "start": 13.334, "end": 14.72, "text": "What about you, are you with us?"},
+  {"kind": "target", "sentence": 4, "start": 15.75, "end": 16.611, "text": "Ce n'est pas toi ?"},
+  {"kind": "en", "sentence": 4, "start": 17.265, "end": 17.904, "text": "Isn't it you?"},
+  {"kind": "target", "sentence": 5, "start": 19.03, "end": 20.197, "text": "Ils sont avec toi ?"},
+  {"kind": "en", "sentence": 5, "start": 20.795, "end": 21.42, "text": "Are they with you?"},
+  {"kind": "target", "sentence": 6, "start": 22.549, "end": 23.998, "text": "Elles ne sont pas avec toi."},
+  {"kind": "en", "sentence": 6, "start": 24.646, "end": 25.486, "text": "They aren't with you."}
  ]
 }

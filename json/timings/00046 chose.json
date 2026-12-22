@@ -1,5 +1,5 @@
 {
- "schema_version": 1,
+ "schema_version": 2,
  "language": "fr",
  "order": 46,
  "audio": "00046 chose.mp3",
@@ -7,14 +7,14 @@
  "duration": 16.457,
  "method": "silence",
  "lines": [
-  {"kind": "head", "start": 0.0, "end": 0.716},
-  {"kind": "target", "sentence": 0, "start": 2.286, "end": 3.215},
-  {"kind": "en", "sentence": 0, "start": 3.78, "end": 4.484},
-  {"kind": "target", "sentence": 1, "start": 5.616, "end": 6.467},
-  {"kind": "en", "sentence": 1, "start": 7.081, "end": 7.759},
-  {"kind": "target", "sentence": 2, "start": 8.804, "end": 10.032},
-  {"kind": "en", "sentence": 2, "start": 10.588, "end": 11.663},
-  {"kind": "target", "sentence": 3, "start": 12.812, "end": 14.093},
-  {"kind": "en", "sentence": 3, "start": 14.641, "end": 15.478}
+  {"kind": "head", "start": 0.0, "end": 0.716, "text": "chose"},
+  {"kind": "target", "sentence": 0, "start": 2.286, "end": 3.215, "text": "Tu as la chose ?"},
+  {"kind": "en", "sentence": 0, "start": 3.78, "end": 4.484, "text": "Have you got the thing?"},
+  {"kind": "target", "sentence": 1, "start": 5.616, "end": 6.467, "text": "Où est la chose ?"},
+  {"kind": "en", "sentence": 1, "start": 7.081, "end": 7.759, "text": "Where's the thing?"},
+  {"kind": "target", "sentence": 2, "start": 8.804, "end": 10.032, "text": "Je n'ai qu'une chose."},
+  {"kind": "en", "sentence": 2, "start": 10.588, "end": 11.663, "text": "I only have one thing."},
+  {"kind": "target", "sentence": 3, "start": 12.812, "end": 14.093, "text": "Ce n'est qu'une chose."},
+  {"kind": "en", "sentence": 3, "start": 14.641, "end": 15.478, "text": "It's only a thing."}
  ]
 }

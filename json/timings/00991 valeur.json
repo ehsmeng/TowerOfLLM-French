@@ -1,5 +1,5 @@
 {
- "schema_version": 1,
+ "schema_version": 2,
  "language": "fr",
  "order": 991,
  "audio": "00991 valeur.mp3",
@@ -7,20 +7,20 @@
  "duration": 38.777,
  "method": "silence",
  "lines": [
-  {"kind": "head", "start": 0.0, "end": 0.785},
-  {"kind": "target", "sentence": 0, "start": 2.591, "end": 4.08},
-  {"kind": "en", "sentence": 0, "start": 4.651, "end": 5.835},
-  {"kind": "target", "sentence": 1, "start": 7.002, "end": 8.766},
-  {"kind": "en", "sentence": 1, "start": 9.322, "end": 10.724},
-  {"kind": "target", "sentence": 2, "start": 11.906, "end": 13.642},
-  {"kind": "en", "sentence": 2, "start": 14.41, "end": 15.839},
-  {"kind": "target", "sentence": 3, "start": 16.849, "end": 19.375},
-  {"kind": "en", "sentence": 3, "start": 20.087, "end": 21.441},
-  {"kind": "target", "sentence": 4, "start": 22.578, "end": 24.428},
-  {"kind": "en", "sentence": 4, "start": 25.134, "end": 26.6},
-  {"kind": "target", "sentence": 5, "start": 27.705, "end": 30.592},
-  {"kind": "en", "sentence": 5, "start": 31.135, "end": 32.802},
-  {"kind": "target", "sentence": 6, "start": 33.839, "end": 35.853},
-  {"kind": "en", "sentence": 6, "start": 36.433, "end": 37.799}
+  {"kind": "head", "start": 0.0, "end": 0.785, "text": "valeur"},
+  {"kind": "target", "sentence": 0, "start": 2.591, "end": 4.08, "text": "Cette maison a beaucoup de valeur."},
+  {"kind": "en", "sentence": 0, "start": 4.651, "end": 5.835, "text": "This house is worth a lot."},
+  {"kind": "target", "sentence": 1, "start": 7.002, "end": 8.766, "text": "Ce livre n'a aucune valeur."},
+  {"kind": "en", "sentence": 1, "start": 9.322, "end": 10.724, "text": "This book is worthless."},
+  {"kind": "target", "sentence": 2, "start": 11.906, "end": 13.642, "text": "Quelle est la valeur de cette voiture ?"},
+  {"kind": "en", "sentence": 2, "start": 14.41, "end": 15.839, "text": "What is this car worth?"},
+  {"kind": "target", "sentence": 3, "start": 16.849, "end": 19.375, "text": "Ce cadeau a une grande valeur pour moi."},
+  {"kind": "en", "sentence": 3, "start": 20.087, "end": 21.441, "text": "This present means a lot to me."},
+  {"kind": "target", "sentence": 4, "start": 22.578, "end": 24.428, "text": "Il ne connait pas la valeur de l'argent."},
+  {"kind": "en", "sentence": 4, "start": 25.134, "end": 26.6, "text": "He doesn't know the value of money."},
+  {"kind": "target", "sentence": 5, "start": 27.705, "end": 30.592, "text": "Les enfants doivent apprendre la valeur du travail."},
+  {"kind": "en", "sentence": 5, "start": 31.135, "end": 32.802, "text": "Children must learn the value of work."},
+  {"kind": "target", "sentence": 6, "start": 33.839, "end": 35.853, "text": "Ces vieux livres n'ont pas de valeur."},
+  {"kind": "en", "sentence": 6, "start": 36.433, "end": 37.799, "text": "These old books have no value."}
  ]
 }

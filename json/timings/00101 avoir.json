@@ -1,5 +1,5 @@
 {
- "schema_version": 1,
+ "schema_version": 2,
  "language": "fr",
  "order": 101,
  "audio": "00101 avoir.mp3",
@@ -7,16 +7,16 @@
  "duration": 25.695,
  "method": "silence",
  "lines": [
-  {"kind": "head", "start": 0.0, "end": 0.788},
-  {"kind": "target", "sentence": 0, "start": 2.412, "end": 4.109},
-  {"kind": "en", "sentence": 0, "start": 4.807, "end": 6.412},
-  {"kind": "target", "sentence": 1, "start": 7.592, "end": 9.061},
-  {"kind": "en", "sentence": 1, "start": 9.815, "end": 10.707},
-  {"kind": "target", "sentence": 2, "start": 11.779, "end": 12.816},
-  {"kind": "en", "sentence": 2, "start": 13.54, "end": 14.509},
-  {"kind": "target", "sentence": 3, "start": 15.645, "end": 17.114},
-  {"kind": "en", "sentence": 3, "start": 17.924, "end": 19.238},
-  {"kind": "target", "sentence": 4, "start": 20.286, "end": 22.424},
-  {"kind": "en", "sentence": 4, "start": 23.065, "end": 24.627}
+  {"kind": "head", "start": 0.0, "end": 0.788, "text": "avoir"},
+  {"kind": "target", "sentence": 0, "start": 2.412, "end": 4.109, "text": "Je veux avoir une maison à Paris."},
+  {"kind": "en", "sentence": 0, "start": 4.807, "end": 6.412, "text": "I want to have a house in Paris."},
+  {"kind": "target", "sentence": 1, "start": 7.592, "end": 9.061, "text": "On ne peut pas tout avoir."},
+  {"kind": "en", "sentence": 1, "start": 9.815, "end": 10.707, "text": "You can't have everything."},
+  {"kind": "target", "sentence": 2, "start": 11.779, "end": 12.816, "text": "Tu peux avoir les deux."},
+  {"kind": "en", "sentence": 2, "start": 13.54, "end": 14.509, "text": "You can have both."},
+  {"kind": "target", "sentence": 3, "start": 15.645, "end": 17.114, "text": "Il va avoir beaucoup de temps."},
+  {"kind": "en", "sentence": 3, "start": 17.924, "end": 19.238, "text": "He's going to have a lot of time."},
+  {"kind": "target", "sentence": 4, "start": 20.286, "end": 22.424, "text": "Je ne veux rien avoir à faire avec lui."},
+  {"kind": "en", "sentence": 4, "start": 23.065, "end": 24.627, "text": "I don't want to have anything to do with him."}
  ]
 }

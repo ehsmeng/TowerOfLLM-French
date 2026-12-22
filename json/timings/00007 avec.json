@@ -1,5 +1,5 @@
 {
- "schema_version": 1,
+ "schema_version": 2,
  "language": "fr",
  "order": 7,
  "audio": "00007 avec.mp3",
@@ -7,20 +7,20 @@
  "duration": 27.29,
  "method": "silence",
  "lines": [
-  {"kind": "head", "start": 0.0, "end": 0.601},
-  {"kind": "target", "sentence": 0, "start": 2.228, "end": 3.365},
-  {"kind": "en", "sentence": 0, "start": 3.907, "end": 4.645},
-  {"kind": "target", "sentence": 1, "start": 5.653, "end": 6.691},
-  {"kind": "en", "sentence": 1, "start": 7.381, "end": 7.995},
-  {"kind": "target", "sentence": 2, "start": 9.124, "end": 10.344},
-  {"kind": "en", "sentence": 2, "start": 11.051, "end": 11.853},
-  {"kind": "target", "sentence": 3, "start": 13.03, "end": 14.246},
-  {"kind": "en", "sentence": 3, "start": 14.844, "end": 15.533},
-  {"kind": "target", "sentence": 4, "start": 16.532, "end": 17.66},
-  {"kind": "en", "sentence": 4, "start": 18.204, "end": 19.1},
-  {"kind": "target", "sentence": 5, "start": 20.143, "end": 21.25},
-  {"kind": "en", "sentence": 5, "start": 21.903, "end": 22.485},
-  {"kind": "target", "sentence": 6, "start": 23.658, "end": 24.923},
-  {"kind": "en", "sentence": 6, "start": 25.547, "end": 26.281}
+  {"kind": "head", "start": 0.0, "end": 0.601, "text": "avec"},
+  {"kind": "target", "sentence": 0, "start": 2.228, "end": 3.365, "text": "Il est avec Kate."},
+  {"kind": "en", "sentence": 0, "start": 3.907, "end": 4.645, "text": "He's with Kate."},
+  {"kind": "target", "sentence": 1, "start": 5.653, "end": 6.691, "text": "Je suis avec elle."},
+  {"kind": "en", "sentence": 1, "start": 7.381, "end": 7.995, "text": "I'm with her."},
+  {"kind": "target", "sentence": 2, "start": 9.124, "end": 10.344, "text": "Elle est avec Yidir."},
+  {"kind": "en", "sentence": 2, "start": 11.051, "end": 11.853, "text": "She's with Yidir."},
+  {"kind": "target", "sentence": 3, "start": 13.03, "end": 14.246, "text": "Je suis avec Charles."},
+  {"kind": "en", "sentence": 3, "start": 14.844, "end": 15.533, "text": "I'm with Charles."},
+  {"kind": "target", "sentence": 4, "start": 16.532, "end": 17.66, "text": "Elle est avec Peter ?"},
+  {"kind": "en", "sentence": 4, "start": 18.204, "end": 19.1, "text": "Is she with Peter?"},
+  {"kind": "target", "sentence": 5, "start": 20.143, "end": 21.25, "text": "Il est avec elle."},
+  {"kind": "en", "sentence": 5, "start": 21.903, "end": 22.485, "text": "He's with her."},
+  {"kind": "target", "sentence": 6, "start": 23.658, "end": 24.923, "text": "C'est avec elle ?"},
+  {"kind": "en", "sentence": 6, "start": 25.547, "end": 26.281, "text": "Is it with her?"}
  ]
 }

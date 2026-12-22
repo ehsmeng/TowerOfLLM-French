@@ -1,5 +1,5 @@
 {
- "schema_version": 1,
+ "schema_version": 2,
  "language": "fr",
  "order": 696,
  "audio": "00696 salle.mp3",
@@ -7,20 +7,20 @@
  "duration": 35.75,
  "method": "silence",
  "lines": [
-  {"kind": "head", "start": 0.0, "end": 0.754},
-  {"kind": "target", "sentence": 0, "start": 2.513, "end": 4.696},
-  {"kind": "en", "sentence": 0, "start": 5.294, "end": 6.928},
-  {"kind": "target", "sentence": 1, "start": 8.11, "end": 9.556},
-  {"kind": "en", "sentence": 1, "start": 10.303, "end": 11.333},
-  {"kind": "target", "sentence": 2, "start": 12.485, "end": 13.63},
-  {"kind": "en", "sentence": 2, "start": 14.335, "end": 15.011},
-  {"kind": "target", "sentence": 3, "start": 16.121, "end": 18.248},
-  {"kind": "en", "sentence": 3, "start": 19.007, "end": 20.276},
-  {"kind": "target", "sentence": 4, "start": 21.369, "end": 23.285},
-  {"kind": "en", "sentence": 4, "start": 23.978, "end": 25.203},
-  {"kind": "target", "sentence": 5, "start": 26.365, "end": 28.078},
-  {"kind": "en", "sentence": 5, "start": 28.839, "end": 30.481},
-  {"kind": "target", "sentence": 6, "start": 31.611, "end": 33.066},
-  {"kind": "en", "sentence": 6, "start": 33.846, "end": 34.718}
+  {"kind": "head", "start": 0.0, "end": 0.754, "text": "salle"},
+  {"kind": "target", "sentence": 0, "start": 2.513, "end": 4.696, "text": "Les enfants sont dans la salle de classe."},
+  {"kind": "en", "sentence": 0, "start": 5.294, "end": 6.928, "text": "The children are in the classroom."},
+  {"kind": "target", "sentence": 1, "start": 8.11, "end": 9.556, "text": "On mange dans la salle à manger."},
+  {"kind": "en", "sentence": 1, "start": 10.303, "end": 11.333, "text": "We eat in the dining room."},
+  {"kind": "target", "sentence": 2, "start": 12.485, "end": 13.63, "text": "La salle est grande."},
+  {"kind": "en", "sentence": 2, "start": 14.335, "end": 15.011, "text": "The room is big."},
+  {"kind": "target", "sentence": 3, "start": 16.121, "end": 18.248, "text": "Il y a beaucoup de monde dans la salle."},
+  {"kind": "en", "sentence": 3, "start": 19.007, "end": 20.276, "text": "There are a lot of people in the room."},
+  {"kind": "target", "sentence": 4, "start": 21.369, "end": 23.285, "text": "La réunion est dans quelle salle ?"},
+  {"kind": "en", "sentence": 4, "start": 23.978, "end": 25.203, "text": "Which room is the meeting in?"},
+  {"kind": "target", "sentence": 5, "start": 26.365, "end": 28.078, "text": "Cette salle est trop petite pour nous."},
+  {"kind": "en", "sentence": 5, "start": 28.839, "end": 30.481, "text": "This room is too small for us."},
+  {"kind": "target", "sentence": 6, "start": 31.611, "end": 33.066, "text": "Il n'y a personne dans la salle."},
+  {"kind": "en", "sentence": 6, "start": 33.846, "end": 34.718, "text": "There's nobody in the room."}
  ]
 }

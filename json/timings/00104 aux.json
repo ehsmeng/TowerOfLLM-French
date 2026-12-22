@@ -1,5 +1,5 @@
 {
- "schema_version": 1,
+ "schema_version": 2,
  "language": "fr",
  "order": 104,
  "audio": "00104 aux.mp3",
@@ -7,8 +7,8 @@
  "duration": 5.659,
  "method": "silence",
  "lines": [
-  {"kind": "head", "start": 0.0, "end": 0.494},
-  {"kind": "target", "sentence": 0, "start": 2.096, "end": 3.264},
-  {"kind": "en", "sentence": 0, "start": 3.887, "end": 4.697}
+  {"kind": "head", "start": 0.0, "end": 0.494, "text": "aux"},
+  {"kind": "target", "sentence": 0, "start": 2.096, "end": 3.264, "text": "Je l'ai dit aux enfants."},
+  {"kind": "en", "sentence": 0, "start": 3.887, "end": 4.697, "text": "I told the children."}
  ]
 }

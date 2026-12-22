@@ -1,5 +1,5 @@
 {
- "schema_version": 1,
+ "schema_version": 2,
  "language": "fr",
  "order": 118,
  "audio": "00118 ces.mp3",
@@ -7,14 +7,14 @@
  "duration": 18.9,
  "method": "silence",
  "lines": [
-  {"kind": "head", "start": 0.0, "end": 0.464},
-  {"kind": "target", "sentence": 0, "start": 2.177, "end": 3.115},
-  {"kind": "en", "sentence": 0, "start": 3.845, "end": 5.057},
-  {"kind": "target", "sentence": 1, "start": 6.08, "end": 7.503},
-  {"kind": "en", "sentence": 1, "start": 8.212, "end": 9.462},
-  {"kind": "target", "sentence": 2, "start": 10.571, "end": 11.854},
-  {"kind": "en", "sentence": 2, "start": 12.606, "end": 13.467},
-  {"kind": "target", "sentence": 3, "start": 14.611, "end": 16.154},
-  {"kind": "en", "sentence": 3, "start": 16.898, "end": 17.913}
+  {"kind": "head", "start": 0.0, "end": 0.464, "text": "ces"},
+  {"kind": "target", "sentence": 0, "start": 2.177, "end": 3.115, "text": "Qui sont ces deux-là ?"},
+  {"kind": "en", "sentence": 0, "start": 3.845, "end": 5.057, "text": "Who are those two?"},
+  {"kind": "target", "sentence": 1, "start": 6.08, "end": 7.503, "text": "Ces deux-là sont de Paris."},
+  {"kind": "en", "sentence": 1, "start": 8.212, "end": 9.462, "text": "Those two are from Paris."},
+  {"kind": "target", "sentence": 2, "start": 10.571, "end": 11.854, "text": "Je n'aime pas ces deux-là."},
+  {"kind": "en", "sentence": 2, "start": 12.606, "end": 13.467, "text": "I don't like those two."},
+  {"kind": "target", "sentence": 3, "start": 14.611, "end": 16.154, "text": "Ces deux-là ont tout fait."},
+  {"kind": "en", "sentence": 3, "start": 16.898, "end": 17.913, "text": "Those two did everything."}
  ]
 }

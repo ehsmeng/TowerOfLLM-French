@@ -1,5 +1,5 @@
 {
- "schema_version": 1,
+ "schema_version": 2,
  "language": "fr",
  "order": 1,
  "audio": "00001 il.mp3",
@@ -7,10 +7,10 @@
  "duration": 8.439,
  "method": "silence",
  "lines": [
-  {"kind": "head", "start": 0.0, "end": 0.457},
-  {"kind": "target", "sentence": 0, "start": 2.081, "end": 2.894},
-  {"kind": "en", "sentence": 0, "start": 3.477, "end": 4.198},
-  {"kind": "target", "sentence": 1, "start": 5.268, "end": 6.104},
-  {"kind": "en", "sentence": 1, "start": 6.796, "end": 7.488}
+  {"kind": "head", "start": 0.0, "end": 0.457, "text": "il"},
+  {"kind": "target", "sentence": 0, "start": 2.081, "end": 2.894, "text": "Il est ici."},
+  {"kind": "en", "sentence": 0, "start": 3.477, "end": 4.198, "text": "He is here."},
+  {"kind": "target", "sentence": 1, "start": 5.268, "end": 6.104, "text": "Il pleut."},
+  {"kind": "en", "sentence": 1, "start": 6.796, "end": 7.488, "text": "It's raining."}
  ]
 }

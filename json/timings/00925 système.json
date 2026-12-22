@@ -1,5 +1,5 @@
 {
- "schema_version": 1,
+ "schema_version": 2,
  "language": "fr",
  "order": 925,
  "audio": "00925 système.mp3",
@@ -7,20 +7,20 @@
  "duration": 38.508,
  "method": "silence",
  "lines": [
-  {"kind": "head", "start": 0.0, "end": 0.836},
-  {"kind": "target", "sentence": 0, "start": 2.646, "end": 4.655},
-  {"kind": "en", "sentence": 0, "start": 5.296, "end": 6.37},
-  {"kind": "target", "sentence": 1, "start": 7.421, "end": 8.831},
-  {"kind": "en", "sentence": 1, "start": 9.422, "end": 10.808},
-  {"kind": "target", "sentence": 2, "start": 11.923, "end": 13.492},
-  {"kind": "en", "sentence": 2, "start": 14.066, "end": 15.16},
-  {"kind": "target", "sentence": 3, "start": 16.258, "end": 19.106},
-  {"kind": "en", "sentence": 3, "start": 19.705, "end": 21.861},
-  {"kind": "target", "sentence": 4, "start": 22.958, "end": 25.367},
-  {"kind": "en", "sentence": 4, "start": 26.068, "end": 27.168},
-  {"kind": "target", "sentence": 5, "start": 28.289, "end": 30.623},
-  {"kind": "en", "sentence": 5, "start": 31.37, "end": 32.904},
-  {"kind": "target", "sentence": 6, "start": 33.991, "end": 35.622},
-  {"kind": "en", "sentence": 6, "start": 36.252, "end": 37.523}
+  {"kind": "head", "start": 0.0, "end": 0.836, "text": "système"},
+  {"kind": "target", "sentence": 0, "start": 2.646, "end": 4.655, "text": "Le système ne marche pas."},
+  {"kind": "en", "sentence": 0, "start": 5.296, "end": 6.37, "text": "The system doesn't work."},
+  {"kind": "target", "sentence": 1, "start": 7.421, "end": 8.831, "text": "Ce système est très simple."},
+  {"kind": "en", "sentence": 1, "start": 9.422, "end": 10.808, "text": "This system is very simple."},
+  {"kind": "target", "sentence": 2, "start": 11.923, "end": 13.492, "text": "Il faut changer le système."},
+  {"kind": "en", "sentence": 2, "start": 14.066, "end": 15.16, "text": "The system has to change."},
+  {"kind": "target", "sentence": 3, "start": 16.258, "end": 19.106, "text": "Je ne comprends pas le système politique de ce pays."},
+  {"kind": "en", "sentence": 3, "start": 19.705, "end": 21.861, "text": "I don't understand this country's political system."},
+  {"kind": "target", "sentence": 4, "start": 22.958, "end": 25.367, "text": "Notre système de santé est bon."},
+  {"kind": "en", "sentence": 4, "start": 26.068, "end": 27.168, "text": "Our health system is good."},
+  {"kind": "target", "sentence": 5, "start": 28.289, "end": 30.623, "text": "La maison a un système de sécurité."},
+  {"kind": "en", "sentence": 5, "start": 31.37, "end": 32.904, "text": "The house has a security system."},
+  {"kind": "target", "sentence": 6, "start": 33.991, "end": 35.622, "text": "C'est le système qui est mauvais."},
+  {"kind": "en", "sentence": 6, "start": 36.252, "end": 37.523, "text": "It's the system that's bad."}
  ]
 }

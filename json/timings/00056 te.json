@@ -1,5 +1,5 @@
 {
- "schema_version": 1,
+ "schema_version": 2,
  "language": "fr",
  "order": 56,
  "audio": "00056 te.mp3",
@@ -7,12 +7,12 @@
  "duration": 12.82,
  "method": "silence",
  "lines": [
-  {"kind": "head", "start": 0.0, "end": 0.39},
-  {"kind": "target", "sentence": 0, "start": 1.994, "end": 2.757},
-  {"kind": "en", "sentence": 0, "start": 3.422, "end": 4.312},
-  {"kind": "target", "sentence": 1, "start": 5.373, "end": 6.251},
-  {"kind": "en", "sentence": 1, "start": 6.989, "end": 8.497},
-  {"kind": "target", "sentence": 2, "start": 9.613, "end": 10.427},
-  {"kind": "en", "sentence": 2, "start": 11.081, "end": 11.8}
+  {"kind": "head", "start": 0.0, "end": 0.39, "text": "te"},
+  {"kind": "target", "sentence": 0, "start": 1.994, "end": 2.757, "text": "Je t'aime."},
+  {"kind": "en", "sentence": 0, "start": 3.422, "end": 4.312, "text": "I love you."},
+  {"kind": "target", "sentence": 1, "start": 5.373, "end": 6.251, "text": "Qu'est-ce qu'il te dit ?"},
+  {"kind": "en", "sentence": 1, "start": 6.989, "end": 8.497, "text": "What is he telling you?"},
+  {"kind": "target", "sentence": 2, "start": 9.613, "end": 10.427, "text": "Tu te sens bien ?"},
+  {"kind": "en", "sentence": 2, "start": 11.081, "end": 11.8, "text": "Do you feel all right?"}
  ]
 }

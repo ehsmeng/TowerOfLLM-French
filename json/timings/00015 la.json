@@ -1,5 +1,5 @@
 {
- "schema_version": 1,
+ "schema_version": 2,
  "language": "fr",
  "order": 15,
  "audio": "00015 la.mp3",
@@ -7,12 +7,12 @@
  "duration": 12.713,
  "method": "silence",
  "lines": [
-  {"kind": "head", "start": 0.0, "end": 0.361},
-  {"kind": "target", "sentence": 0, "start": 2.18, "end": 3.243},
-  {"kind": "en", "sentence": 0, "start": 3.883, "end": 4.889},
-  {"kind": "target", "sentence": 1, "start": 5.94, "end": 6.73},
-  {"kind": "en", "sentence": 1, "start": 7.316, "end": 7.918},
-  {"kind": "target", "sentence": 2, "start": 9.068, "end": 10.129},
-  {"kind": "en", "sentence": 2, "start": 10.86, "end": 11.638}
+  {"kind": "head", "start": 0.0, "end": 0.361, "text": "la"},
+  {"kind": "target", "sentence": 0, "start": 2.18, "end": 3.243, "text": "Elle est dans la maison."},
+  {"kind": "en", "sentence": 0, "start": 3.883, "end": 4.889, "text": "She is in the house."},
+  {"kind": "target", "sentence": 1, "start": 5.94, "end": 6.73, "text": "Je la connais."},
+  {"kind": "en", "sentence": 1, "start": 7.316, "end": 7.918, "text": "I know her."},
+  {"kind": "target", "sentence": 2, "start": 9.068, "end": 10.129, "text": "Il ne la voit pas."},
+  {"kind": "en", "sentence": 2, "start": 10.86, "end": 11.638, "text": "He doesn't see her."}
  ]
 }

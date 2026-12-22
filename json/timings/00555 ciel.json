@@ -1,5 +1,5 @@
 {
- "schema_version": 1,
+ "schema_version": 2,
  "language": "fr",
  "order": 555,
  "audio": "00555 ciel.mp3",
@@ -7,18 +7,18 @@
  "duration": 30.435,
  "method": "silence",
  "lines": [
-  {"kind": "head", "start": 0.0, "end": 0.619},
-  {"kind": "target", "sentence": 0, "start": 2.235, "end": 3.943},
-  {"kind": "en", "sentence": 0, "start": 4.683, "end": 5.672},
-  {"kind": "target", "sentence": 1, "start": 6.761, "end": 8.677},
-  {"kind": "en", "sentence": 1, "start": 9.232, "end": 10.215},
-  {"kind": "target", "sentence": 2, "start": 11.342, "end": 13.055},
-  {"kind": "en", "sentence": 2, "start": 13.692, "end": 15.186},
-  {"kind": "target", "sentence": 3, "start": 16.295, "end": 18.014},
-  {"kind": "en", "sentence": 3, "start": 18.685, "end": 20.172},
-  {"kind": "target", "sentence": 4, "start": 21.253, "end": 22.876},
-  {"kind": "en", "sentence": 4, "start": 23.537, "end": 24.892},
-  {"kind": "target", "sentence": 5, "start": 25.98, "end": 27.53},
-  {"kind": "en", "sentence": 5, "start": 28.193, "end": 29.425}
+  {"kind": "head", "start": 0.0, "end": 0.619, "text": "ciel"},
+  {"kind": "target", "sentence": 0, "start": 2.235, "end": 3.943, "text": "Regarde le ciel !"},
+  {"kind": "en", "sentence": 0, "start": 4.683, "end": 5.672, "text": "Look at the sky!"},
+  {"kind": "target", "sentence": 1, "start": 6.761, "end": 8.677, "text": "Le ciel est rouge ce soir."},
+  {"kind": "en", "sentence": 1, "start": 9.232, "end": 10.215, "text": "The sky is red tonight."},
+  {"kind": "target", "sentence": 2, "start": 11.342, "end": 13.055, "text": "Le ciel est très beau ce matin."},
+  {"kind": "en", "sentence": 2, "start": 13.692, "end": 15.186, "text": "The sky is very beautiful this morning."},
+  {"kind": "target", "sentence": 3, "start": 16.295, "end": 18.014, "text": "J'aime regarder le ciel la nuit."},
+  {"kind": "en", "sentence": 3, "start": 18.685, "end": 20.172, "text": "I like looking at the sky at night."},
+  {"kind": "target", "sentence": 4, "start": 21.253, "end": 22.876, "text": "Mon père est au ciel maintenant."},
+  {"kind": "en", "sentence": 4, "start": 23.537, "end": 24.892, "text": "My father is in heaven now."},
+  {"kind": "target", "sentence": 5, "start": 25.98, "end": 27.53, "text": "Elle est au ciel avec Dieu."},
+  {"kind": "en", "sentence": 5, "start": 28.193, "end": 29.425, "text": "She's in heaven with God."}
  ]
 }

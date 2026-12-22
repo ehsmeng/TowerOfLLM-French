@@ -1,5 +1,5 @@
 {
- "schema_version": 1,
+ "schema_version": 2,
  "language": "fr",
  "order": 35,
  "audio": "00035 ton.mp3",
@@ -7,10 +7,10 @@
  "duration": 8.886,
  "method": "silence",
  "lines": [
-  {"kind": "head", "start": 0.0, "end": 0.269},
-  {"kind": "target", "sentence": 0, "start": 2.012, "end": 2.899},
-  {"kind": "en", "sentence": 0, "start": 3.471, "end": 4.167},
-  {"kind": "target", "sentence": 1, "start": 5.215, "end": 6.275},
-  {"kind": "en", "sentence": 1, "start": 6.992, "end": 7.922}
+  {"kind": "head", "start": 0.0, "end": 0.269, "text": "ton"},
+  {"kind": "target", "sentence": 0, "start": 2.012, "end": 2.899, "text": "C'est ton argent ?"},
+  {"kind": "en", "sentence": 0, "start": 3.471, "end": 4.167, "text": "Is that your money?"},
+  {"kind": "target", "sentence": 1, "start": 5.215, "end": 6.275, "text": "Pas sur ce ton !"},
+  {"kind": "en", "sentence": 1, "start": 6.992, "end": 7.922, "text": "Not in that tone!"}
  ]
 }

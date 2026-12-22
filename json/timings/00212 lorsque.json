@@ -1,5 +1,5 @@
 {
- "schema_version": 1,
+ "schema_version": 2,
  "language": "fr",
  "order": 212,
  "audio": "00212 lorsque.mp3",
@@ -7,18 +7,18 @@
  "duration": 38.248,
  "method": "silence",
  "lines": [
-  {"kind": "head", "start": 0.0, "end": 0.799},
-  {"kind": "target", "sentence": 0, "start": 2.512, "end": 4.365},
-  {"kind": "en", "sentence": 0, "start": 5.144, "end": 6.434},
-  {"kind": "target", "sentence": 1, "start": 7.578, "end": 10.418},
-  {"kind": "en", "sentence": 1, "start": 11.182, "end": 13.069},
-  {"kind": "target", "sentence": 2, "start": 14.112, "end": 16.987},
-  {"kind": "en", "sentence": 2, "start": 17.544, "end": 19.168},
-  {"kind": "target", "sentence": 3, "start": 20.242, "end": 23.48},
-  {"kind": "en", "sentence": 3, "start": 24.125, "end": 26.17},
-  {"kind": "target", "sentence": 4, "start": 27.399, "end": 29.909},
-  {"kind": "en", "sentence": 4, "start": 30.537, "end": 31.766},
-  {"kind": "target", "sentence": 5, "start": 32.87, "end": 35.148},
-  {"kind": "en", "sentence": 5, "start": 35.855, "end": 37.189}
+  {"kind": "head", "start": 0.0, "end": 0.799, "text": "lorsque"},
+  {"kind": "target", "sentence": 0, "start": 2.512, "end": 4.365, "text": "Lorsqu'il est là, tout va bien."},
+  {"kind": "en", "sentence": 0, "start": 5.144, "end": 6.434, "text": "When he's here, everything's fine."},
+  {"kind": "target", "sentence": 1, "start": 7.578, "end": 10.418, "text": "Lorsque j'étais petit, j'avais peur de la nuit."},
+  {"kind": "en", "sentence": 1, "start": 11.182, "end": 13.069, "text": "When I was little, I was afraid of the dark."},
+  {"kind": "target", "sentence": 2, "start": 14.112, "end": 16.987, "text": "Lorsqu'on a besoin de lui, il est toujours là."},
+  {"kind": "en", "sentence": 2, "start": 17.544, "end": 19.168, "text": "When you need him, he's always there."},
+  {"kind": "target", "sentence": 3, "start": 20.242, "end": 23.48, "text": "Lorsque Ziri est à Paris, il va chez sa mère."},
+  {"kind": "en", "sentence": 3, "start": 24.125, "end": 26.17, "text": "When Ziri is in Paris, he goes to his mother's."},
+  {"kind": "target", "sentence": 4, "start": 27.399, "end": 29.909, "text": "Je pense à toi lorsque je suis seul."},
+  {"kind": "en", "sentence": 4, "start": 30.537, "end": 31.766, "text": "I think of you when I'm alone."},
+  {"kind": "target", "sentence": 5, "start": 32.87, "end": 35.148, "text": "Il était seul lorsque je l'ai vu."},
+  {"kind": "en", "sentence": 5, "start": 35.855, "end": 37.189, "text": "He was alone when I saw him."}
  ]
 }

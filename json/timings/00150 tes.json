@@ -1,5 +1,5 @@
 {
- "schema_version": 1,
+ "schema_version": 2,
  "language": "fr",
  "order": 150,
  "audio": "00150 tes.mp3",
@@ -7,20 +7,20 @@
  "duration": 31.922,
  "method": "silence",
  "lines": [
-  {"kind": "head", "start": 0.0, "end": 0.286},
-  {"kind": "target", "sentence": 0, "start": 2.009, "end": 3.059},
-  {"kind": "en", "sentence": 0, "start": 3.675, "end": 4.644},
-  {"kind": "target", "sentence": 1, "start": 5.721, "end": 6.872},
-  {"kind": "en", "sentence": 1, "start": 7.523, "end": 8.449},
-  {"kind": "target", "sentence": 2, "start": 9.627, "end": 10.86},
-  {"kind": "en", "sentence": 2, "start": 11.586, "end": 12.943},
-  {"kind": "target", "sentence": 3, "start": 13.97, "end": 15.691},
-  {"kind": "en", "sentence": 3, "start": 16.38, "end": 17.619},
-  {"kind": "target", "sentence": 4, "start": 18.777, "end": 20.216},
-  {"kind": "en", "sentence": 4, "start": 20.908, "end": 22.029},
-  {"kind": "target", "sentence": 5, "start": 23.182, "end": 24.883},
-  {"kind": "en", "sentence": 5, "start": 25.546, "end": 26.554},
-  {"kind": "target", "sentence": 6, "start": 27.706, "end": 29.206},
-  {"kind": "en", "sentence": 6, "start": 29.919, "end": 30.94}
+  {"kind": "head", "start": 0.0, "end": 0.286, "text": "tes"},
+  {"kind": "target", "sentence": 0, "start": 2.009, "end": 3.059, "text": "Ce sont tes enfants ?"},
+  {"kind": "en", "sentence": 0, "start": 3.675, "end": 4.644, "text": "Are these your children?"},
+  {"kind": "target", "sentence": 1, "start": 5.721, "end": 6.872, "text": "Où sont tes enfants ?"},
+  {"kind": "en", "sentence": 1, "start": 7.523, "end": 8.449, "text": "Where are your kids?"},
+  {"kind": "target", "sentence": 2, "start": 9.627, "end": 10.86, "text": "Tes enfants sont chez moi."},
+  {"kind": "en", "sentence": 2, "start": 11.586, "end": 12.943, "text": "Your kids are at my place."},
+  {"kind": "target", "sentence": 3, "start": 13.97, "end": 15.691, "text": "Tes enfants ont besoin de toi."},
+  {"kind": "en", "sentence": 3, "start": 16.38, "end": 17.619, "text": "Your children need you."},
+  {"kind": "target", "sentence": 4, "start": 18.777, "end": 20.216, "text": "Tous tes enfants sont là ?"},
+  {"kind": "en", "sentence": 4, "start": 20.908, "end": 22.029, "text": "Are all your children here?"},
+  {"kind": "target", "sentence": 5, "start": 23.182, "end": 24.883, "text": "Tu as tes enfants avec toi ?"},
+  {"kind": "en", "sentence": 5, "start": 25.546, "end": 26.554, "text": "Do you have your kids with you?"},
+  {"kind": "target", "sentence": 6, "start": 27.706, "end": 29.206, "text": "Tes enfants sont avec qui ?"},
+  {"kind": "en", "sentence": 6, "start": 29.919, "end": 30.94, "text": "Who are your kids with?"}
  ]
 }

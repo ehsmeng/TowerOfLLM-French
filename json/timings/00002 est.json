@@ -1,5 +1,5 @@
 {
- "schema_version": 1,
+ "schema_version": 2,
  "language": "fr",
  "order": 2,
  "audio": "00002 est.mp3",
@@ -7,10 +7,10 @@
  "duration": 10.207,
  "method": "silence",
  "lines": [
-  {"kind": "head", "start": 0.0, "end": 0.341},
-  {"kind": "target", "sentence": 0, "start": 2.093, "end": 2.906},
-  {"kind": "en", "sentence": 0, "start": 3.489, "end": 4.21},
-  {"kind": "target", "sentence": 1, "start": 5.297, "end": 7.291},
-  {"kind": "en", "sentence": 1, "start": 7.89, "end": 9.297}
+  {"kind": "head", "start": 0.0, "end": 0.341, "text": "est"},
+  {"kind": "target", "sentence": 0, "start": 2.093, "end": 2.906, "text": "Il est ici."},
+  {"kind": "en", "sentence": 0, "start": 3.489, "end": 4.21, "text": "He is here."},
+  {"kind": "target", "sentence": 1, "start": 5.297, "end": 7.291, "text": "Berlin est à l'est de Paris."},
+  {"kind": "en", "sentence": 1, "start": 7.89, "end": 9.297, "text": "Berlin is east of Paris."}
  ]
 }

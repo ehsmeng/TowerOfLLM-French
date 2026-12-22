@@ -1,5 +1,5 @@
 {
- "schema_version": 1,
+ "schema_version": 2,
  "language": "fr",
  "order": 80,
  "audio": "00080 ses.mp3",
@@ -7,8 +7,8 @@
  "duration": 6.035,
  "method": "silence",
  "lines": [
-  {"kind": "head", "start": 0.0, "end": 0.538},
-  {"kind": "target", "sentence": 0, "start": 2.167, "end": 3.409},
-  {"kind": "en", "sentence": 0, "start": 4.12, "end": 5.068}
+  {"kind": "head", "start": 0.0, "end": 0.538, "text": "ses"},
+  {"kind": "target", "sentence": 0, "start": 2.167, "end": 3.409, "text": "Il est avec ses enfants."},
+  {"kind": "en", "sentence": 0, "start": 4.12, "end": 5.068, "text": "He is with his children."}
  ]
 }

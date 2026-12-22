@@ -1,5 +1,5 @@
 {
- "schema_version": 1,
+ "schema_version": 2,
  "language": "fr",
  "order": 13,
  "audio": "00013 une.mp3",
@@ -7,10 +7,10 @@
  "duration": 9.011,
  "method": "silence",
  "lines": [
-  {"kind": "head", "start": 0.0, "end": 0.468},
-  {"kind": "target", "sentence": 0, "start": 2.165, "end": 2.985},
-  {"kind": "en", "sentence": 0, "start": 3.644, "end": 4.339},
-  {"kind": "target", "sentence": 1, "start": 5.332, "end": 6.285},
-  {"kind": "en", "sentence": 1, "start": 7.122, "end": 7.955}
+  {"kind": "head", "start": 0.0, "end": 0.468, "text": "une"},
+  {"kind": "target", "sentence": 0, "start": 2.165, "end": 2.985, "text": "C'est une maison."},
+  {"kind": "en", "sentence": 0, "start": 3.644, "end": 4.339, "text": "It's a house."},
+  {"kind": "target", "sentence": 1, "start": 5.332, "end": 6.285, "text": "Il est une heure."},
+  {"kind": "en", "sentence": 1, "start": 7.122, "end": 7.955, "text": "It's one o'clock."}
  ]
 }

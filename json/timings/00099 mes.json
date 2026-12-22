@@ -1,5 +1,5 @@
 {
- "schema_version": 1,
+ "schema_version": 2,
  "language": "fr",
  "order": 99,
  "audio": "00099 mes.mp3",
@@ -7,8 +7,8 @@
  "duration": 5.802,
  "method": "silence",
  "lines": [
-  {"kind": "head", "start": 0.0, "end": 0.383},
-  {"kind": "target", "sentence": 0, "start": 2.094, "end": 3.195},
-  {"kind": "en", "sentence": 0, "start": 3.791, "end": 4.688}
+  {"kind": "head", "start": 0.0, "end": 0.383, "text": "mes"},
+  {"kind": "target", "sentence": 0, "start": 2.094, "end": 3.195, "text": "Ce sont mes enfants."},
+  {"kind": "en", "sentence": 0, "start": 3.791, "end": 4.688, "text": "These are my children."}
  ]
 }

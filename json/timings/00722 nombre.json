@@ -1,5 +1,5 @@
 {
- "schema_version": 1,
+ "schema_version": 2,
  "language": "fr",
  "order": 722,
  "audio": "00722 nombre.mp3",
@@ -7,20 +7,20 @@
  "duration": 43.044,
  "method": "silence",
  "lines": [
-  {"kind": "head", "start": 0.0, "end": 0.672},
-  {"kind": "target", "sentence": 0, "start": 2.408, "end": 5.079},
-  {"kind": "en", "sentence": 0, "start": 5.614, "end": 7.577},
-  {"kind": "target", "sentence": 1, "start": 8.661, "end": 10.631},
-  {"kind": "en", "sentence": 1, "start": 11.338, "end": 12.922},
-  {"kind": "target", "sentence": 2, "start": 13.994, "end": 16.894},
-  {"kind": "en", "sentence": 2, "start": 17.642, "end": 19.023},
-  {"kind": "target", "sentence": 3, "start": 20.146, "end": 23.299},
-  {"kind": "en", "sentence": 3, "start": 24.017, "end": 26.158},
-  {"kind": "target", "sentence": 4, "start": 27.277, "end": 29.777},
-  {"kind": "en", "sentence": 4, "start": 30.492, "end": 32.303},
-  {"kind": "target", "sentence": 5, "start": 33.347, "end": 35.403},
-  {"kind": "en", "sentence": 5, "start": 36.08, "end": 37.59},
-  {"kind": "target", "sentence": 6, "start": 38.627, "end": 40.167},
-  {"kind": "en", "sentence": 6, "start": 40.842, "end": 42.044}
+  {"kind": "head", "start": 0.0, "end": 0.672, "text": "nombre"},
+  {"kind": "target", "sentence": 0, "start": 2.408, "end": 5.079, "text": "Pense à un nombre entre un et dix."},
+  {"kind": "en", "sentence": 0, "start": 5.614, "end": 7.577, "text": "Think of a number between one and ten."},
+  {"kind": "target", "sentence": 1, "start": 8.661, "end": 10.631, "text": "Un grand nombre de personnes étaient là."},
+  {"kind": "en", "sentence": 1, "start": 11.338, "end": 12.922, "text": "A large number of people were there."},
+  {"kind": "target", "sentence": 2, "start": 13.994, "end": 16.894, "text": "Il y a un grand nombre de livres dans sa chambre."},
+  {"kind": "en", "sentence": 2, "start": 17.642, "end": 19.023, "text": "There are a great many books in his room."},
+  {"kind": "target", "sentence": 3, "start": 20.146, "end": 23.299, "text": "Le nombre d'étudiants est trop grand pour cette salle."},
+  {"kind": "en", "sentence": 3, "start": 24.017, "end": 26.158, "text": "The number of students is too large for this room."},
+  {"kind": "target", "sentence": 4, "start": 27.277, "end": 29.777, "text": "Le nombre de chiens en ville est un problème."},
+  {"kind": "en", "sentence": 4, "start": 30.492, "end": 32.303, "text": "The number of dogs in town is a problem."},
+  {"kind": "target", "sentence": 5, "start": 33.347, "end": 35.403, "text": "Il a écrit un nombre dans son livre."},
+  {"kind": "en", "sentence": 5, "start": 36.08, "end": 37.59, "text": "He wrote a number in his book."},
+  {"kind": "target", "sentence": 6, "start": 38.627, "end": 40.167, "text": "Cent est un grand nombre."},
+  {"kind": "en", "sentence": 6, "start": 40.842, "end": 42.044, "text": "A hundred is a big number."}
  ]
 }
